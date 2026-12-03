@@ -199,8 +199,8 @@
     "robots.txt of ckan.sig.cm-agueda.pt read and allows",
     "record checked for personal data; held back if any"
    ],
-   "status": "held: dadosabertos.cm-agueda.pt/robots.txt answered a connection reset (abp 03:10Z; abp treats it as a refusal); asked cl-6.rights"
+   "status": "held (cl-6.rights ~03:15Z): robots.txt unreachable (TLS connect error twice), read as a complete disallow under RFC 9309 until readable; retry robots.txt once a day; if 200 or 404, proceed on its rules; the other held resources (ODS on the same host; the original dataset on ckan.sig.cm-agueda.pt, whose robots.txt redirects here) do not help"
   }
  ],
- "updated": "2026-12-03T03:11Z"
+ "updated": "2026-12-03T03:12Z"
 }
