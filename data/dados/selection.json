@@ -179,19 +179,19 @@
     "size from the dataset record (P49)",
     "robots.txt of opendata.porto.digital read and allows"
    ],
-   "status": "held: opendata.porto.digital/robots.txt answers 301, target not shown; needs the current resource URL from the dataset record"
+   "status": "the record holds only the opendata.porto.digital URL; its robots.txt answers 301 with target not shown; abp to follow the redirect target for robots.txt, or held"
   },
   {
    "n": 10,
-   "dataset_id": "649cd794078190ea972176fa",
+   "dataset_id": "5c5b8321454ae3052dcdc50c",
    "title": "Rua de Aveiro 2",
    "publisher": "Câmara Municipal de Águeda",
    "licence": "CC BY",
    "dataset_url": "https://dados.gov.pt/datasets/rua-de-aveiro-2-1",
    "format": "CSV",
    "size_bytes": null,
-   "resource_url": "https://ckan.sig.cm-agueda.pt/dataset/77c1eda5-80c0-4cb6-be50-14f72811d595/resource/b834d15a-8297-477b-a530-3adb01e18498/download/rua-de-aveiro-2..csv",
-   "host": "ckan.sig.cm-agueda.pt",
+   "resource_url": "https://dadosabertos.cm-agueda.pt/dataset/77c1eda5-80c0-4cb6-be50-14f72811d595/resource/b834d15a-8297-477b-a530-3adb01e18498/download/rua-de-aveiro-2..csv",
+   "host": "dadosabertos.cm-agueda.pt",
    "municipality_code": "0101",
    "region": "centro",
    "before_download": [
@@ -199,8 +199,8 @@
     "robots.txt of ckan.sig.cm-agueda.pt read and allows",
     "record checked for personal data; held back if any"
    ],
-   "status": "held: ckan.sig.cm-agueda.pt/robots.txt answers 301 to dadosabertos.cm-agueda.pt; the reader holds a copy dataset there (5c5b8321454ae3052dcdc50c); needs that resource URL"
+   "status": "new resource URL on the host Águeda's robots.txt now redirects to (dadosabertos.cm-agueda.pt, copy dataset 5c5b8321454ae3052dcdc50c); for abp to read that host's robots.txt and draft; size from record; held back if personal data"
   }
  ],
- "updated": "2026-12-03T03:09Z"
+ "updated": "2026-12-03T03:10Z"
 }
