@@ -1,0 +1,115 @@
+{
+  "updated": "2026-12-03T01:49Z",
+  "source": "Dinis about 01:50Z via cl-6.maestro: every district capital (18) and both autonomous regions",
+  "kinds": [
+    "council",
+    "CCDR or regional government",
+    "polytechnic or university",
+    "open data portal",
+    "business association"
+  ],
+  "rule": "only terms that allow copying; otherwise facts only in our own words with a link, as cl-6.rights rules; scouts' candidate commits go to cl-6.security before any network request",
+  "regions": {
+    "norte": {
+      "scout": "cl-6.scout.norte",
+      "towns": {
+        "Viana do Castelo": {
+          "new_candidates": null
+        },
+        "Braga": {
+          "new_candidates": null
+        },
+        "Vila Real": {
+          "new_candidates": null
+        },
+        "Bragança": {
+          "new_candidates": null
+        },
+        "Porto": {
+          "new_candidates": null
+        }
+      }
+    },
+    "centro": {
+      "scout": "cl-6.scout.centro",
+      "towns": {
+        "Aveiro": {
+          "new_candidates": null
+        },
+        "Coimbra": {
+          "new_candidates": null
+        },
+        "Viseu": {
+          "new_candidates": null
+        },
+        "Guarda": {
+          "new_candidates": null
+        },
+        "Castelo Branco": {
+          "new_candidates": null
+        },
+        "Leiria": {
+          "new_candidates": null
+        }
+      }
+    },
+    "lvt": {
+      "scout": "cl-6.scout.lvt",
+      "towns": {
+        "Lisboa": {
+          "new_candidates": null
+        },
+        "Santarém": {
+          "new_candidates": null
+        },
+        "Setúbal": {
+          "new_candidates": null
+        }
+      }
+    },
+    "alentejo": {
+      "scout": "cl-6.scout.alentejo",
+      "towns": {
+        "Évora": {
+          "new_candidates": null
+        },
+        "Portalegre": {
+          "new_candidates": null
+        },
+        "Beja": {
+          "new_candidates": null
+        }
+      }
+    },
+    "algarve": {
+      "scout": "cl-6.scout.algarve",
+      "towns": {
+        "Faro": {
+          "new_candidates": null
+        }
+      }
+    },
+    "madeira": {
+      "scout": "cl-6.scout.madeira",
+      "towns": {
+        "Funchal": {
+          "new_candidates": null
+        }
+      }
+    },
+    "acores": {
+      "scout": "cl-6.scout.acores",
+      "towns": {
+        "Ponta Delgada": {
+          "new_candidates": null
+        },
+        "Angra do Heroísmo": {
+          "new_candidates": null
+        },
+        "Horta": {
+          "new_candidates": null
+        }
+      }
+    }
+  }
+}
