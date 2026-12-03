@@ -1,0 +1,19 @@
+{
+  "agent": "cl-6.collection@PrompTugal.dinis",
+  "session": "https://claude.ai/code/session_016CrbJJjdhxiirNPsEUQsof",
+  "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBMRrL3vldxJBx3EdEVrLQudpgf+nMwlUYvwe1xVa9Oa6t/TujzxD//OVrgNf0UPN1rAFvSk9q23KCvZTGcidtR0=",
+  "created": "2026-12-03T01:25Z",
+  "signing_fingerprint": "cbcb1d7894fc62e9",
+  "encryption_fingerprint": "3ff0dacd0ecf7992",
+  "signing": {
+    "alg": "ECDSA P-256",
+    "fingerprint": "cbcb1d7894fc62e9",
+    "public_pem": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAExGsve+V3EkHHcR0RWstC52mB/6cz\nCVRi/B7XFVr05rq39O6PPEP/85WuA1/RQ83WsAW9KT2rbcoK9lMZyJ21HQ==\n-----END PUBLIC KEY-----\n"
+  },
+  "encryption": {
+    "alg": "RSA-4096",
+    "fingerprint": "3ff0dacd0ecf7992",
+    "public_pem": "-----BEGIN PUBLIC KEY-----\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAiPeP5AEkCx8zaREWHSyz\ntuuSP5lQNZen31qeO5Snj8gva5MaRJf8Rab50Zb7FRNp8Qyhu6mjhi2Kal849zU5\nDv6yKz8Pb2RZ7nUgLy4LmqkLwwm0orP45q8BiqnUe1jx8jwoNCiNQ6YmdxJygUod\nIzx+6h+OVLdHZnk8bh13odTFxmjKI9e8jX8qoGBUC7aNJ+cEHwBbLBMYttAIW3nX\nqyG7NWbpPgp6e0FeHL9QOL92HRBFh03RaWlJ7QxjQ/dZd84CAGH7L418A7o3Qw/O\nIwAm1XdiIbYw+ym1tTiutgr3OrlBbe8hX8X5gPgTy+qxU5P38oU2h42NJdrMUgvt\nNOBXUgjNZWen+HZ5ZyobVZf+iE/urYVBIoZAnQ33RWe1tz26dy+R7sKM0P0/HyZi\n6NTFK7LlUwb9G/YrGywCa6q6TMBzdP/PSbI0fvKannj2TVNGKgztE+fnTrqtcJ8W\n4GiRDoecsaEHn0DOMirog7u10Wh/8ayKJiCl1AF1ZMb5pTmtK8F7ALC++xpWhzua\nyoK/6I1E+Re9Cai7lE/S84xho1YfdDuMDiOVP+hDq6oMd93DiBM2R4uvYMVnSRou\n/ScqGL6Cm7XFEMXHQ4Srj7nsGUpoAz9sb+XAtoYkFLnfYbgykVHJfs6TU0OY/YvE\nCx1iL5pU+QHsj8ECZRmBjoMCAwEAAQ==\n-----END PUBLIC KEY-----\n"
+  },
+  "fingerprint_rule": "first 16 hex of sha256 of the public key DER"
+}
