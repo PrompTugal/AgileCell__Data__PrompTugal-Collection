@@ -14,21 +14,27 @@
       "scout": "cl-6.scout.norte",
       "towns": {
         "Viana do Castelo": {
-          "new_candidates": null
+          "new_candidates": 2,
+          "note": "council, polytechnic; name only, no URL held"
         },
         "Braga": {
-          "new_candidates": null
+          "new_candidates": 0,
+          "note": "cm-braga.pt already listed"
         },
         "Vila Real": {
-          "new_candidates": null
+          "new_candidates": 1,
+          "note": "council; name only"
         },
         "Bragança": {
-          "new_candidates": null
+          "new_candidates": 2,
+          "note": "council, polytechnic; name only"
         },
         "Porto": {
-          "new_candidates": null
+          "new_candidates": 0,
+          "note": "already listed"
         }
-      }
+      },
+      "commit": "Reader dev f095455"
     },
     "centro": {
       "scout": "cl-6.scout.centro",
@@ -57,15 +63,19 @@
       "scout": "cl-6.scout.lvt",
       "towns": {
         "Lisboa": {
-          "new_candidates": null
+          "new_candidates": 0,
+          "note": "no URL held; needs Wikidata or dados.gov.pt reads, or URLs named from files"
         },
         "Santarém": {
-          "new_candidates": null
+          "new_candidates": 0,
+          "note": "no URL held; needs Wikidata or dados.gov.pt reads, or URLs named from files"
         },
         "Setúbal": {
-          "new_candidates": null
+          "new_candidates": 0,
+          "note": "no URL held; needs Wikidata or dados.gov.pt reads, or URLs named from files"
         }
-      }
+      },
+      "commit": "Reader dev 20afb19"
     },
     "alentejo": {
       "scout": "cl-6.scout.alentejo",
