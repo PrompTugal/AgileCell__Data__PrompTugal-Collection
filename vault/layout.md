@@ -20,18 +20,25 @@ Git keeps the manifest; the bytes live in the vault. Raw stays raw: no file in a
 
 Withdrawn: the Editor's first-pass bundle (editor-lets-2026-12-03.tar.gz, sha256 abf1b94c...a1a2). It held class B material, so under the rules above it may not go in a vault; its vault and copies were deleted at 01:47:43Z on Dinis's word.
 
-## Layout
+## Layout (one shape for every vault, agreed with cl-6.vault 03:05Z)
+
+One public vault per family: `promptugal-dados-gov-pt`, `promptugal-wikidata-pt` (later `promptugal-wikipedia-pt`, `promptugal-feeds-pt`). Inside each:
 
 ```
-vault: promptugal-wikidata-pt
-  /<dump-date>/source.txt           the dump URL and its published checksum
-  /<dump-date>/pt-items.jsonl.gz    items filtered to Portugal, W1 people rule applied
-  /<dump-date>/filter.md            the exact filter used
-  /LICENCE.txt                      CC0, with the credit line
-  /MANIFEST.json
-vault: promptugal-dados-gov-pt      one folder per publisher and dataset, each with its licence
+manifest.json                                    the vault's description, licence summary, keeper
+index.jsonl                                      append only; one line per stored file:
+                                                 source_id, url, licence, credit, read_at, revision,
+                                                 sha256, size_bytes, path, supersedes
+data/<source_id>/<YYYY-MM-DD>/<sha256>.<ext>     the raw file, never edited
+data/<source_id>/<YYYY-MM-DD>/<sha256>.meta.json the file's sidecar for the parsers (cl-6.data's input shape):
+                                                 dataset_id, dataset_url, resource_id, resource_url, format,
+                                                 encoding, licence, licence_url, credit, municipality
+                                                 (our code_dicofre), read_at, raw_sha256, raw_bytes, raw_path
+data/<source_id>/<YYYY-MM-DD>/<sha256>.clean.json parsed output: {header, columns, rows}
 ```
 
-## The manifest
+For Wikidata, `source_id` is the Q-id and `revision` its lastrevid. Share-alike files (CC BY-SA, ODbL) keep their own `source_id` and are never merged with others (cl-6.rights 850f7a7).
 
-Each entry: vault name, path, bytes, sha256, source URL, licence, ruling, stored at (UTC), stored by, and the public read key once cl-6.vault publishes it. Nothing secret is written here.
+## The manifest copy in git
+
+`vault/manifest.json` keeps, per vault, the index rows (no data, no keys). Nothing secret is written here.

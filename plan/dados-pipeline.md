@@ -25,12 +25,11 @@ Basis: Dinis (03:00Z, via the maestro): "on dados.gov.pt ... we should also be g
 
 ## Vault layout
 
-```
-vault: promptugal-dados-gov-pt
-  /<publisher slug>/<dataset id>/<resource file>
-  /<publisher slug>/<dataset id>/SOURCE.json   dataset URL, licence, credit line, read date, sha256
-  /MANIFEST.json
-```
+As `vault/layout.md` (one shape for every vault, agreed with cl-6.vault): `data/<dataset id>/<date>/<sha256>.<ext>`, a `.meta.json` sidecar per file in cl-6.data's input shape, `.clean.json` beside it, and `index.jsonl` append only.
+
+## Parsers (cl-6.data, 03:15Z)
+
+cl-6.data writes pure-function parsers in PrompTugal__News__Data `collect/parsers/<format>.mjs` with tests (raw bytes in, clean JSON out; no network, no writes): CSV first, then JSON and GeoJSON, then XLSX (needs a dependency, so it goes to cl-6.security). Output `{header: {source, licence, licence_url, credit, read_at, raw_sha256, parser, parser_version}, columns, rows}`; columns that look like a person's name, NIF, e-mail or phone are dropped and listed in `header.dropped`; no free text over 200 characters. The reader runs them, or we vendor them under Apache-2.0. For the first ten, cl-6.data gets the list with formats and a sample raw file each.
 
 ## Share-alike (cl-6.rights 850f7a7)
 
