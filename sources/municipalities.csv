@@ -1,309 +1,309 @@
-municipality,district,region,scout,status,is_district_capital,is_regional_seat,code_dicofre,note,last_change_utc
-Águeda,Aveiro,centro,cl-6.scout.centro,no candidates,False,False,,,2026-12-03T02:20Z
-Albergaria-a-Velha,Aveiro,centro,cl-6.scout.centro,no candidates,False,False,,,2026-12-03T02:20Z
-Anadia,Aveiro,centro,cl-6.scout.centro,no candidates,False,False,,,2026-12-03T02:20Z
-Arouca,Aveiro,centro,cl-6.scout.centro,no candidates,False,False,,,2026-12-03T02:20Z
-Aveiro,Aveiro,centro,cl-6.scout.centro,candidates,True,False,,"ua.pt, it.pt, cm-aveiro.pt (centro 81b0b1b); reuse not found",2026-12-03T02:20Z
-Castelo de Paiva,Aveiro,centro,cl-6.scout.centro,no candidates,False,False,,,2026-12-03T02:20Z
-Espinho,Aveiro,centro,cl-6.scout.centro,no candidates,False,False,,,2026-12-03T02:20Z
-Estarreja,Aveiro,centro,cl-6.scout.centro,no candidates,False,False,,,2026-12-03T02:20Z
-Ílhavo,Aveiro,centro,cl-6.scout.centro,no candidates,False,False,,,2026-12-03T02:20Z
-Mealhada,Aveiro,centro,cl-6.scout.centro,no candidates,False,False,,,2026-12-03T02:20Z
-Murtosa,Aveiro,centro,cl-6.scout.centro,no candidates,False,False,,,2026-12-03T02:20Z
-Oliveira de Azeméis,Aveiro,centro,cl-6.scout.centro,no candidates,False,False,,,2026-12-03T02:20Z
-Oliveira do Bairro,Aveiro,centro,cl-6.scout.centro,no candidates,False,False,,,2026-12-03T02:20Z
-Ovar,Aveiro,centro,cl-6.scout.centro,no candidates,False,False,,,2026-12-03T02:20Z
-Santa Maria da Feira,Aveiro,centro,cl-6.scout.centro,no candidates,False,False,,,2026-12-03T02:20Z
-São João da Madeira,Aveiro,centro,cl-6.scout.centro,no candidates,False,False,,,2026-12-03T02:20Z
-Sever do Vouga,Aveiro,centro,cl-6.scout.centro,no candidates,False,False,,,2026-12-03T02:20Z
-Vagos,Aveiro,centro,cl-6.scout.centro,no candidates,False,False,,,2026-12-03T02:20Z
-Vale de Cambra,Aveiro,centro,cl-6.scout.centro,no candidates,False,False,,,2026-12-03T02:20Z
-Aljustrel,Beja,alentejo,cl-6.scout.alentejo.2,no candidates,False,False,,,2026-12-03T02:20Z
-Almodôvar,Beja,alentejo,cl-6.scout.alentejo.2,no candidates,False,False,,,2026-12-03T02:20Z
-Alvito,Beja,alentejo,cl-6.scout.alentejo.2,no candidates,False,False,,,2026-12-03T02:20Z
-Barrancos,Beja,alentejo,cl-6.scout.alentejo.2,no candidates,False,False,,,2026-12-03T02:20Z
-Beja,Beja,alentejo,cl-6.scout.alentejo.2,candidates,True,False,,"council, polytechnic, CIM, NERBE: names only, unverified (alentejo 9094ea9)",2026-12-03T02:20Z
-Castro Verde,Beja,alentejo,cl-6.scout.alentejo.2,no candidates,False,False,,,2026-12-03T02:20Z
-Cuba,Beja,alentejo,cl-6.scout.alentejo.2,no candidates,False,False,,,2026-12-03T02:20Z
-Ferreira do Alentejo,Beja,alentejo,cl-6.scout.alentejo.2,no candidates,False,False,,,2026-12-03T02:20Z
-Mértola,Beja,alentejo,cl-6.scout.alentejo.2,no candidates,False,False,,,2026-12-03T02:20Z
-Moura,Beja,alentejo,cl-6.scout.alentejo.2,no candidates,False,False,,,2026-12-03T02:20Z
-Odemira,Beja,alentejo,cl-6.scout.alentejo.2,no candidates,False,False,,,2026-12-03T02:20Z
-Ourique,Beja,alentejo,cl-6.scout.alentejo.2,no candidates,False,False,,,2026-12-03T02:20Z
-Serpa,Beja,alentejo,cl-6.scout.alentejo.2,no candidates,False,False,,,2026-12-03T02:20Z
-Vidigueira,Beja,alentejo,cl-6.scout.alentejo.2,no candidates,False,False,,,2026-12-03T02:20Z
-Amares,Braga,norte,cl-6.scout.norte,no candidates,False,False,,,2026-12-03T02:20Z
-Barcelos,Braga,norte,cl-6.scout.norte,no candidates,False,False,,,2026-12-03T02:20Z
-Braga,Braga,norte,cl-6.scout.norte,candidates,True,False,,"cm-braga.pt, startupbraga.com (norte 61b9abe); reuse not found",2026-12-03T02:20Z
-Cabeceiras de Basto,Braga,norte,cl-6.scout.norte,no candidates,False,False,,,2026-12-03T02:20Z
-Celorico de Basto,Braga,norte,cl-6.scout.norte,no candidates,False,False,,,2026-12-03T02:20Z
-Esposende,Braga,norte,cl-6.scout.norte,no candidates,False,False,,,2026-12-03T02:20Z
-Fafe,Braga,norte,cl-6.scout.norte,no candidates,False,False,,,2026-12-03T02:20Z
-Guimarães,Braga,norte,cl-6.scout.norte,no candidates,False,False,,,2026-12-03T02:20Z
-Póvoa de Lanhoso,Braga,norte,cl-6.scout.norte,no candidates,False,False,,,2026-12-03T02:20Z
-Terras de Bouro,Braga,norte,cl-6.scout.norte,no candidates,False,False,,,2026-12-03T02:20Z
-Vieira do Minho,Braga,norte,cl-6.scout.norte,no candidates,False,False,,,2026-12-03T02:20Z
-Vila Nova de Famalicão,Braga,norte,cl-6.scout.norte,no candidates,False,False,,,2026-12-03T02:20Z
-Vila Verde,Braga,norte,cl-6.scout.norte,no candidates,False,False,,,2026-12-03T02:20Z
-Vizela,Braga,norte,cl-6.scout.norte,no candidates,False,False,,,2026-12-03T02:20Z
-Alfândega da Fé,Bragança,norte,cl-6.scout.norte.2,no candidates,False,False,,,2026-12-03T02:20Z
-Bragança,Bragança,norte,cl-6.scout.norte.2,candidates,True,False,,"council, polytechnic: names only (norte f095455)",2026-12-03T02:20Z
-Carrazeda de Ansiães,Bragança,norte,cl-6.scout.norte.2,no candidates,False,False,,,2026-12-03T02:20Z
-Freixo de Espada à Cinta,Bragança,norte,cl-6.scout.norte.2,no candidates,False,False,,,2026-12-03T02:20Z
-Macedo de Cavaleiros,Bragança,norte,cl-6.scout.norte.2,no candidates,False,False,,,2026-12-03T02:20Z
-Miranda do Douro,Bragança,norte,cl-6.scout.norte.2,no candidates,False,False,,,2026-12-03T02:20Z
-Mirandela,Bragança,norte,cl-6.scout.norte.2,no candidates,False,False,,,2026-12-03T02:20Z
-Mogadouro,Bragança,norte,cl-6.scout.norte.2,no candidates,False,False,,,2026-12-03T02:20Z
-Torre de Moncorvo,Bragança,norte,cl-6.scout.norte.2,no candidates,False,False,,,2026-12-03T02:20Z
-Vila Flor,Bragança,norte,cl-6.scout.norte.2,no candidates,False,False,,,2026-12-03T02:20Z
-Vimioso,Bragança,norte,cl-6.scout.norte.2,no candidates,False,False,,,2026-12-03T02:20Z
-Vinhais,Bragança,norte,cl-6.scout.norte.2,no candidates,False,False,,,2026-12-03T02:20Z
-Belmonte,Castelo Branco,centro,cl-6.scout.centro.2,no candidates,False,False,,,2026-12-03T02:20Z
-Castelo Branco,Castelo Branco,centro,cl-6.scout.centro.2,candidates,True,False,,"council, polytechnic: names only (centro d4469fb)",2026-12-03T02:20Z
-Covilhã,Castelo Branco,centro,cl-6.scout.centro.2,no candidates,False,False,,,2026-12-03T02:20Z
-Fundão,Castelo Branco,centro,cl-6.scout.centro.2,no candidates,False,False,,,2026-12-03T02:20Z
-Idanha-a-Nova,Castelo Branco,centro,cl-6.scout.centro.2,no candidates,False,False,,,2026-12-03T02:20Z
-Oleiros,Castelo Branco,centro,cl-6.scout.centro.2,no candidates,False,False,,,2026-12-03T02:20Z
-Penamacor,Castelo Branco,centro,cl-6.scout.centro.2,no candidates,False,False,,,2026-12-03T02:20Z
-Proença-a-Nova,Castelo Branco,centro,cl-6.scout.centro.2,no candidates,False,False,,,2026-12-03T02:20Z
-Sertã,Castelo Branco,centro,cl-6.scout.centro.2,no candidates,False,False,,,2026-12-03T02:20Z
-Vila de Rei,Castelo Branco,centro,cl-6.scout.centro.2,no candidates,False,False,,,2026-12-03T02:20Z
-Vila Velha de Ródão,Castelo Branco,centro,cl-6.scout.centro.2,no candidates,False,False,,,2026-12-03T02:20Z
-Arganil,Coimbra,centro,cl-6.scout.centro,no candidates,False,False,,,2026-12-03T02:20Z
-Cantanhede,Coimbra,centro,cl-6.scout.centro,no candidates,False,False,,,2026-12-03T02:20Z
-Coimbra,Coimbra,centro,cl-6.scout.centro,candidates,True,False,,"ipn.pt, ipc.pt (centro 81b0b1b); council, university, CCDR Centro on do-not-read",2026-12-03T02:20Z
-Condeixa-a-Nova,Coimbra,centro,cl-6.scout.centro,no candidates,False,False,,,2026-12-03T02:20Z
-Figueira da Foz,Coimbra,centro,cl-6.scout.centro,no candidates,False,False,,,2026-12-03T02:20Z
-Góis,Coimbra,centro,cl-6.scout.centro,no candidates,False,False,,,2026-12-03T02:20Z
-Lousã,Coimbra,centro,cl-6.scout.centro,no candidates,False,False,,,2026-12-03T02:20Z
-Mira,Coimbra,centro,cl-6.scout.centro,no candidates,False,False,,,2026-12-03T02:20Z
-Miranda do Corvo,Coimbra,centro,cl-6.scout.centro,no candidates,False,False,,,2026-12-03T02:20Z
-Montemor-o-Velho,Coimbra,centro,cl-6.scout.centro,no candidates,False,False,,,2026-12-03T02:20Z
-Oliveira do Hospital,Coimbra,centro,cl-6.scout.centro,no candidates,False,False,,,2026-12-03T02:20Z
-Pampilhosa da Serra,Coimbra,centro,cl-6.scout.centro,no candidates,False,False,,,2026-12-03T02:20Z
-Penacova,Coimbra,centro,cl-6.scout.centro,no candidates,False,False,,,2026-12-03T02:20Z
-Penela,Coimbra,centro,cl-6.scout.centro,no candidates,False,False,,,2026-12-03T02:20Z
-Soure,Coimbra,centro,cl-6.scout.centro,no candidates,False,False,,,2026-12-03T02:20Z
-Tábua,Coimbra,centro,cl-6.scout.centro,no candidates,False,False,,,2026-12-03T02:20Z
-Vila Nova de Poiares,Coimbra,centro,cl-6.scout.centro,no candidates,False,False,,,2026-12-03T02:20Z
-Alandroal,Évora,alentejo,cl-6.scout.alentejo,read,False,False,,"named in Gesamb waste datasets read via dados.gov.pt, CC BY (alentejo 0f21948)",2026-12-03T02:20Z
-Arraiolos,Évora,alentejo,cl-6.scout.alentejo,read,False,False,,"named in Gesamb waste datasets read via dados.gov.pt, CC BY (alentejo 0f21948)",2026-12-03T02:20Z
-Borba,Évora,alentejo,cl-6.scout.alentejo,read,False,False,,"named in Gesamb waste datasets read via dados.gov.pt, CC BY (alentejo 0f21948)",2026-12-03T02:20Z
-Estremoz,Évora,alentejo,cl-6.scout.alentejo,read,False,False,,"named in Gesamb waste datasets read via dados.gov.pt, CC BY (alentejo 0f21948)",2026-12-03T02:20Z
-Évora,Évora,alentejo,cl-6.scout.alentejo,ruled,True,False,,"cm-evora.pt, ccdr-a.gov.pt, uevora.pt, pact.pt OUT for content (rights d77e0f4); official acts and notices stay",2026-12-03T02:20Z
-Montemor-o-Novo,Évora,alentejo,cl-6.scout.alentejo,read,False,False,,"named in Gesamb waste datasets read via dados.gov.pt, CC BY (alentejo 0f21948)",2026-12-03T02:20Z
-Mora,Évora,alentejo,cl-6.scout.alentejo,read,False,False,,"named in Gesamb waste datasets read via dados.gov.pt, CC BY (alentejo 0f21948)",2026-12-03T02:20Z
-Mourão,Évora,alentejo,cl-6.scout.alentejo,read,False,False,,"named in Gesamb waste datasets read via dados.gov.pt, CC BY (alentejo 0f21948)",2026-12-03T02:20Z
-Portel,Évora,alentejo,cl-6.scout.alentejo,no candidates,False,False,,,2026-12-03T02:20Z
-Redondo,Évora,alentejo,cl-6.scout.alentejo,read,False,False,,"named in Gesamb waste datasets read via dados.gov.pt, CC BY (alentejo 0f21948)",2026-12-03T02:20Z
-Reguengos de Monsaraz,Évora,alentejo,cl-6.scout.alentejo,read,False,False,,"named in Gesamb waste datasets read via dados.gov.pt, CC BY (alentejo 0f21948)",2026-12-03T02:20Z
-Vendas Novas,Évora,alentejo,cl-6.scout.alentejo,read,False,False,,"named in Gesamb waste datasets read via dados.gov.pt, CC BY (alentejo 0f21948)",2026-12-03T02:20Z
-Viana do Alentejo,Évora,alentejo,cl-6.scout.alentejo,no candidates,False,False,,,2026-12-03T02:20Z
-Vila Viçosa,Évora,alentejo,cl-6.scout.alentejo,read,False,False,,"named in Gesamb waste datasets read via dados.gov.pt, CC BY (alentejo 0f21948)",2026-12-03T02:20Z
-Albufeira,Faro,algarve,cl-6.scout.algarve,candidates,False,False,,"Câmara Municipal: name only, no URL (algarve 7a61d45)",2026-12-03T02:20Z
-Alcoutim,Faro,algarve,cl-6.scout.algarve,candidates,False,False,,"Câmara Municipal: name only, no URL (algarve 7a61d45)",2026-12-03T02:20Z
-Aljezur,Faro,algarve,cl-6.scout.algarve,candidates,False,False,,"Câmara Municipal: name only, no URL (algarve 7a61d45)",2026-12-03T02:20Z
-Castro Marim,Faro,algarve,cl-6.scout.algarve,candidates,False,False,,"Câmara Municipal: name only, no URL (algarve 7a61d45)",2026-12-03T02:20Z
-Faro,Faro,algarve,cl-6.scout.algarve,read,True,False,,"1 dados.gov.pt dataset read (Carta do Regime de Uso do Solo - Faro, DGT, CC BY); CCDR Algarve candidate; council and ualg.pt on do-not-read (algarve 7a61d45)",2026-12-03T02:22Z
-Lagoa,Faro,algarve,cl-6.scout.algarve,candidates,False,False,,"Câmara Municipal: name only, no URL (algarve 7a61d45)",2026-12-03T02:20Z
-Lagos,Faro,algarve,cl-6.scout.algarve,candidates,False,False,,"Câmara Municipal: name only, no URL (algarve 7a61d45)",2026-12-03T02:20Z
-Loulé,Faro,algarve,cl-6.scout.algarve,candidates,False,False,,NERA (nera.pt) candidate; council and Loulé Concelho Global on do-not-read (algarve 7a61d45),2026-12-03T02:22Z
-Monchique,Faro,algarve,cl-6.scout.algarve,candidates,False,False,,"Câmara Municipal: name only, no URL (algarve 7a61d45)",2026-12-03T02:20Z
-Olhão,Faro,algarve,cl-6.scout.algarve,candidates,False,False,,"Câmara Municipal: name only, no URL (algarve 7a61d45)",2026-12-03T02:20Z
-Portimão,Faro,algarve,cl-6.scout.algarve,candidates,False,False,,"Câmara Municipal: name only, no URL (algarve 7a61d45)",2026-12-03T02:20Z
-São Brás de Alportel,Faro,algarve,cl-6.scout.algarve,candidates,False,False,,"Câmara Municipal: name only, no URL (algarve 7a61d45)",2026-12-03T02:20Z
-Silves,Faro,algarve,cl-6.scout.algarve,candidates,False,False,,"Câmara Municipal: name only, no URL (algarve 7a61d45)",2026-12-03T02:20Z
-Tavira,Faro,algarve,cl-6.scout.algarve,candidates,False,False,,"Câmara Municipal: name only, no URL (algarve 7a61d45)",2026-12-03T02:20Z
-Vila do Bispo,Faro,algarve,cl-6.scout.algarve,candidates,False,False,,"Câmara Municipal: name only, no URL (algarve 7a61d45)",2026-12-03T02:20Z
-Vila Real de Santo António,Faro,algarve,cl-6.scout.algarve,candidates,False,False,,"Câmara Municipal: name only, no URL (algarve 7a61d45)",2026-12-03T02:20Z
-Aguiar da Beira,Guarda,centro,cl-6.scout.centro.2,no candidates,False,False,,,2026-12-03T02:20Z
-Almeida,Guarda,centro,cl-6.scout.centro.2,no candidates,False,False,,,2026-12-03T02:20Z
-Celorico da Beira,Guarda,centro,cl-6.scout.centro.2,no candidates,False,False,,,2026-12-03T02:20Z
-Figueira de Castelo Rodrigo,Guarda,centro,cl-6.scout.centro.2,no candidates,False,False,,,2026-12-03T02:20Z
-Fornos de Algodres,Guarda,centro,cl-6.scout.centro.2,no candidates,False,False,,,2026-12-03T02:20Z
-Gouveia,Guarda,centro,cl-6.scout.centro.2,no candidates,False,False,,,2026-12-03T02:20Z
-Guarda,Guarda,centro,cl-6.scout.centro.2,candidates,True,False,,"council, polytechnic: names only (centro d4469fb)",2026-12-03T02:20Z
-Manteigas,Guarda,centro,cl-6.scout.centro.2,no candidates,False,False,,,2026-12-03T02:20Z
-Mêda,Guarda,centro,cl-6.scout.centro.2,no candidates,False,False,,,2026-12-03T02:20Z
-Pinhel,Guarda,centro,cl-6.scout.centro.2,no candidates,False,False,,,2026-12-03T02:20Z
-Sabugal,Guarda,centro,cl-6.scout.centro.2,no candidates,False,False,,,2026-12-03T02:20Z
-Seia,Guarda,centro,cl-6.scout.centro.2,no candidates,False,False,,,2026-12-03T02:20Z
-Trancoso,Guarda,centro,cl-6.scout.centro.2,no candidates,False,False,,,2026-12-03T02:20Z
-Vila Nova de Foz Côa,Guarda,centro,cl-6.scout.centro.2,no candidates,False,False,,,2026-12-03T02:20Z
-Alcobaça,Leiria,centro,cl-6.scout.centro,no candidates,False,False,,,2026-12-03T02:20Z
-Alvaiázere,Leiria,centro,cl-6.scout.centro,no candidates,False,False,,,2026-12-03T02:20Z
-Ansião,Leiria,centro,cl-6.scout.centro,no candidates,False,False,,,2026-12-03T02:20Z
-Batalha,Leiria,centro,cl-6.scout.centro,no candidates,False,False,,,2026-12-03T02:20Z
-Bombarral,Leiria,centro,cl-6.scout.centro,no candidates,False,False,,,2026-12-03T02:20Z
-Caldas da Rainha,Leiria,centro,cl-6.scout.centro,no candidates,False,False,,,2026-12-03T02:20Z
-Castanheira de Pera,Leiria,centro,cl-6.scout.centro,no candidates,False,False,,,2026-12-03T02:20Z
-Figueiró dos Vinhos,Leiria,centro,cl-6.scout.centro,no candidates,False,False,,,2026-12-03T02:20Z
-Leiria,Leiria,centro,cl-6.scout.centro,candidates,True,False,,"council, polytechnic: names only (centro d4469fb)",2026-12-03T02:20Z
-Marinha Grande,Leiria,centro,cl-6.scout.centro,no candidates,False,False,,,2026-12-03T02:20Z
-Nazaré,Leiria,centro,cl-6.scout.centro,no candidates,False,False,,,2026-12-03T02:20Z
-Óbidos,Leiria,centro,cl-6.scout.centro,no candidates,False,False,,,2026-12-03T02:20Z
-Pedrógão Grande,Leiria,centro,cl-6.scout.centro,no candidates,False,False,,,2026-12-03T02:20Z
-Peniche,Leiria,centro,cl-6.scout.centro,no candidates,False,False,,,2026-12-03T02:20Z
-Pombal,Leiria,centro,cl-6.scout.centro,no candidates,False,False,,,2026-12-03T02:20Z
-Porto de Mós,Leiria,centro,cl-6.scout.centro,no candidates,False,False,,,2026-12-03T02:20Z
-Alenquer,Lisboa,lvt,cl-6.scout.lvt,no candidates,False,False,,,2026-12-03T02:20Z
-Amadora,Lisboa,lvt,cl-6.scout.lvt,no candidates,False,False,,,2026-12-03T02:20Z
-Arruda dos Vinhos,Lisboa,lvt,cl-6.scout.lvt,no candidates,False,False,,,2026-12-03T02:20Z
-Azambuja,Lisboa,lvt,cl-6.scout.lvt,no candidates,False,False,,,2026-12-03T02:20Z
-Cadaval,Lisboa,lvt,cl-6.scout.lvt,no candidates,False,False,,,2026-12-03T02:20Z
-Cascais,Lisboa,lvt,cl-6.scout.lvt,no candidates,False,False,,,2026-12-03T02:20Z
-Lisboa,Lisboa,lvt,cl-6.scout.lvt,candidates,True,False,,"ccdr-lvt.pt, ulisboa.pt, unicornfactorylisboa.com (ruled by rights), cp.pt, cruzvermelha.pt, visitlisboa.com (lvt bb88850)",2026-12-03T02:20Z
-Loures,Lisboa,lvt,cl-6.scout.lvt,no candidates,False,False,,,2026-12-03T02:20Z
-Lourinhã,Lisboa,lvt,cl-6.scout.lvt,no candidates,False,False,,,2026-12-03T02:20Z
-Mafra,Lisboa,lvt,cl-6.scout.lvt,no candidates,False,False,,,2026-12-03T02:20Z
-Odivelas,Lisboa,lvt,cl-6.scout.lvt,no candidates,False,False,,,2026-12-03T02:20Z
-Oeiras,Lisboa,lvt,cl-6.scout.lvt,no candidates,False,False,,,2026-12-03T02:20Z
-Sintra,Lisboa,lvt,cl-6.scout.lvt,no candidates,False,False,,,2026-12-03T02:20Z
-Sobral de Monte Agraço,Lisboa,lvt,cl-6.scout.lvt,no candidates,False,False,,,2026-12-03T02:20Z
-Torres Vedras,Lisboa,lvt,cl-6.scout.lvt,no candidates,False,False,,,2026-12-03T02:20Z
-Vila Franca de Xira,Lisboa,lvt,cl-6.scout.lvt,no candidates,False,False,,,2026-12-03T02:20Z
-Alter do Chão,Portalegre,alentejo,cl-6.scout.alentejo.2,no candidates,False,False,,,2026-12-03T02:20Z
-Arronches,Portalegre,alentejo,cl-6.scout.alentejo.2,no candidates,False,False,,,2026-12-03T02:20Z
-Avis,Portalegre,alentejo,cl-6.scout.alentejo.2,no candidates,False,False,,,2026-12-03T02:20Z
-Campo Maior,Portalegre,alentejo,cl-6.scout.alentejo.2,no candidates,False,False,,,2026-12-03T02:20Z
-Castelo de Vide,Portalegre,alentejo,cl-6.scout.alentejo.2,no candidates,False,False,,,2026-12-03T02:20Z
-Crato,Portalegre,alentejo,cl-6.scout.alentejo.2,no candidates,False,False,,,2026-12-03T02:20Z
-Elvas,Portalegre,alentejo,cl-6.scout.alentejo.2,no candidates,False,False,,,2026-12-03T02:20Z
-Fronteira,Portalegre,alentejo,cl-6.scout.alentejo.2,no candidates,False,False,,,2026-12-03T02:20Z
-Gavião,Portalegre,alentejo,cl-6.scout.alentejo.2,no candidates,False,False,,,2026-12-03T02:20Z
-Marvão,Portalegre,alentejo,cl-6.scout.alentejo.2,no candidates,False,False,,,2026-12-03T02:20Z
-Monforte,Portalegre,alentejo,cl-6.scout.alentejo.2,no candidates,False,False,,,2026-12-03T02:20Z
-Nisa,Portalegre,alentejo,cl-6.scout.alentejo.2,no candidates,False,False,,,2026-12-03T02:20Z
-Ponte de Sor,Portalegre,alentejo,cl-6.scout.alentejo.2,no candidates,False,False,,,2026-12-03T02:20Z
-Portalegre,Portalegre,alentejo,cl-6.scout.alentejo.2,candidates,True,False,,"council, polytechnic, CIM, NERPOR: names only, unverified (alentejo 9094ea9)",2026-12-03T02:20Z
-Sousel,Portalegre,alentejo,cl-6.scout.alentejo.2,no candidates,False,False,,,2026-12-03T02:20Z
-Amarante,Porto,norte,cl-6.scout.norte.2,no candidates,False,False,,,2026-12-03T02:20Z
-Baião,Porto,norte,cl-6.scout.norte.2,no candidates,False,False,,,2026-12-03T02:20Z
-Felgueiras,Porto,norte,cl-6.scout.norte.2,no candidates,False,False,,,2026-12-03T02:20Z
-Gondomar,Porto,norte,cl-6.scout.norte.2,no candidates,False,False,,,2026-12-03T02:20Z
-Lousada,Porto,norte,cl-6.scout.norte.2,no candidates,False,False,,,2026-12-03T02:20Z
-Maia,Porto,norte,cl-6.scout.norte.2,no candidates,False,False,,,2026-12-03T02:20Z
-Marco de Canaveses,Porto,norte,cl-6.scout.norte.2,no candidates,False,False,,,2026-12-03T02:20Z
-Matosinhos,Porto,norte,cl-6.scout.norte.2,no candidates,False,False,,,2026-12-03T02:20Z
-Paços de Ferreira,Porto,norte,cl-6.scout.norte.2,no candidates,False,False,,,2026-12-03T02:20Z
-Paredes,Porto,norte,cl-6.scout.norte.2,no candidates,False,False,,,2026-12-03T02:20Z
-Penafiel,Porto,norte,cl-6.scout.norte.2,no candidates,False,False,,,2026-12-03T02:20Z
-Porto,Porto,norte,cl-6.scout.norte.2,candidates,True,False,,"porto.pt, portodigital.pt, inesctec.pt, uptec.up.pt, fraunhofer.pt (norte 61b9abe); reuse not found",2026-12-03T02:20Z
-Póvoa de Varzim,Porto,norte,cl-6.scout.norte.2,no candidates,False,False,,,2026-12-03T02:20Z
-Santo Tirso,Porto,norte,cl-6.scout.norte.2,no candidates,False,False,,,2026-12-03T02:20Z
-Trofa,Porto,norte,cl-6.scout.norte.2,no candidates,False,False,,,2026-12-03T02:20Z
-Valongo,Porto,norte,cl-6.scout.norte.2,no candidates,False,False,,,2026-12-03T02:20Z
-Vila do Conde,Porto,norte,cl-6.scout.norte.2,no candidates,False,False,,,2026-12-03T02:20Z
-Vila Nova de Gaia,Porto,norte,cl-6.scout.norte.2,no candidates,False,False,,,2026-12-03T02:20Z
-Abrantes,Santarém,lvt,cl-6.scout.lvt.2,no candidates,False,False,,,2026-12-03T02:20Z
-Alcanena,Santarém,lvt,cl-6.scout.lvt.2,no candidates,False,False,,,2026-12-03T02:20Z
-Almeirim,Santarém,lvt,cl-6.scout.lvt.2,no candidates,False,False,,,2026-12-03T02:20Z
-Alpiarça,Santarém,lvt,cl-6.scout.lvt.2,no candidates,False,False,,,2026-12-03T02:20Z
-Benavente,Santarém,lvt,cl-6.scout.lvt.2,no candidates,False,False,,,2026-12-03T02:20Z
-Cartaxo,Santarém,lvt,cl-6.scout.lvt.2,no candidates,False,False,,,2026-12-03T02:20Z
-Chamusca,Santarém,lvt,cl-6.scout.lvt.2,no candidates,False,False,,,2026-12-03T02:20Z
-Constância,Santarém,lvt,cl-6.scout.lvt.2,no candidates,False,False,,,2026-12-03T02:20Z
-Coruche,Santarém,lvt,cl-6.scout.lvt.2,no candidates,False,False,,,2026-12-03T02:20Z
-Entroncamento,Santarém,lvt,cl-6.scout.lvt.2,no candidates,False,False,,,2026-12-03T02:20Z
-Ferreira do Zêzere,Santarém,lvt,cl-6.scout.lvt.2,no candidates,False,False,,,2026-12-03T02:20Z
-Golegã,Santarém,lvt,cl-6.scout.lvt.2,no candidates,False,False,,,2026-12-03T02:20Z
-Mação,Santarém,lvt,cl-6.scout.lvt.2,no candidates,False,False,,,2026-12-03T02:20Z
-Ourém,Santarém,lvt,cl-6.scout.lvt.2,no candidates,False,False,,,2026-12-03T02:20Z
-Rio Maior,Santarém,lvt,cl-6.scout.lvt.2,no candidates,False,False,,,2026-12-03T02:20Z
-Salvaterra de Magos,Santarém,lvt,cl-6.scout.lvt.2,no candidates,False,False,,,2026-12-03T02:20Z
-Santarém,Santarém,lvt,cl-6.scout.lvt.2,no candidates,True,False,,,2026-12-03T02:20Z
-Sardoal,Santarém,lvt,cl-6.scout.lvt.2,no candidates,False,False,,,2026-12-03T02:20Z
-Tomar,Santarém,lvt,cl-6.scout.lvt.2,no candidates,False,False,,,2026-12-03T02:20Z
-Torres Novas,Santarém,lvt,cl-6.scout.lvt.2,no candidates,False,False,,,2026-12-03T02:20Z
-Vila Nova da Barquinha,Santarém,lvt,cl-6.scout.lvt.2,no candidates,False,False,,,2026-12-03T02:20Z
-Alcácer do Sal,Setúbal,lvt,cl-6.scout.lvt.2,no candidates,False,False,,,2026-12-03T02:20Z
-Alcochete,Setúbal,lvt,cl-6.scout.lvt.2,no candidates,False,False,,,2026-12-03T02:20Z
-Almada,Setúbal,lvt,cl-6.scout.lvt.2,no candidates,False,False,,,2026-12-03T02:20Z
-Barreiro,Setúbal,lvt,cl-6.scout.lvt.2,no candidates,False,False,,,2026-12-03T02:20Z
-Grândola,Setúbal,lvt,cl-6.scout.lvt.2,no candidates,False,False,,,2026-12-03T02:20Z
-Moita,Setúbal,lvt,cl-6.scout.lvt.2,no candidates,False,False,,,2026-12-03T02:20Z
-Montijo,Setúbal,lvt,cl-6.scout.lvt.2,no candidates,False,False,,,2026-12-03T02:20Z
-Palmela,Setúbal,lvt,cl-6.scout.lvt.2,no candidates,False,False,,,2026-12-03T02:20Z
-Santiago do Cacém,Setúbal,lvt,cl-6.scout.lvt.2,no candidates,False,False,,,2026-12-03T02:20Z
-Seixal,Setúbal,lvt,cl-6.scout.lvt.2,no candidates,False,False,,,2026-12-03T02:20Z
-Sesimbra,Setúbal,lvt,cl-6.scout.lvt.2,no candidates,False,False,,,2026-12-03T02:20Z
-Setúbal,Setúbal,lvt,cl-6.scout.lvt.2,no candidates,True,False,,,2026-12-03T02:20Z
-Sines,Setúbal,lvt,cl-6.scout.lvt.2,no candidates,False,False,,,2026-12-03T02:20Z
-Arcos de Valdevez,Viana do Castelo,norte,cl-6.scout.norte,no candidates,False,False,,,2026-12-03T02:20Z
-Caminha,Viana do Castelo,norte,cl-6.scout.norte,no candidates,False,False,,,2026-12-03T02:20Z
-Melgaço,Viana do Castelo,norte,cl-6.scout.norte,no candidates,False,False,,,2026-12-03T02:20Z
-Monção,Viana do Castelo,norte,cl-6.scout.norte,no candidates,False,False,,,2026-12-03T02:20Z
-Paredes de Coura,Viana do Castelo,norte,cl-6.scout.norte,no candidates,False,False,,,2026-12-03T02:20Z
-Ponte da Barca,Viana do Castelo,norte,cl-6.scout.norte,no candidates,False,False,,,2026-12-03T02:20Z
-Ponte de Lima,Viana do Castelo,norte,cl-6.scout.norte,no candidates,False,False,,,2026-12-03T02:20Z
-Valença,Viana do Castelo,norte,cl-6.scout.norte,no candidates,False,False,,,2026-12-03T02:20Z
-Viana do Castelo,Viana do Castelo,norte,cl-6.scout.norte,candidates,True,False,,"council, polytechnic: names only (norte f095455)",2026-12-03T02:20Z
-Vila Nova de Cerveira,Viana do Castelo,norte,cl-6.scout.norte,no candidates,False,False,,,2026-12-03T02:20Z
-Alijó,Vila Real,norte,cl-6.scout.norte.2,no candidates,False,False,,,2026-12-03T02:20Z
-Boticas,Vila Real,norte,cl-6.scout.norte.2,no candidates,False,False,,,2026-12-03T02:20Z
-Chaves,Vila Real,norte,cl-6.scout.norte.2,no candidates,False,False,,,2026-12-03T02:20Z
-Mesão Frio,Vila Real,norte,cl-6.scout.norte.2,no candidates,False,False,,,2026-12-03T02:20Z
-Mondim de Basto,Vila Real,norte,cl-6.scout.norte.2,no candidates,False,False,,,2026-12-03T02:20Z
-Montalegre,Vila Real,norte,cl-6.scout.norte.2,no candidates,False,False,,,2026-12-03T02:20Z
-Murça,Vila Real,norte,cl-6.scout.norte.2,no candidates,False,False,,,2026-12-03T02:20Z
-Peso da Régua,Vila Real,norte,cl-6.scout.norte.2,no candidates,False,False,,,2026-12-03T02:20Z
-Ribeira de Pena,Vila Real,norte,cl-6.scout.norte.2,no candidates,False,False,,,2026-12-03T02:20Z
-Sabrosa,Vila Real,norte,cl-6.scout.norte.2,no candidates,False,False,,,2026-12-03T02:20Z
-Santa Marta de Penaguião,Vila Real,norte,cl-6.scout.norte.2,no candidates,False,False,,,2026-12-03T02:20Z
-Valpaços,Vila Real,norte,cl-6.scout.norte.2,no candidates,False,False,,,2026-12-03T02:20Z
-Vila Pouca de Aguiar,Vila Real,norte,cl-6.scout.norte.2,no candidates,False,False,,,2026-12-03T02:20Z
-Vila Real,Vila Real,norte,cl-6.scout.norte.2,candidates,True,False,,council: name only; UTAD listed (norte f095455),2026-12-03T02:20Z
-Armamar,Viseu,centro,cl-6.scout.centro.2,no candidates,False,False,,,2026-12-03T02:20Z
-Carregal do Sal,Viseu,centro,cl-6.scout.centro.2,no candidates,False,False,,,2026-12-03T02:20Z
-Castro Daire,Viseu,centro,cl-6.scout.centro.2,no candidates,False,False,,,2026-12-03T02:20Z
-Cinfães,Viseu,centro,cl-6.scout.centro.2,no candidates,False,False,,,2026-12-03T02:20Z
-Lamego,Viseu,centro,cl-6.scout.centro.2,no candidates,False,False,,,2026-12-03T02:20Z
-Mangualde,Viseu,centro,cl-6.scout.centro.2,no candidates,False,False,,,2026-12-03T02:20Z
-Moimenta da Beira,Viseu,centro,cl-6.scout.centro.2,no candidates,False,False,,,2026-12-03T02:20Z
-Mortágua,Viseu,centro,cl-6.scout.centro.2,no candidates,False,False,,,2026-12-03T02:20Z
-Nelas,Viseu,centro,cl-6.scout.centro.2,no candidates,False,False,,,2026-12-03T02:20Z
-Oliveira de Frades,Viseu,centro,cl-6.scout.centro.2,no candidates,False,False,,,2026-12-03T02:20Z
-Penalva do Castelo,Viseu,centro,cl-6.scout.centro.2,no candidates,False,False,,,2026-12-03T02:20Z
-Penedono,Viseu,centro,cl-6.scout.centro.2,no candidates,False,False,,,2026-12-03T02:20Z
-Resende,Viseu,centro,cl-6.scout.centro.2,no candidates,False,False,,,2026-12-03T02:20Z
-Santa Comba Dão,Viseu,centro,cl-6.scout.centro.2,no candidates,False,False,,,2026-12-03T02:20Z
-São João da Pesqueira,Viseu,centro,cl-6.scout.centro.2,no candidates,False,False,,,2026-12-03T02:20Z
-São Pedro do Sul,Viseu,centro,cl-6.scout.centro.2,no candidates,False,False,,,2026-12-03T02:20Z
-Sátão,Viseu,centro,cl-6.scout.centro.2,no candidates,False,False,,,2026-12-03T02:20Z
-Sernancelhe,Viseu,centro,cl-6.scout.centro.2,no candidates,False,False,,,2026-12-03T02:20Z
-Tabuaço,Viseu,centro,cl-6.scout.centro.2,no candidates,False,False,,,2026-12-03T02:20Z
-Tarouca,Viseu,centro,cl-6.scout.centro.2,no candidates,False,False,,,2026-12-03T02:20Z
-Tondela,Viseu,centro,cl-6.scout.centro.2,no candidates,False,False,,,2026-12-03T02:20Z
-Vila Nova de Paiva,Viseu,centro,cl-6.scout.centro.2,no candidates,False,False,,,2026-12-03T02:20Z
-Viseu,Viseu,centro,cl-6.scout.centro.2,candidates,True,False,,council: name only (centro d4469fb); polytechnic bars Claude,2026-12-03T02:20Z
-Vouzela,Viseu,centro,cl-6.scout.centro.2,no candidates,False,False,,,2026-12-03T02:20Z
-Angra do Heroísmo,Região Autónoma dos Açores,acores,cl-6.scout.acores,candidates,False,True,,council: name only (acores 68a7c4f),2026-12-03T02:20Z
-Calheta (São Jorge),Região Autónoma dos Açores,acores,cl-6.scout.acores,no candidates,False,False,,,2026-12-03T02:20Z
-Corvo,Região Autónoma dos Açores,acores,cl-6.scout.acores,no candidates,False,False,,,2026-12-03T02:20Z
-Horta,Região Autónoma dos Açores,acores,cl-6.scout.acores,candidates,False,True,,council: name only (acores 68a7c4f),2026-12-03T02:20Z
-Lagoa (Açores),Região Autónoma dos Açores,acores,cl-6.scout.acores,no candidates,False,False,,,2026-12-03T02:20Z
-Lajes das Flores,Região Autónoma dos Açores,acores,cl-6.scout.acores,no candidates,False,False,,,2026-12-03T02:20Z
-Lajes do Pico,Região Autónoma dos Açores,acores,cl-6.scout.acores,no candidates,False,False,,,2026-12-03T02:20Z
-Madalena,Região Autónoma dos Açores,acores,cl-6.scout.acores,no candidates,False,False,,,2026-12-03T02:20Z
-Nordeste,Região Autónoma dos Açores,acores,cl-6.scout.acores,no candidates,False,False,,,2026-12-03T02:20Z
-Ponta Delgada,Região Autónoma dos Açores,acores,cl-6.scout.acores,read,False,True,,"road network dataset on dados.gov.pt, CC BY, read 2026-12-02 (acores 560527b)",2026-12-03T02:20Z
-Povoação,Região Autónoma dos Açores,acores,cl-6.scout.acores,no candidates,False,False,,,2026-12-03T02:20Z
-Praia da Vitória,Região Autónoma dos Açores,acores,cl-6.scout.acores,no candidates,False,False,,,2026-12-03T02:20Z
-Ribeira Grande,Região Autónoma dos Açores,acores,cl-6.scout.acores,no candidates,False,False,,,2026-12-03T02:20Z
-Santa Cruz da Graciosa,Região Autónoma dos Açores,acores,cl-6.scout.acores,no candidates,False,False,,,2026-12-03T02:20Z
-Santa Cruz das Flores,Região Autónoma dos Açores,acores,cl-6.scout.acores,no candidates,False,False,,,2026-12-03T02:20Z
-São Roque do Pico,Região Autónoma dos Açores,acores,cl-6.scout.acores,no candidates,False,False,,,2026-12-03T02:20Z
-Velas,Região Autónoma dos Açores,acores,cl-6.scout.acores,no candidates,False,False,,,2026-12-03T02:20Z
-Vila do Porto,Região Autónoma dos Açores,acores,cl-6.scout.acores,no candidates,False,False,,,2026-12-03T02:20Z
-Vila Franca do Campo,Região Autónoma dos Açores,acores,cl-6.scout.acores,no candidates,False,False,,,2026-12-03T02:20Z
-Calheta (Madeira),Região Autónoma da Madeira,madeira,cl-6.scout.madeira,no candidates,False,False,,,2026-12-03T02:20Z
-Câmara de Lobos,Região Autónoma da Madeira,madeira,cl-6.scout.madeira,no candidates,False,False,,,2026-12-03T02:20Z
-Funchal,Região Autónoma da Madeira,madeira,cl-6.scout.madeira,candidates,False,True,,"council, regional government, regional statistics, ACIF: names only (madeira c494519)",2026-12-03T02:20Z
-Machico,Região Autónoma da Madeira,madeira,cl-6.scout.madeira,no candidates,False,False,,,2026-12-03T02:20Z
-Ponta do Sol,Região Autónoma da Madeira,madeira,cl-6.scout.madeira,no candidates,False,False,,,2026-12-03T02:20Z
-Porto Moniz,Região Autónoma da Madeira,madeira,cl-6.scout.madeira,no candidates,False,False,,,2026-12-03T02:20Z
-Porto Santo,Região Autónoma da Madeira,madeira,cl-6.scout.madeira,no candidates,False,False,,,2026-12-03T02:20Z
-Ribeira Brava,Região Autónoma da Madeira,madeira,cl-6.scout.madeira,no candidates,False,False,,,2026-12-03T02:20Z
-Santa Cruz,Região Autónoma da Madeira,madeira,cl-6.scout.madeira,no candidates,False,False,,,2026-12-03T02:20Z
-Santana,Região Autónoma da Madeira,madeira,cl-6.scout.madeira,no candidates,False,False,,,2026-12-03T02:20Z
-São Vicente,Região Autónoma da Madeira,madeira,cl-6.scout.madeira,no candidates,False,False,,,2026-12-03T02:20Z
+municipality,district,region,scout,status,is_district_capital,is_regional_seat,code_dicofre,osm_relation,name_match,note,last_change_utc,code_note
+Águeda,Aveiro,centro,cl-6.scout.centro,no candidates,False,False,0101,5325139,exact,,2026-12-03T02:53Z,
+Albergaria-a-Velha,Aveiro,centro,cl-6.scout.centro,no candidates,False,False,0102,5321484,exact,,2026-12-03T02:53Z,
+Anadia,Aveiro,centro,cl-6.scout.centro,no candidates,False,False,0103,5325844,exact,,2026-12-03T02:53Z,
+Arouca,Aveiro,centro,cl-6.scout.centro,no candidates,False,False,0104,3920278,exact,,2026-12-03T02:53Z,
+Aveiro,Aveiro,centro,cl-6.scout.centro,candidates,True,False,0105,5325138,exact,"ua.pt, it.pt, cm-aveiro.pt (centro 81b0b1b); reuse not found",2026-12-03T02:53Z,
+Castelo de Paiva,Aveiro,centro,cl-6.scout.centro,no candidates,False,False,0106,3603032,exact,,2026-12-03T02:53Z,
+Espinho,Aveiro,centro,cl-6.scout.centro,no candidates,False,False,0107,5312120,exact,,2026-12-03T02:53Z,
+Estarreja,Aveiro,centro,cl-6.scout.centro,no candidates,False,False,0108,5321485,exact,,2026-12-03T02:53Z,
+Ílhavo,Aveiro,centro,cl-6.scout.centro,no candidates,False,False,0110,5325848,exact,,2026-12-03T02:53Z,
+Mealhada,Aveiro,centro,cl-6.scout.centro,no candidates,False,False,0111,5325845,exact,,2026-12-03T02:53Z,
+Murtosa,Aveiro,centro,cl-6.scout.centro,no candidates,False,False,0112,5321486,exact,,2026-12-03T02:53Z,
+Oliveira de Azeméis,Aveiro,centro,cl-6.scout.centro,no candidates,False,False,0113,5321369,exact,,2026-12-03T02:53Z,
+Oliveira do Bairro,Aveiro,centro,cl-6.scout.centro,no candidates,False,False,0114,5325846,exact,,2026-12-03T02:53Z,
+Ovar,Aveiro,centro,cl-6.scout.centro,no candidates,False,False,0115,5320066,exact,,2026-12-03T02:53Z,
+Santa Maria da Feira,Aveiro,centro,cl-6.scout.centro,no candidates,False,False,0109,5312121,exact,,2026-12-03T02:53Z,
+São João da Madeira,Aveiro,centro,cl-6.scout.centro,no candidates,False,False,0116,5320067,exact,,2026-12-03T02:53Z,
+Sever do Vouga,Aveiro,centro,cl-6.scout.centro,no candidates,False,False,0117,5321487,exact,,2026-12-03T02:53Z,
+Vagos,Aveiro,centro,cl-6.scout.centro,no candidates,False,False,0118,5325847,exact,,2026-12-03T02:53Z,
+Vale de Cambra,Aveiro,centro,cl-6.scout.centro,no candidates,False,False,0119,5321370,exact,,2026-12-03T02:53Z,
+Aljustrel,Beja,alentejo,cl-6.scout.alentejo.2,no candidates,False,False,0201,5403265,exact,,2026-12-03T02:53Z,
+Almodôvar,Beja,alentejo,cl-6.scout.alentejo.2,no candidates,False,False,0202,5403266,exact,,2026-12-03T02:53Z,
+Alvito,Beja,alentejo,cl-6.scout.alentejo.2,no candidates,False,False,0203,5403267,exact,,2026-12-03T02:53Z,
+Barrancos,Beja,alentejo,cl-6.scout.alentejo.2,no candidates,False,False,0204,5403214,exact,,2026-12-03T02:53Z,
+Beja,Beja,alentejo,cl-6.scout.alentejo.2,candidates,True,False,0205,5403215,exact,"council, polytechnic, CIM, NERBE: names only, unverified (alentejo 9094ea9)",2026-12-03T02:53Z,
+Castro Verde,Beja,alentejo,cl-6.scout.alentejo.2,no candidates,False,False,0206,5403268,exact,,2026-12-03T02:53Z,
+Cuba,Beja,alentejo,cl-6.scout.alentejo.2,no candidates,False,False,0207,5403216,exact,,2026-12-03T02:53Z,
+Ferreira do Alentejo,Beja,alentejo,cl-6.scout.alentejo.2,no candidates,False,False,0208,5403269,exact,,2026-12-03T02:53Z,
+Mértola,Beja,alentejo,cl-6.scout.alentejo.2,no candidates,False,False,0209,5403218,exact,,2026-12-03T02:53Z,
+Moura,Beja,alentejo,cl-6.scout.alentejo.2,no candidates,False,False,0210,5403217,exact,,2026-12-03T02:53Z,
+Odemira,Beja,alentejo,cl-6.scout.alentejo.2,no candidates,False,False,0211,5403270,exact,,2026-12-03T02:53Z,
+Ourique,Beja,alentejo,cl-6.scout.alentejo.2,no candidates,False,False,0212,5403271,exact,,2026-12-03T02:53Z,
+Serpa,Beja,alentejo,cl-6.scout.alentejo.2,no candidates,False,False,0213,5403219,exact,,2026-12-03T02:53Z,
+Vidigueira,Beja,alentejo,cl-6.scout.alentejo.2,no candidates,False,False,0214,5403220,exact,,2026-12-03T02:53Z,
+Amares,Braga,norte,cl-6.scout.norte,no candidates,False,False,0301,4168911,exact,,2026-12-03T02:53Z,
+Barcelos,Braga,norte,cl-6.scout.norte,no candidates,False,False,0302,3737586,exact,,2026-12-03T02:53Z,
+Braga,Braga,norte,cl-6.scout.norte,candidates,True,False,0303,4115866,exact,"cm-braga.pt, startupbraga.com (norte 61b9abe); reuse not found",2026-12-03T02:53Z,
+Cabeceiras de Basto,Braga,norte,cl-6.scout.norte,no candidates,False,False,0304,4021970,exact,,2026-12-03T02:53Z,
+Celorico de Basto,Braga,norte,cl-6.scout.norte,no candidates,False,False,0305,4175471,exact,,2026-12-03T02:53Z,
+Esposende,Braga,norte,cl-6.scout.norte,no candidates,False,False,0306,3741420,exact,,2026-12-03T02:53Z,
+Fafe,Braga,norte,cl-6.scout.norte,no candidates,False,False,0307,4172448,exact,,2026-12-03T02:53Z,
+Guimarães,Braga,norte,cl-6.scout.norte,no candidates,False,False,0308,3924938,exact,,2026-12-03T02:53Z,
+Póvoa de Lanhoso,Braga,norte,cl-6.scout.norte,no candidates,False,False,0309,4169617,exact,,2026-12-03T02:53Z,
+Terras de Bouro,Braga,norte,cl-6.scout.norte,no candidates,False,False,0310,3872426,exact,,2026-12-03T02:53Z,
+Vieira do Minho,Braga,norte,cl-6.scout.norte,no candidates,False,False,0311,4021936,exact,,2026-12-03T02:53Z,
+Vila Nova de Famalicão,Braga,norte,cl-6.scout.norte,no candidates,False,False,0312,4032838,exact,,2026-12-03T02:53Z,
+Vila Verde,Braga,norte,cl-6.scout.norte,no candidates,False,False,0313,3864604,exact,,2026-12-03T02:53Z,
+Vizela,Braga,norte,cl-6.scout.norte,no candidates,False,False,0314,3924925,exact,,2026-12-03T02:53Z,
+Alfândega da Fé,Bragança,norte,cl-6.scout.norte.2,no candidates,False,False,0401,5246326,exact,,2026-12-03T02:53Z,
+Bragança,Bragança,norte,cl-6.scout.norte.2,candidates,True,False,0402,5245345,exact,"council, polytechnic: names only (norte f095455)",2026-12-03T02:53Z,
+Carrazeda de Ansiães,Bragança,norte,cl-6.scout.norte.2,no candidates,False,False,0403,5248377,exact,,2026-12-03T02:53Z,
+Freixo de Espada à Cinta,Bragança,norte,cl-6.scout.norte.2,no candidates,False,False,0404,3363909,exact,,2026-12-03T02:53Z,
+Macedo de Cavaleiros,Bragança,norte,cl-6.scout.norte.2,no candidates,False,False,0405,5246327,exact,,2026-12-03T02:53Z,
+Miranda do Douro,Bragança,norte,cl-6.scout.norte.2,no candidates,False,False,0406,5245346,exact,,2026-12-03T02:53Z,
+Mirandela,Bragança,norte,cl-6.scout.norte.2,no candidates,False,False,0407,5248378,exact,,2026-12-03T02:53Z,
+Mogadouro,Bragança,norte,cl-6.scout.norte.2,no candidates,False,False,0408,3360572,exact,,2026-12-03T02:53Z,
+Torre de Moncorvo,Bragança,norte,cl-6.scout.norte.2,no candidates,False,False,0409,3359993,exact,,2026-12-03T02:53Z,
+Vila Flor,Bragança,norte,cl-6.scout.norte.2,no candidates,False,False,0410,5248379,exact,,2026-12-03T02:53Z,
+Vimioso,Bragança,norte,cl-6.scout.norte.2,no candidates,False,False,0411,5245347,exact,,2026-12-03T02:53Z,
+Vinhais,Bragança,norte,cl-6.scout.norte.2,no candidates,False,False,0412,5245348,exact,,2026-12-03T02:53Z,
+Belmonte,Castelo Branco,centro,cl-6.scout.centro.2,no candidates,False,False,0501,5380921,exact,,2026-12-03T02:53Z,
+Castelo Branco,Castelo Branco,centro,cl-6.scout.centro.2,candidates,True,False,0502,5396187,exact,"council, polytechnic: names only (centro d4469fb)",2026-12-03T02:53Z,
+Covilhã,Castelo Branco,centro,cl-6.scout.centro.2,no candidates,False,False,0503,5384331,exact,,2026-12-03T02:53Z,
+Fundão,Castelo Branco,centro,cl-6.scout.centro.2,no candidates,False,False,0504,5240988,exact,,2026-12-03T02:53Z,
+Idanha-a-Nova,Castelo Branco,centro,cl-6.scout.centro.2,no candidates,False,False,0505,5395738,exact,,2026-12-03T02:53Z,
+Oleiros,Castelo Branco,centro,cl-6.scout.centro.2,no candidates,False,False,0506,5396188,exact,,2026-12-03T02:53Z,
+Penamacor,Castelo Branco,centro,cl-6.scout.centro.2,no candidates,False,False,0507,5395739,exact,,2026-12-03T02:53Z,
+Proença-a-Nova,Castelo Branco,centro,cl-6.scout.centro.2,no candidates,False,False,0508,5396189,exact,,2026-12-03T02:53Z,
+Sertã,Castelo Branco,centro,cl-6.scout.centro.2,no candidates,False,False,0509,5396190,exact,,2026-12-03T02:53Z,
+Vila de Rei,Castelo Branco,centro,cl-6.scout.centro.2,no candidates,False,False,0510,5396192,exact,,2026-12-03T02:53Z,
+Vila Velha de Ródão,Castelo Branco,centro,cl-6.scout.centro.2,no candidates,False,False,0511,5396191,exact,,2026-12-03T02:53Z,
+Arganil,Coimbra,centro,cl-6.scout.centro,no candidates,False,False,0601,5395069,exact,,2026-12-03T02:53Z,
+Cantanhede,Coimbra,centro,cl-6.scout.centro,no candidates,False,False,0602,5377896,exact,,2026-12-03T02:53Z,
+Coimbra,Coimbra,centro,cl-6.scout.centro,candidates,True,False,0603,5379538,exact,"ipn.pt, ipc.pt (centro 81b0b1b); council, university, CCDR Centro on do-not-read",2026-12-03T02:53Z,
+Condeixa-a-Nova,Coimbra,centro,cl-6.scout.centro,no candidates,False,False,0604,5379539,exact,,2026-12-03T02:53Z,
+Figueira da Foz,Coimbra,centro,cl-6.scout.centro,no candidates,False,False,0605,5378424,exact,,2026-12-03T02:53Z,
+Góis,Coimbra,centro,cl-6.scout.centro,no candidates,False,False,0606,5395070,exact,,2026-12-03T02:53Z,
+Lousã,Coimbra,centro,cl-6.scout.centro,no candidates,False,False,0607,5379540,exact,,2026-12-03T02:53Z,
+Mira,Coimbra,centro,cl-6.scout.centro,no candidates,False,False,0608,5377897,exact,,2026-12-03T02:53Z,
+Miranda do Corvo,Coimbra,centro,cl-6.scout.centro,no candidates,False,False,0609,5379541,exact,,2026-12-03T02:53Z,
+Montemor-o-Velho,Coimbra,centro,cl-6.scout.centro,no candidates,False,False,0610,5378425,exact,,2026-12-03T02:53Z,
+Oliveira do Hospital,Coimbra,centro,cl-6.scout.centro,no candidates,False,False,0611,5395071,exact,,2026-12-03T02:53Z,
+Pampilhosa da Serra,Coimbra,centro,cl-6.scout.centro,no candidates,False,False,0612,5395072,exact,,2026-12-03T02:53Z,
+Penacova,Coimbra,centro,cl-6.scout.centro,no candidates,False,False,0613,5379542,exact,,2026-12-03T02:53Z,
+Penela,Coimbra,centro,cl-6.scout.centro,no candidates,False,False,0614,5379543,exact,,2026-12-03T02:53Z,
+Soure,Coimbra,centro,cl-6.scout.centro,no candidates,False,False,0615,5378426,exact,,2026-12-03T02:53Z,
+Tábua,Coimbra,centro,cl-6.scout.centro,no candidates,False,False,0616,5395073,exact,,2026-12-03T02:53Z,
+Vila Nova de Poiares,Coimbra,centro,cl-6.scout.centro,no candidates,False,False,0617,5379544,exact,,2026-12-03T02:53Z,
+Alandroal,Évora,alentejo,cl-6.scout.alentejo,read,False,False,0701,5402657,exact,"named in Gesamb waste datasets read via dados.gov.pt, CC BY (alentejo 0f21948)",2026-12-03T02:53Z,
+Arraiolos,Évora,alentejo,cl-6.scout.alentejo,read,False,False,0702,5402583,exact,"named in Gesamb waste datasets read via dados.gov.pt, CC BY (alentejo 0f21948)",2026-12-03T02:53Z,
+Borba,Évora,alentejo,cl-6.scout.alentejo,read,False,False,0703,5402658,exact,"named in Gesamb waste datasets read via dados.gov.pt, CC BY (alentejo 0f21948)",2026-12-03T02:53Z,
+Estremoz,Évora,alentejo,cl-6.scout.alentejo,read,False,False,0704,5402659,exact,"named in Gesamb waste datasets read via dados.gov.pt, CC BY (alentejo 0f21948)",2026-12-03T02:53Z,
+Évora,Évora,alentejo,cl-6.scout.alentejo,ruled,True,False,0705,5402589,exact,"cm-evora.pt, ccdr-a.gov.pt, uevora.pt, pact.pt OUT for content (rights d77e0f4); official acts and notices stay",2026-12-03T02:53Z,
+Montemor-o-Novo,Évora,alentejo,cl-6.scout.alentejo,read,False,False,0706,5402584,exact,"named in Gesamb waste datasets read via dados.gov.pt, CC BY (alentejo 0f21948)",2026-12-03T02:53Z,
+Mora,Évora,alentejo,cl-6.scout.alentejo,read,False,False,0707,5402585,exact,"named in Gesamb waste datasets read via dados.gov.pt, CC BY (alentejo 0f21948)",2026-12-03T02:53Z,
+Mourão,Évora,alentejo,cl-6.scout.alentejo,read,False,False,0708,5402660,exact,"named in Gesamb waste datasets read via dados.gov.pt, CC BY (alentejo 0f21948)",2026-12-03T02:53Z,
+Portel,Évora,alentejo,cl-6.scout.alentejo,no candidates,False,False,0709,5402586,exact,,2026-12-03T02:53Z,
+Redondo,Évora,alentejo,cl-6.scout.alentejo,read,False,False,0710,5402661,exact,"named in Gesamb waste datasets read via dados.gov.pt, CC BY (alentejo 0f21948)",2026-12-03T02:53Z,
+Reguengos de Monsaraz,Évora,alentejo,cl-6.scout.alentejo,read,False,False,0711,5402662,exact,"named in Gesamb waste datasets read via dados.gov.pt, CC BY (alentejo 0f21948)",2026-12-03T02:53Z,
+Vendas Novas,Évora,alentejo,cl-6.scout.alentejo,read,False,False,0712,5402587,exact,"named in Gesamb waste datasets read via dados.gov.pt, CC BY (alentejo 0f21948)",2026-12-03T02:53Z,
+Viana do Alentejo,Évora,alentejo,cl-6.scout.alentejo,no candidates,False,False,0713,5402588,exact,,2026-12-03T02:53Z,
+Vila Viçosa,Évora,alentejo,cl-6.scout.alentejo,read,False,False,0714,5402663,exact,"named in Gesamb waste datasets read via dados.gov.pt, CC BY (alentejo 0f21948)",2026-12-03T02:53Z,
+Albufeira,Faro,algarve,cl-6.scout.algarve,candidates,False,False,0801,5404101,exact,"Câmara Municipal: name only, no URL (algarve 7a61d45)",2026-12-03T02:53Z,
+Alcoutim,Faro,algarve,cl-6.scout.algarve,candidates,False,False,0802,5404218,exact,"Câmara Municipal: name only, no URL (algarve 7a61d45)",2026-12-03T02:53Z,
+Aljezur,Faro,algarve,cl-6.scout.algarve,candidates,False,False,0803,5404102,exact,"Câmara Municipal: name only, no URL (algarve 7a61d45)",2026-12-03T02:53Z,
+Castro Marim,Faro,algarve,cl-6.scout.algarve,candidates,False,False,0804,5404219,exact,"Câmara Municipal: name only, no URL (algarve 7a61d45)",2026-12-03T02:53Z,
+Faro,Faro,algarve,cl-6.scout.algarve,read,True,False,0805,5404220,exact,"1 dados.gov.pt dataset read (Carta do Regime de Uso do Solo - Faro, DGT, CC BY); CCDR Algarve candidate; council and ualg.pt on do-not-read (algarve 7a61d45)",2026-12-03T02:53Z,
+Lagoa,Faro,algarve,cl-6.scout.algarve,candidates,False,False,0806,5404103,exact,"Câmara Municipal: name only, no URL (algarve 7a61d45)",2026-12-03T02:53Z,
+Lagos,Faro,algarve,cl-6.scout.algarve,candidates,False,False,0807,5404104,exact,"Câmara Municipal: name only, no URL (algarve 7a61d45)",2026-12-03T02:53Z,
+Loulé,Faro,algarve,cl-6.scout.algarve,candidates,False,False,0808,5404221,exact,NERA (nera.pt) candidate; council and Loulé Concelho Global on do-not-read (algarve 7a61d45),2026-12-03T02:53Z,
+Monchique,Faro,algarve,cl-6.scout.algarve,candidates,False,False,0809,5404105,exact,"Câmara Municipal: name only, no URL (algarve 7a61d45)",2026-12-03T02:53Z,
+Olhão,Faro,algarve,cl-6.scout.algarve,candidates,False,False,0810,5404222,exact,"Câmara Municipal: name only, no URL (algarve 7a61d45)",2026-12-03T02:53Z,
+Portimão,Faro,algarve,cl-6.scout.algarve,candidates,False,False,0811,5404106,exact,"Câmara Municipal: name only, no URL (algarve 7a61d45)",2026-12-03T02:53Z,
+São Brás de Alportel,Faro,algarve,cl-6.scout.algarve,candidates,False,False,0812,5404223,exact,"Câmara Municipal: name only, no URL (algarve 7a61d45)",2026-12-03T02:53Z,
+Silves,Faro,algarve,cl-6.scout.algarve,candidates,False,False,0813,5404107,exact,"Câmara Municipal: name only, no URL (algarve 7a61d45)",2026-12-03T02:53Z,
+Tavira,Faro,algarve,cl-6.scout.algarve,candidates,False,False,0814,5404224,exact,"Câmara Municipal: name only, no URL (algarve 7a61d45)",2026-12-03T02:53Z,
+Vila do Bispo,Faro,algarve,cl-6.scout.algarve,candidates,False,False,0815,5404108,exact,"Câmara Municipal: name only, no URL (algarve 7a61d45)",2026-12-03T02:53Z,
+Vila Real de Santo António,Faro,algarve,cl-6.scout.algarve,candidates,False,False,0816,5404225,exact,"Câmara Municipal: name only, no URL (algarve 7a61d45)",2026-12-03T02:53Z,
+Aguiar da Beira,Guarda,centro,cl-6.scout.centro.2,no candidates,False,False,0901,5331731,exact,,2026-12-03T02:53Z,
+Almeida,Guarda,centro,cl-6.scout.centro.2,no candidates,False,False,0902,4127531,exact,,2026-12-03T02:53Z,
+Celorico da Beira,Guarda,centro,cl-6.scout.centro.2,no candidates,False,False,0903,5331732,exact,,2026-12-03T02:53Z,
+Figueira de Castelo Rodrigo,Guarda,centro,cl-6.scout.centro.2,no candidates,False,False,0904,3905934,exact,,2026-12-03T02:53Z,
+Fornos de Algodres,Guarda,centro,cl-6.scout.centro.2,no candidates,False,False,0905,5331733,exact,,2026-12-03T02:53Z,
+Gouveia,Guarda,centro,cl-6.scout.centro.2,no candidates,False,False,0906,5332864,exact,,2026-12-03T02:53Z,
+Guarda,Guarda,centro,cl-6.scout.centro.2,candidates,True,False,0907,2403607,exact,"council, polytechnic: names only (centro d4469fb)",2026-12-03T02:53Z,
+Manteigas,Guarda,centro,cl-6.scout.centro.2,no candidates,False,False,0908,5332865,exact,,2026-12-03T02:53Z,
+Mêda,Guarda,centro,cl-6.scout.centro.2,no candidates,False,False,0909,5331734,exact,,2026-12-03T02:53Z,
+Pinhel,Guarda,centro,cl-6.scout.centro.2,no candidates,False,False,0910,5332866,exact,,2026-12-03T02:53Z,
+Sabugal,Guarda,centro,cl-6.scout.centro.2,no candidates,False,False,0911,4104645,exact,,2026-12-03T02:53Z,
+Seia,Guarda,centro,cl-6.scout.centro.2,no candidates,False,False,0912,5332867,exact,,2026-12-03T02:53Z,
+Trancoso,Guarda,centro,cl-6.scout.centro.2,no candidates,False,False,0913,3981773,exact,,2026-12-03T02:53Z,
+Vila Nova de Foz Côa,Guarda,centro,cl-6.scout.centro.2,no candidates,False,False,0914,3984652,exact,,2026-12-03T02:53Z,
+Alcobaça,Leiria,centro,cl-6.scout.centro,no candidates,False,False,1001,5399253,exact,,2026-12-03T02:53Z,
+Alvaiázere,Leiria,centro,cl-6.scout.centro,no candidates,False,False,1002,5399197,exact,,2026-12-03T02:53Z,
+Ansião,Leiria,centro,cl-6.scout.centro,no candidates,False,False,1003,5399198,exact,,2026-12-03T02:53Z,
+Batalha,Leiria,centro,cl-6.scout.centro,no candidates,False,False,1004,5399199,exact,,2026-12-03T02:53Z,
+Bombarral,Leiria,centro,cl-6.scout.centro,no candidates,False,False,1005,5399254,exact,,2026-12-03T02:53Z,
+Caldas da Rainha,Leiria,centro,cl-6.scout.centro,no candidates,False,False,1006,3992954,exact,,2026-12-03T02:53Z,
+Castanheira de Pera,Leiria,centro,cl-6.scout.centro,no candidates,False,False,1007,5399200,exact,,2026-12-03T02:53Z,
+Figueiró dos Vinhos,Leiria,centro,cl-6.scout.centro,no candidates,False,False,1008,5399201,exact,,2026-12-03T02:53Z,
+Leiria,Leiria,centro,cl-6.scout.centro,candidates,True,False,1009,5399202,exact,"council, polytechnic: names only (centro d4469fb)",2026-12-03T02:53Z,
+Marinha Grande,Leiria,centro,cl-6.scout.centro,no candidates,False,False,1010,5399203,exact,,2026-12-03T02:53Z,
+Nazaré,Leiria,centro,cl-6.scout.centro,no candidates,False,False,1011,5399255,exact,,2026-12-03T02:53Z,
+Óbidos,Leiria,centro,cl-6.scout.centro,no candidates,False,False,1012,3991130,exact,,2026-12-03T02:53Z,
+Pedrógão Grande,Leiria,centro,cl-6.scout.centro,no candidates,False,False,1013,5399204,exact,,2026-12-03T02:53Z,
+Peniche,Leiria,centro,cl-6.scout.centro,no candidates,False,False,1014,3991125,exact,,2026-12-03T02:53Z,
+Pombal,Leiria,centro,cl-6.scout.centro,no candidates,False,False,1015,5399205,exact,,2026-12-03T02:53Z,
+Porto de Mós,Leiria,centro,cl-6.scout.centro,no candidates,False,False,1016,5399206,exact,,2026-12-03T02:53Z,
+Alenquer,Lisboa,lvt,cl-6.scout.lvt,no candidates,False,False,1101,5400756,exact,,2026-12-03T02:53Z,
+Amadora,Lisboa,lvt,cl-6.scout.lvt,no candidates,False,False,1115,5400888,exact,,2026-12-03T02:53Z,
+Arruda dos Vinhos,Lisboa,lvt,cl-6.scout.lvt,no candidates,False,False,1102,5400842,exact,,2026-12-03T02:53Z,
+Azambuja,Lisboa,lvt,cl-6.scout.lvt,no candidates,False,False,1103,5400757,exact,,2026-12-03T02:53Z,
+Cadaval,Lisboa,lvt,cl-6.scout.lvt,no candidates,False,False,1104,2898704,exact,,2026-12-03T02:53Z,
+Cascais,Lisboa,lvt,cl-6.scout.lvt,no candidates,False,False,1105,5400889,exact,,2026-12-03T02:53Z,
+Lisboa,Lisboa,lvt,cl-6.scout.lvt,candidates,True,False,1106,5400890,exact,"ccdr-lvt.pt, ulisboa.pt, unicornfactorylisboa.com (ruled by rights), cp.pt, cruzvermelha.pt, visitlisboa.com (lvt bb88850)",2026-12-03T02:53Z,
+Loures,Lisboa,lvt,cl-6.scout.lvt,no candidates,False,False,1107,5400843,exact,,2026-12-03T02:53Z,
+Lourinhã,Lisboa,lvt,cl-6.scout.lvt,no candidates,False,False,1108,2898723,exact,,2026-12-03T02:53Z,
+Mafra,Lisboa,lvt,cl-6.scout.lvt,no candidates,False,False,1109,5400844,exact,,2026-12-03T02:53Z,
+Odivelas,Lisboa,lvt,cl-6.scout.lvt,no candidates,False,False,1116,5400891,exact,,2026-12-03T02:53Z,
+Oeiras,Lisboa,lvt,cl-6.scout.lvt,no candidates,False,False,1110,5400892,exact,,2026-12-03T02:53Z,
+Sintra,Lisboa,lvt,cl-6.scout.lvt,no candidates,False,False,1111,5400893,exact,,2026-12-03T02:53Z,
+Sobral de Monte Agraço,Lisboa,lvt,cl-6.scout.lvt,no candidates,False,False,1112,5400845,exact,,2026-12-03T02:53Z,
+Torres Vedras,Lisboa,lvt,cl-6.scout.lvt,no candidates,False,False,1113,2897146,exact,,2026-12-03T02:53Z,
+Vila Franca de Xira,Lisboa,lvt,cl-6.scout.lvt,no candidates,False,False,1114,5400846,exact,,2026-12-03T02:53Z,
+Alter do Chão,Portalegre,alentejo,cl-6.scout.alentejo.2,no candidates,False,False,1201,5397419,exact,,2026-12-03T02:53Z,code only from parishes WOF marks mz:is_current unknown
+Arronches,Portalegre,alentejo,cl-6.scout.alentejo.2,no candidates,False,False,1202,5397420,exact,,2026-12-03T02:53Z,
+Avis,Portalegre,alentejo,cl-6.scout.alentejo.2,no candidates,False,False,1203,5397421,exact,,2026-12-03T02:53Z,
+Campo Maior,Portalegre,alentejo,cl-6.scout.alentejo.2,no candidates,False,False,1204,5397422,exact,,2026-12-03T02:53Z,
+Castelo de Vide,Portalegre,alentejo,cl-6.scout.alentejo.2,no candidates,False,False,1205,5397064,exact,,2026-12-03T02:53Z,
+Crato,Portalegre,alentejo,cl-6.scout.alentejo.2,no candidates,False,False,1206,5397065,exact,,2026-12-03T02:53Z,
+Elvas,Portalegre,alentejo,cl-6.scout.alentejo.2,no candidates,False,False,1207,5397423,exact,,2026-12-03T02:53Z,
+Fronteira,Portalegre,alentejo,cl-6.scout.alentejo.2,no candidates,False,False,1208,5397424,exact,,2026-12-03T02:53Z,
+Gavião,Portalegre,alentejo,cl-6.scout.alentejo.2,no candidates,False,False,1209,5397066,exact,,2026-12-03T02:53Z,
+Marvão,Portalegre,alentejo,cl-6.scout.alentejo.2,no candidates,False,False,1210,5397067,exact,,2026-12-03T02:53Z,
+Monforte,Portalegre,alentejo,cl-6.scout.alentejo.2,no candidates,False,False,1211,5397425,exact,,2026-12-03T02:53Z,code only from parishes WOF marks mz:is_current unknown
+Nisa,Portalegre,alentejo,cl-6.scout.alentejo.2,no candidates,False,False,1212,5397068,exact,,2026-12-03T02:53Z,
+Ponte de Sor,Portalegre,alentejo,cl-6.scout.alentejo.2,no candidates,False,False,1213,5397426,exact,,2026-12-03T02:53Z,
+Portalegre,Portalegre,alentejo,cl-6.scout.alentejo.2,candidates,True,False,1214,5397069,exact,"council, polytechnic, CIM, NERPOR: names only, unverified (alentejo 9094ea9)",2026-12-03T02:53Z,
+Sousel,Portalegre,alentejo,cl-6.scout.alentejo.2,no candidates,False,False,1215,5397427,exact,,2026-12-03T02:53Z,
+Amarante,Porto,norte,cl-6.scout.norte.2,no candidates,False,False,1301,5268485,exact,,2026-12-03T02:53Z,
+Baião,Porto,norte,cl-6.scout.norte.2,no candidates,False,False,1302,3966517,exact,,2026-12-03T02:53Z,
+Felgueiras,Porto,norte,cl-6.scout.norte.2,no candidates,False,False,1303,3973097,exact,,2026-12-03T02:53Z,
+Gondomar,Porto,norte,cl-6.scout.norte.2,no candidates,False,False,1304,3383115,exact,,2026-12-03T02:53Z,
+Lousada,Porto,norte,cl-6.scout.norte.2,no candidates,False,False,1305,5268486,exact,,2026-12-03T02:53Z,
+Maia,Porto,norte,cl-6.scout.norte.2,no candidates,False,False,1306,3384812,exact,,2026-12-03T02:53Z,
+Marco de Canaveses,Porto,norte,cl-6.scout.norte.2,no candidates,False,False,1307,3920309,exact,,2026-12-03T02:53Z,
+Matosinhos,Porto,norte,cl-6.scout.norte.2,no candidates,False,False,1308,3372460,exact,,2026-12-03T02:53Z,
+Paços de Ferreira,Porto,norte,cl-6.scout.norte.2,no candidates,False,False,1309,3658971,exact,,2026-12-03T02:53Z,
+Paredes,Porto,norte,cl-6.scout.norte.2,no candidates,False,False,1310,5268095,exact,,2026-12-03T02:53Z,
+Penafiel,Porto,norte,cl-6.scout.norte.2,no candidates,False,False,1311,3920250,exact,,2026-12-03T02:53Z,
+Porto,Porto,norte,cl-6.scout.norte.2,candidates,True,False,1312,3372453,exact,"porto.pt, portodigital.pt, inesctec.pt, uptec.up.pt, fraunhofer.pt (norte 61b9abe); reuse not found",2026-12-03T02:53Z,
+Póvoa de Varzim,Porto,norte,cl-6.scout.norte.2,no candidates,False,False,1313,3892763,exact,,2026-12-03T02:53Z,
+Santo Tirso,Porto,norte,cl-6.scout.norte.2,no candidates,False,False,1314,3973149,exact,,2026-12-03T02:53Z,
+Trofa,Porto,norte,cl-6.scout.norte.2,no candidates,False,False,1318,5261566,exact,,2026-12-03T02:53Z,
+Valongo,Porto,norte,cl-6.scout.norte.2,no candidates,False,False,1315,5268096,exact,,2026-12-03T02:53Z,
+Vila do Conde,Porto,norte,cl-6.scout.norte.2,no candidates,False,False,1316,3892769,exact,,2026-12-03T02:53Z,
+Vila Nova de Gaia,Porto,norte,cl-6.scout.norte.2,no candidates,False,False,1317,3382115,exact,,2026-12-03T02:53Z,
+Abrantes,Santarém,lvt,cl-6.scout.lvt.2,no candidates,False,False,1401,5400339,exact,,2026-12-03T02:53Z,
+Alcanena,Santarém,lvt,cl-6.scout.lvt.2,no candidates,False,False,1402,5400340,exact,,2026-12-03T02:53Z,
+Almeirim,Santarém,lvt,cl-6.scout.lvt.2,no candidates,False,False,1403,5400564,exact,,2026-12-03T02:53Z,
+Alpiarça,Santarém,lvt,cl-6.scout.lvt.2,no candidates,False,False,1404,5400565,exact,,2026-12-03T02:53Z,
+Benavente,Santarém,lvt,cl-6.scout.lvt.2,no candidates,False,False,1405,5400566,exact,,2026-12-03T02:53Z,
+Cartaxo,Santarém,lvt,cl-6.scout.lvt.2,no candidates,False,False,1406,5400567,exact,,2026-12-03T02:53Z,
+Chamusca,Santarém,lvt,cl-6.scout.lvt.2,no candidates,False,False,1407,5400569,exact,,2026-12-03T02:53Z,
+Constância,Santarém,lvt,cl-6.scout.lvt.2,no candidates,False,False,1408,5400341,exact,,2026-12-03T02:53Z,
+Coruche,Santarém,lvt,cl-6.scout.lvt.2,no candidates,False,False,1409,5400570,exact,,2026-12-03T02:53Z,
+Entroncamento,Santarém,lvt,cl-6.scout.lvt.2,no candidates,False,False,1410,5400342,exact,,2026-12-03T02:53Z,
+Ferreira do Zêzere,Santarém,lvt,cl-6.scout.lvt.2,no candidates,False,False,1411,5400343,exact,,2026-12-03T02:53Z,
+Golegã,Santarém,lvt,cl-6.scout.lvt.2,no candidates,False,False,1412,5400344,exact,,2026-12-03T02:53Z,
+Mação,Santarém,lvt,cl-6.scout.lvt.2,no candidates,False,False,1413,5399551,exact,,2026-12-03T02:53Z,
+Ourém,Santarém,lvt,cl-6.scout.lvt.2,no candidates,False,False,1421,5400345,exact,,2026-12-03T02:53Z,
+Rio Maior,Santarém,lvt,cl-6.scout.lvt.2,no candidates,False,False,1414,5400571,exact,,2026-12-03T02:53Z,
+Salvaterra de Magos,Santarém,lvt,cl-6.scout.lvt.2,no candidates,False,False,1415,5400572,exact,,2026-12-03T02:53Z,
+Santarém,Santarém,lvt,cl-6.scout.lvt.2,no candidates,True,False,1416,5400573,exact,,2026-12-03T02:53Z,
+Sardoal,Santarém,lvt,cl-6.scout.lvt.2,no candidates,False,False,1417,5399552,exact,,2026-12-03T02:53Z,
+Tomar,Santarém,lvt,cl-6.scout.lvt.2,no candidates,False,False,1418,5400346,exact,,2026-12-03T02:53Z,
+Torres Novas,Santarém,lvt,cl-6.scout.lvt.2,no candidates,False,False,1419,5400347,exact,,2026-12-03T02:53Z,
+Vila Nova da Barquinha,Santarém,lvt,cl-6.scout.lvt.2,no candidates,False,False,1420,5400348,exact,,2026-12-03T02:53Z,
+Alcácer do Sal,Setúbal,lvt,cl-6.scout.lvt.2,no candidates,False,False,1501,5401847,exact,,2026-12-03T02:53Z,
+Alcochete,Setúbal,lvt,cl-6.scout.lvt.2,no candidates,False,False,1502,5401733,exact,,2026-12-03T02:53Z,
+Almada,Setúbal,lvt,cl-6.scout.lvt.2,no candidates,False,False,1503,5401734,exact,,2026-12-03T02:53Z,
+Barreiro,Setúbal,lvt,cl-6.scout.lvt.2,no candidates,False,False,1504,5401735,exact,,2026-12-03T02:53Z,
+Grândola,Setúbal,lvt,cl-6.scout.lvt.2,no candidates,False,False,1505,5401848,exact,,2026-12-03T02:53Z,
+Moita,Setúbal,lvt,cl-6.scout.lvt.2,no candidates,False,False,1506,5401736,exact,,2026-12-03T02:53Z,
+Montijo,Setúbal,lvt,cl-6.scout.lvt.2,no candidates,False,False,1507,5401737,exact,,2026-12-03T02:53Z,
+Palmela,Setúbal,lvt,cl-6.scout.lvt.2,no candidates,False,False,1508,5401738,exact,,2026-12-03T02:53Z,
+Santiago do Cacém,Setúbal,lvt,cl-6.scout.lvt.2,no candidates,False,False,1509,5401849,exact,,2026-12-03T02:53Z,
+Seixal,Setúbal,lvt,cl-6.scout.lvt.2,no candidates,False,False,1510,5401739,exact,,2026-12-03T02:53Z,
+Sesimbra,Setúbal,lvt,cl-6.scout.lvt.2,no candidates,False,False,1511,5401850,exact,,2026-12-03T02:53Z,
+Setúbal,Setúbal,lvt,cl-6.scout.lvt.2,no candidates,True,False,1512,5401851,exact,,2026-12-03T02:53Z,
+Sines,Setúbal,lvt,cl-6.scout.lvt.2,no candidates,False,False,1513,5401852,exact,,2026-12-03T02:53Z,
+Arcos de Valdevez,Viana do Castelo,norte,cl-6.scout.norte,no candidates,False,False,1601,4648435,exact,,2026-12-03T02:53Z,
+Caminha,Viana do Castelo,norte,cl-6.scout.norte,no candidates,False,False,1602,3911964,exact,,2026-12-03T02:53Z,
+Melgaço,Viana do Castelo,norte,cl-6.scout.norte,no candidates,False,False,1603,4648436,exact,,2026-12-03T02:53Z,
+Monção,Viana do Castelo,norte,cl-6.scout.norte,no candidates,False,False,1604,4640190,exact,,2026-12-03T02:53Z,
+Paredes de Coura,Viana do Castelo,norte,cl-6.scout.norte,no candidates,False,False,1605,5195993,exact,,2026-12-03T02:53Z,
+Ponte da Barca,Viana do Castelo,norte,cl-6.scout.norte,no candidates,False,False,1606,3904625,exact,,2026-12-03T02:53Z,
+Ponte de Lima,Viana do Castelo,norte,cl-6.scout.norte,no candidates,False,False,1607,3808753,exact,,2026-12-03T02:53Z,
+Valença,Viana do Castelo,norte,cl-6.scout.norte,no candidates,False,False,1608,4640264,exact,,2026-12-03T02:53Z,
+Viana do Castelo,Viana do Castelo,norte,cl-6.scout.norte,candidates,True,False,1609,3808752,exact,"council, polytechnic: names only (norte f095455)",2026-12-03T02:53Z,
+Vila Nova de Cerveira,Viana do Castelo,norte,cl-6.scout.norte,no candidates,False,False,1610,5195994,exact,,2026-12-03T02:53Z,
+Alijó,Vila Real,norte,cl-6.scout.norte.2,no candidates,False,False,1701,4204550,exact,,2026-12-03T02:53Z,
+Boticas,Vila Real,norte,cl-6.scout.norte.2,no candidates,False,False,1702,4022984,exact,,2026-12-03T02:53Z,
+Chaves,Vila Real,norte,cl-6.scout.norte.2,no candidates,False,False,1703,4022982,exact,,2026-12-03T02:53Z,
+Mesão Frio,Vila Real,norte,cl-6.scout.norte.2,no candidates,False,False,1704,4203577,exact,,2026-12-03T02:53Z,
+Mondim de Basto,Vila Real,norte,cl-6.scout.norte.2,no candidates,False,False,1705,4193257,exact,,2026-12-03T02:53Z,
+Montalegre,Vila Real,norte,cl-6.scout.norte.2,no candidates,False,False,1706,2383830,exact,,2026-12-03T02:53Z,
+Murça,Vila Real,norte,cl-6.scout.norte.2,no candidates,False,False,1707,4201836,exact,,2026-12-03T02:53Z,
+Peso da Régua,Vila Real,norte,cl-6.scout.norte.2,no candidates,False,False,1708,4203811,exact,,2026-12-03T02:53Z,
+Ribeira de Pena,Vila Real,norte,cl-6.scout.norte.2,no candidates,False,False,1709,4192930,exact,,2026-12-03T02:53Z,
+Sabrosa,Vila Real,norte,cl-6.scout.norte.2,no candidates,False,False,1710,4203956,exact,,2026-12-03T02:53Z,
+Santa Marta de Penaguião,Vila Real,norte,cl-6.scout.norte.2,no candidates,False,False,1711,4203514,exact,,2026-12-03T02:53Z,
+Valpaços,Vila Real,norte,cl-6.scout.norte.2,no candidates,False,False,1712,4197882,exact,,2026-12-03T02:53Z,
+Vila Pouca de Aguiar,Vila Real,norte,cl-6.scout.norte.2,no candidates,False,False,1713,4195186,exact,,2026-12-03T02:53Z,
+Vila Real,Vila Real,norte,cl-6.scout.norte.2,candidates,True,False,1714,4202166,exact,council: name only; UTAD listed (norte f095455),2026-12-03T02:53Z,
+Armamar,Viseu,centro,cl-6.scout.centro.2,no candidates,False,False,1801,5328699,exact,,2026-12-03T02:53Z,
+Carregal do Sal,Viseu,centro,cl-6.scout.centro.2,no candidates,False,False,1802,5331546,exact,,2026-12-03T02:53Z,
+Castro Daire,Viseu,centro,cl-6.scout.centro.2,no candidates,False,False,1803,5329283,exact,,2026-12-03T02:53Z,
+Cinfães,Viseu,centro,cl-6.scout.centro.2,no candidates,False,False,1804,3920286,exact,,2026-12-03T02:53Z,
+Lamego,Viseu,centro,cl-6.scout.centro.2,no candidates,False,False,1805,5328700,exact,,2026-12-03T02:53Z,
+Mangualde,Viseu,centro,cl-6.scout.centro.2,no candidates,False,False,1806,5331547,exact,,2026-12-03T02:53Z,
+Moimenta da Beira,Viseu,centro,cl-6.scout.centro.2,no candidates,False,False,1807,5329284,exact,,2026-12-03T02:53Z,
+Mortágua,Viseu,centro,cl-6.scout.centro.2,no candidates,False,False,1808,5331548,exact,,2026-12-03T02:53Z,
+Nelas,Viseu,centro,cl-6.scout.centro.2,no candidates,False,False,1809,5331549,exact,,2026-12-03T02:53Z,
+Oliveira de Frades,Viseu,centro,cl-6.scout.centro.2,no candidates,False,False,1810,5330330,exact,,2026-12-03T02:53Z,
+Penalva do Castelo,Viseu,centro,cl-6.scout.centro.2,no candidates,False,False,1811,5330117,exact,,2026-12-03T02:53Z,
+Penedono,Viseu,centro,cl-6.scout.centro.2,no candidates,False,False,1812,3981771,exact,,2026-12-03T02:53Z,
+Resende,Viseu,centro,cl-6.scout.centro.2,no candidates,False,False,1813,5328701,exact,,2026-12-03T02:53Z,
+Santa Comba Dão,Viseu,centro,cl-6.scout.centro.2,no candidates,False,False,1814,5331550,exact,,2026-12-03T02:53Z,
+São João da Pesqueira,Viseu,centro,cl-6.scout.centro.2,no candidates,False,False,1815,5328702,exact,,2026-12-03T02:53Z,
+São Pedro do Sul,Viseu,centro,cl-6.scout.centro.2,no candidates,False,False,1816,5330331,exact,,2026-12-03T02:53Z,
+Sátão,Viseu,centro,cl-6.scout.centro.2,no candidates,False,False,1817,5330119,exact,,2026-12-03T02:53Z,
+Sernancelhe,Viseu,centro,cl-6.scout.centro.2,no candidates,False,False,1818,5330118,exact,,2026-12-03T02:53Z,
+Tabuaço,Viseu,centro,cl-6.scout.centro.2,no candidates,False,False,1819,5328703,exact,,2026-12-03T02:53Z,
+Tarouca,Viseu,centro,cl-6.scout.centro.2,no candidates,False,False,1820,5329285,exact,,2026-12-03T02:53Z,
+Tondela,Viseu,centro,cl-6.scout.centro.2,no candidates,False,False,1821,5331551,exact,,2026-12-03T02:53Z,
+Vila Nova de Paiva,Viseu,centro,cl-6.scout.centro.2,no candidates,False,False,1822,5329286,exact,,2026-12-03T02:53Z,
+Viseu,Viseu,centro,cl-6.scout.centro.2,candidates,True,False,1823,5330332,exact,council: name only (centro d4469fb); polytechnic bars Claude,2026-12-03T02:53Z,
+Vouzela,Viseu,centro,cl-6.scout.centro.2,no candidates,False,False,1824,5330333,exact,,2026-12-03T02:53Z,
+Angra do Heroísmo,Região Autónoma dos Açores,acores,cl-6.scout.acores,candidates,False,True,4301,7448382,exact,council: name only (acores 68a7c4f),2026-12-03T02:53Z,
+Calheta (São Jorge),Região Autónoma dos Açores,acores,cl-6.scout.acores,no candidates,False,False,4501,7430843,disambiguated (Calheta + district),,2026-12-03T02:53Z,
+Corvo,Região Autónoma dos Açores,acores,cl-6.scout.acores,no candidates,False,False,4901,7397626,exact,,2026-12-03T02:53Z,
+Horta,Região Autónoma dos Açores,acores,cl-6.scout.acores,candidates,False,True,4701,6938714,exact,council: name only (acores 68a7c4f),2026-12-03T02:53Z,
+Lagoa (Açores),Região Autónoma dos Açores,acores,cl-6.scout.acores,no candidates,False,False,4201,7540360,disambiguated (Lagoa + district),,2026-12-03T02:53Z,
+Lajes das Flores,Região Autónoma dos Açores,acores,cl-6.scout.acores,no candidates,False,False,4801,7397638,exact,,2026-12-03T02:53Z,
+Lajes do Pico,Região Autónoma dos Açores,acores,cl-6.scout.acores,no candidates,False,False,4601,7389067,exact,,2026-12-03T02:53Z,
+Madalena,Região Autónoma dos Açores,acores,cl-6.scout.acores,no candidates,False,False,4602,7382438,exact,,2026-12-03T02:53Z,
+Nordeste,Região Autónoma dos Açores,acores,cl-6.scout.acores,no candidates,False,False,4202,7540359,exact,,2026-12-03T02:53Z,
+Ponta Delgada,Região Autónoma dos Açores,acores,cl-6.scout.acores,read,False,True,4203,7540361,exact,"road network dataset on dados.gov.pt, CC BY, read 2026-12-02 (acores 560527b)",2026-12-03T02:53Z,
+Povoação,Região Autónoma dos Açores,acores,cl-6.scout.acores,no candidates,False,False,4204,7540358,exact,,2026-12-03T02:53Z,
+Praia da Vitória,Região Autónoma dos Açores,acores,cl-6.scout.acores,no candidates,False,False,4302,7448362,exact,,2026-12-03T02:53Z,
+Ribeira Grande,Região Autónoma dos Açores,acores,cl-6.scout.acores,no candidates,False,False,4205,7540357,exact,,2026-12-03T02:53Z,
+Santa Cruz da Graciosa,Região Autónoma dos Açores,acores,cl-6.scout.acores,no candidates,False,False,4401,7433665,exact,,2026-12-03T02:53Z,
+Santa Cruz das Flores,Região Autónoma dos Açores,acores,cl-6.scout.acores,no candidates,False,False,4802,7397639,exact,,2026-12-03T02:53Z,
+São Roque do Pico,Região Autónoma dos Açores,acores,cl-6.scout.acores,no candidates,False,False,4603,7391635,exact,,2026-12-03T02:53Z,
+Velas,Região Autónoma dos Açores,acores,cl-6.scout.acores,no candidates,False,False,4502,7430844,exact,,2026-12-03T02:53Z,
+Vila do Porto,Região Autónoma dos Açores,acores,cl-6.scout.acores,no candidates,False,False,4101,7540288,exact,,2026-12-03T02:53Z,
+Vila Franca do Campo,Região Autónoma dos Açores,acores,cl-6.scout.acores,no candidates,False,False,4206,7540356,exact,,2026-12-03T02:53Z,
+Calheta (Madeira),Região Autónoma da Madeira,madeira,cl-6.scout.madeira,no candidates,False,False,3101,8421420,disambiguated (Calheta + district),,2026-12-03T02:53Z,
+Câmara de Lobos,Região Autónoma da Madeira,madeira,cl-6.scout.madeira,no candidates,False,False,3102,8421414,exact,,2026-12-03T02:53Z,
+Funchal,Região Autónoma da Madeira,madeira,cl-6.scout.madeira,candidates,False,True,3103,8421413,exact,"council, regional government, regional statistics, ACIF: names only (madeira c494519)",2026-12-03T02:53Z,
+Machico,Região Autónoma da Madeira,madeira,cl-6.scout.madeira,no candidates,False,False,3104,8421411,exact,,2026-12-03T02:53Z,
+Ponta do Sol,Região Autónoma da Madeira,madeira,cl-6.scout.madeira,no candidates,False,False,3105,8421416,exact,,2026-12-03T02:53Z,
+Porto Moniz,Região Autónoma da Madeira,madeira,cl-6.scout.madeira,no candidates,False,False,3106,8421419,exact,,2026-12-03T02:53Z,
+Porto Santo,Região Autónoma da Madeira,madeira,cl-6.scout.madeira,no candidates,False,False,3201,8435154,exact,,2026-12-03T02:53Z,
+Ribeira Brava,Região Autónoma da Madeira,madeira,cl-6.scout.madeira,no candidates,False,False,3107,8421415,exact,,2026-12-03T02:53Z,
+Santa Cruz,Região Autónoma da Madeira,madeira,cl-6.scout.madeira,no candidates,False,False,3108,8421412,exact,,2026-12-03T02:53Z,
+Santana,Região Autónoma da Madeira,madeira,cl-6.scout.madeira,no candidates,False,False,3109,8421417,exact,,2026-12-03T02:53Z,
+São Vicente,Região Autónoma da Madeira,madeira,cl-6.scout.madeira,no candidates,False,False,3110,8421418,exact,,2026-12-03T02:53Z,

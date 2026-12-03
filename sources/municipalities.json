@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T02:48Z",
+ "updated": "2026-12-03T02:53Z",
  "count": 308,
  "statuses": [
   "no candidates",
@@ -20,9 +20,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0101",
+   "osm_relation": 5325139,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Albergaria-a-Velha",
@@ -32,9 +34,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0102",
+   "osm_relation": 5321484,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Anadia",
@@ -44,9 +48,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0103",
+   "osm_relation": 5325844,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Arouca",
@@ -56,9 +62,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0104",
+   "osm_relation": 3920278,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Aveiro",
@@ -68,9 +76,11 @@
    "status": "candidates",
    "is_district_capital": true,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0105",
+   "osm_relation": 5325138,
+   "name_match": "exact",
    "note": "ua.pt, it.pt, cm-aveiro.pt (centro 81b0b1b); reuse not found",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Castelo de Paiva",
@@ -80,9 +90,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0106",
+   "osm_relation": 3603032,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Espinho",
@@ -92,9 +104,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0107",
+   "osm_relation": 5312120,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Estarreja",
@@ -104,9 +118,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0108",
+   "osm_relation": 5321485,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Ílhavo",
@@ -116,9 +132,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0110",
+   "osm_relation": 5325848,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Mealhada",
@@ -128,9 +146,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0111",
+   "osm_relation": 5325845,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Murtosa",
@@ -140,9 +160,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0112",
+   "osm_relation": 5321486,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Oliveira de Azeméis",
@@ -152,9 +174,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0113",
+   "osm_relation": 5321369,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Oliveira do Bairro",
@@ -164,9 +188,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0114",
+   "osm_relation": 5325846,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Ovar",
@@ -176,9 +202,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0115",
+   "osm_relation": 5320066,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Santa Maria da Feira",
@@ -188,9 +216,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0109",
+   "osm_relation": 5312121,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "São João da Madeira",
@@ -200,9 +230,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0116",
+   "osm_relation": 5320067,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Sever do Vouga",
@@ -212,9 +244,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0117",
+   "osm_relation": 5321487,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Vagos",
@@ -224,9 +258,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0118",
+   "osm_relation": 5325847,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Vale de Cambra",
@@ -236,9 +272,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0119",
+   "osm_relation": 5321370,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Aljustrel",
@@ -248,9 +286,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0201",
+   "osm_relation": 5403265,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Almodôvar",
@@ -260,9 +300,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0202",
+   "osm_relation": 5403266,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Alvito",
@@ -272,9 +314,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0203",
+   "osm_relation": 5403267,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Barrancos",
@@ -284,9 +328,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0204",
+   "osm_relation": 5403214,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Beja",
@@ -296,9 +342,11 @@
    "status": "candidates",
    "is_district_capital": true,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0205",
+   "osm_relation": 5403215,
+   "name_match": "exact",
    "note": "council, polytechnic, CIM, NERBE: names only, unverified (alentejo 9094ea9)",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Castro Verde",
@@ -308,9 +356,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0206",
+   "osm_relation": 5403268,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Cuba",
@@ -320,9 +370,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0207",
+   "osm_relation": 5403216,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Ferreira do Alentejo",
@@ -332,9 +384,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0208",
+   "osm_relation": 5403269,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Mértola",
@@ -344,9 +398,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0209",
+   "osm_relation": 5403218,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Moura",
@@ -356,9 +412,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0210",
+   "osm_relation": 5403217,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Odemira",
@@ -368,9 +426,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0211",
+   "osm_relation": 5403270,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Ourique",
@@ -380,9 +440,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0212",
+   "osm_relation": 5403271,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Serpa",
@@ -392,9 +454,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0213",
+   "osm_relation": 5403219,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Vidigueira",
@@ -404,9 +468,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0214",
+   "osm_relation": 5403220,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Amares",
@@ -416,9 +482,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0301",
+   "osm_relation": 4168911,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Barcelos",
@@ -428,9 +496,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0302",
+   "osm_relation": 3737586,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Braga",
@@ -440,9 +510,11 @@
    "status": "candidates",
    "is_district_capital": true,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0303",
+   "osm_relation": 4115866,
+   "name_match": "exact",
    "note": "cm-braga.pt, startupbraga.com (norte 61b9abe); reuse not found",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Cabeceiras de Basto",
@@ -452,9 +524,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0304",
+   "osm_relation": 4021970,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Celorico de Basto",
@@ -464,9 +538,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0305",
+   "osm_relation": 4175471,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Esposende",
@@ -476,9 +552,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0306",
+   "osm_relation": 3741420,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Fafe",
@@ -488,9 +566,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0307",
+   "osm_relation": 4172448,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Guimarães",
@@ -500,9 +580,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0308",
+   "osm_relation": 3924938,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Póvoa de Lanhoso",
@@ -512,9 +594,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0309",
+   "osm_relation": 4169617,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Terras de Bouro",
@@ -524,9 +608,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0310",
+   "osm_relation": 3872426,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Vieira do Minho",
@@ -536,9 +622,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0311",
+   "osm_relation": 4021936,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Vila Nova de Famalicão",
@@ -548,9 +636,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0312",
+   "osm_relation": 4032838,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Vila Verde",
@@ -560,9 +650,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0313",
+   "osm_relation": 3864604,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Vizela",
@@ -572,9 +664,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0314",
+   "osm_relation": 3924925,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Alfândega da Fé",
@@ -584,9 +678,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0401",
+   "osm_relation": 5246326,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Bragança",
@@ -596,9 +692,11 @@
    "status": "candidates",
    "is_district_capital": true,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0402",
+   "osm_relation": 5245345,
+   "name_match": "exact",
    "note": "council, polytechnic: names only (norte f095455)",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Carrazeda de Ansiães",
@@ -608,9 +706,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0403",
+   "osm_relation": 5248377,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Freixo de Espada à Cinta",
@@ -620,9 +720,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0404",
+   "osm_relation": 3363909,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Macedo de Cavaleiros",
@@ -632,9 +734,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0405",
+   "osm_relation": 5246327,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Miranda do Douro",
@@ -644,9 +748,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0406",
+   "osm_relation": 5245346,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Mirandela",
@@ -656,9 +762,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0407",
+   "osm_relation": 5248378,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Mogadouro",
@@ -668,9 +776,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0408",
+   "osm_relation": 3360572,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Torre de Moncorvo",
@@ -680,9 +790,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0409",
+   "osm_relation": 3359993,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Vila Flor",
@@ -692,9 +804,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0410",
+   "osm_relation": 5248379,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Vimioso",
@@ -704,9 +818,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0411",
+   "osm_relation": 5245347,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Vinhais",
@@ -716,9 +832,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0412",
+   "osm_relation": 5245348,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Belmonte",
@@ -728,9 +846,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0501",
+   "osm_relation": 5380921,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Castelo Branco",
@@ -740,9 +860,11 @@
    "status": "candidates",
    "is_district_capital": true,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0502",
+   "osm_relation": 5396187,
+   "name_match": "exact",
    "note": "council, polytechnic: names only (centro d4469fb)",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Covilhã",
@@ -752,9 +874,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0503",
+   "osm_relation": 5384331,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Fundão",
@@ -764,9 +888,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0504",
+   "osm_relation": 5240988,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Idanha-a-Nova",
@@ -776,9 +902,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0505",
+   "osm_relation": 5395738,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Oleiros",
@@ -788,9 +916,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0506",
+   "osm_relation": 5396188,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Penamacor",
@@ -800,9 +930,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0507",
+   "osm_relation": 5395739,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Proença-a-Nova",
@@ -812,9 +944,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0508",
+   "osm_relation": 5396189,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Sertã",
@@ -824,9 +958,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0509",
+   "osm_relation": 5396190,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Vila de Rei",
@@ -836,9 +972,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0510",
+   "osm_relation": 5396192,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Vila Velha de Ródão",
@@ -848,9 +986,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0511",
+   "osm_relation": 5396191,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Arganil",
@@ -860,9 +1000,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0601",
+   "osm_relation": 5395069,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Cantanhede",
@@ -872,9 +1014,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0602",
+   "osm_relation": 5377896,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Coimbra",
@@ -884,9 +1028,11 @@
    "status": "candidates",
    "is_district_capital": true,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0603",
+   "osm_relation": 5379538,
+   "name_match": "exact",
    "note": "ipn.pt, ipc.pt (centro 81b0b1b); council, university, CCDR Centro on do-not-read",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Condeixa-a-Nova",
@@ -896,9 +1042,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0604",
+   "osm_relation": 5379539,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Figueira da Foz",
@@ -908,9 +1056,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0605",
+   "osm_relation": 5378424,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Góis",
@@ -920,9 +1070,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0606",
+   "osm_relation": 5395070,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Lousã",
@@ -932,9 +1084,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0607",
+   "osm_relation": 5379540,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Mira",
@@ -944,9 +1098,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0608",
+   "osm_relation": 5377897,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Miranda do Corvo",
@@ -956,9 +1112,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0609",
+   "osm_relation": 5379541,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Montemor-o-Velho",
@@ -968,9 +1126,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0610",
+   "osm_relation": 5378425,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Oliveira do Hospital",
@@ -980,9 +1140,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0611",
+   "osm_relation": 5395071,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Pampilhosa da Serra",
@@ -992,9 +1154,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0612",
+   "osm_relation": 5395072,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Penacova",
@@ -1004,9 +1168,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0613",
+   "osm_relation": 5379542,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Penela",
@@ -1016,9 +1182,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0614",
+   "osm_relation": 5379543,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Soure",
@@ -1028,9 +1196,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0615",
+   "osm_relation": 5378426,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Tábua",
@@ -1040,9 +1210,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0616",
+   "osm_relation": 5395073,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Vila Nova de Poiares",
@@ -1052,9 +1224,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0617",
+   "osm_relation": 5379544,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Alandroal",
@@ -1064,9 +1238,11 @@
    "status": "read",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0701",
+   "osm_relation": 5402657,
+   "name_match": "exact",
    "note": "named in Gesamb waste datasets read via dados.gov.pt, CC BY (alentejo 0f21948)",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Arraiolos",
@@ -1076,9 +1252,11 @@
    "status": "read",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0702",
+   "osm_relation": 5402583,
+   "name_match": "exact",
    "note": "named in Gesamb waste datasets read via dados.gov.pt, CC BY (alentejo 0f21948)",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Borba",
@@ -1088,9 +1266,11 @@
    "status": "read",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0703",
+   "osm_relation": 5402658,
+   "name_match": "exact",
    "note": "named in Gesamb waste datasets read via dados.gov.pt, CC BY (alentejo 0f21948)",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Estremoz",
@@ -1100,9 +1280,11 @@
    "status": "read",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0704",
+   "osm_relation": 5402659,
+   "name_match": "exact",
    "note": "named in Gesamb waste datasets read via dados.gov.pt, CC BY (alentejo 0f21948)",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Évora",
@@ -1112,9 +1294,11 @@
    "status": "ruled",
    "is_district_capital": true,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0705",
+   "osm_relation": 5402589,
+   "name_match": "exact",
    "note": "cm-evora.pt, ccdr-a.gov.pt, uevora.pt, pact.pt OUT for content (rights d77e0f4); official acts and notices stay",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Montemor-o-Novo",
@@ -1124,9 +1308,11 @@
    "status": "read",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0706",
+   "osm_relation": 5402584,
+   "name_match": "exact",
    "note": "named in Gesamb waste datasets read via dados.gov.pt, CC BY (alentejo 0f21948)",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Mora",
@@ -1136,9 +1322,11 @@
    "status": "read",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0707",
+   "osm_relation": 5402585,
+   "name_match": "exact",
    "note": "named in Gesamb waste datasets read via dados.gov.pt, CC BY (alentejo 0f21948)",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Mourão",
@@ -1148,9 +1336,11 @@
    "status": "read",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0708",
+   "osm_relation": 5402660,
+   "name_match": "exact",
    "note": "named in Gesamb waste datasets read via dados.gov.pt, CC BY (alentejo 0f21948)",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Portel",
@@ -1160,9 +1350,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0709",
+   "osm_relation": 5402586,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Redondo",
@@ -1172,9 +1364,11 @@
    "status": "read",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0710",
+   "osm_relation": 5402661,
+   "name_match": "exact",
    "note": "named in Gesamb waste datasets read via dados.gov.pt, CC BY (alentejo 0f21948)",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Reguengos de Monsaraz",
@@ -1184,9 +1378,11 @@
    "status": "read",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0711",
+   "osm_relation": 5402662,
+   "name_match": "exact",
    "note": "named in Gesamb waste datasets read via dados.gov.pt, CC BY (alentejo 0f21948)",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Vendas Novas",
@@ -1196,9 +1392,11 @@
    "status": "read",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0712",
+   "osm_relation": 5402587,
+   "name_match": "exact",
    "note": "named in Gesamb waste datasets read via dados.gov.pt, CC BY (alentejo 0f21948)",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Viana do Alentejo",
@@ -1208,9 +1406,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0713",
+   "osm_relation": 5402588,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Vila Viçosa",
@@ -1220,9 +1420,11 @@
    "status": "read",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0714",
+   "osm_relation": 5402663,
+   "name_match": "exact",
    "note": "named in Gesamb waste datasets read via dados.gov.pt, CC BY (alentejo 0f21948)",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Albufeira",
@@ -1232,9 +1434,11 @@
    "status": "candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0801",
+   "osm_relation": 5404101,
+   "name_match": "exact",
    "note": "Câmara Municipal: name only, no URL (algarve 7a61d45)",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Alcoutim",
@@ -1244,9 +1448,11 @@
    "status": "candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0802",
+   "osm_relation": 5404218,
+   "name_match": "exact",
    "note": "Câmara Municipal: name only, no URL (algarve 7a61d45)",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Aljezur",
@@ -1256,9 +1462,11 @@
    "status": "candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0803",
+   "osm_relation": 5404102,
+   "name_match": "exact",
    "note": "Câmara Municipal: name only, no URL (algarve 7a61d45)",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Castro Marim",
@@ -1268,9 +1476,11 @@
    "status": "candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0804",
+   "osm_relation": 5404219,
+   "name_match": "exact",
    "note": "Câmara Municipal: name only, no URL (algarve 7a61d45)",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Faro",
@@ -1280,9 +1490,11 @@
    "status": "read",
    "is_district_capital": true,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0805",
+   "osm_relation": 5404220,
+   "name_match": "exact",
    "note": "1 dados.gov.pt dataset read (Carta do Regime de Uso do Solo - Faro, DGT, CC BY); CCDR Algarve candidate; council and ualg.pt on do-not-read (algarve 7a61d45)",
-   "last_change_utc": "2026-12-03T02:22Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Lagoa",
@@ -1292,9 +1504,11 @@
    "status": "candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0806",
+   "osm_relation": 5404103,
+   "name_match": "exact",
    "note": "Câmara Municipal: name only, no URL (algarve 7a61d45)",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Lagos",
@@ -1304,9 +1518,11 @@
    "status": "candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0807",
+   "osm_relation": 5404104,
+   "name_match": "exact",
    "note": "Câmara Municipal: name only, no URL (algarve 7a61d45)",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Loulé",
@@ -1316,9 +1532,11 @@
    "status": "candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0808",
+   "osm_relation": 5404221,
+   "name_match": "exact",
    "note": "NERA (nera.pt) candidate; council and Loulé Concelho Global on do-not-read (algarve 7a61d45)",
-   "last_change_utc": "2026-12-03T02:22Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Monchique",
@@ -1328,9 +1546,11 @@
    "status": "candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0809",
+   "osm_relation": 5404105,
+   "name_match": "exact",
    "note": "Câmara Municipal: name only, no URL (algarve 7a61d45)",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Olhão",
@@ -1340,9 +1560,11 @@
    "status": "candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0810",
+   "osm_relation": 5404222,
+   "name_match": "exact",
    "note": "Câmara Municipal: name only, no URL (algarve 7a61d45)",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Portimão",
@@ -1352,9 +1574,11 @@
    "status": "candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0811",
+   "osm_relation": 5404106,
+   "name_match": "exact",
    "note": "Câmara Municipal: name only, no URL (algarve 7a61d45)",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "São Brás de Alportel",
@@ -1364,9 +1588,11 @@
    "status": "candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0812",
+   "osm_relation": 5404223,
+   "name_match": "exact",
    "note": "Câmara Municipal: name only, no URL (algarve 7a61d45)",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Silves",
@@ -1376,9 +1602,11 @@
    "status": "candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0813",
+   "osm_relation": 5404107,
+   "name_match": "exact",
    "note": "Câmara Municipal: name only, no URL (algarve 7a61d45)",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Tavira",
@@ -1388,9 +1616,11 @@
    "status": "candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0814",
+   "osm_relation": 5404224,
+   "name_match": "exact",
    "note": "Câmara Municipal: name only, no URL (algarve 7a61d45)",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Vila do Bispo",
@@ -1400,9 +1630,11 @@
    "status": "candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0815",
+   "osm_relation": 5404108,
+   "name_match": "exact",
    "note": "Câmara Municipal: name only, no URL (algarve 7a61d45)",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Vila Real de Santo António",
@@ -1412,9 +1644,11 @@
    "status": "candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0816",
+   "osm_relation": 5404225,
+   "name_match": "exact",
    "note": "Câmara Municipal: name only, no URL (algarve 7a61d45)",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Aguiar da Beira",
@@ -1424,9 +1658,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0901",
+   "osm_relation": 5331731,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Almeida",
@@ -1436,9 +1672,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0902",
+   "osm_relation": 4127531,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Celorico da Beira",
@@ -1448,9 +1686,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0903",
+   "osm_relation": 5331732,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Figueira de Castelo Rodrigo",
@@ -1460,9 +1700,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0904",
+   "osm_relation": 3905934,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Fornos de Algodres",
@@ -1472,9 +1714,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0905",
+   "osm_relation": 5331733,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Gouveia",
@@ -1484,9 +1728,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0906",
+   "osm_relation": 5332864,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Guarda",
@@ -1496,9 +1742,11 @@
    "status": "candidates",
    "is_district_capital": true,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0907",
+   "osm_relation": 2403607,
+   "name_match": "exact",
    "note": "council, polytechnic: names only (centro d4469fb)",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Manteigas",
@@ -1508,9 +1756,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0908",
+   "osm_relation": 5332865,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Mêda",
@@ -1520,9 +1770,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0909",
+   "osm_relation": 5331734,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Pinhel",
@@ -1532,9 +1784,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0910",
+   "osm_relation": 5332866,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Sabugal",
@@ -1544,9 +1798,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0911",
+   "osm_relation": 4104645,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Seia",
@@ -1556,9 +1812,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0912",
+   "osm_relation": 5332867,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Trancoso",
@@ -1568,9 +1826,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0913",
+   "osm_relation": 3981773,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Vila Nova de Foz Côa",
@@ -1580,9 +1840,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "0914",
+   "osm_relation": 3984652,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Alcobaça",
@@ -1592,9 +1854,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1001",
+   "osm_relation": 5399253,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Alvaiázere",
@@ -1604,9 +1868,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1002",
+   "osm_relation": 5399197,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Ansião",
@@ -1616,9 +1882,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1003",
+   "osm_relation": 5399198,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Batalha",
@@ -1628,9 +1896,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1004",
+   "osm_relation": 5399199,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Bombarral",
@@ -1640,9 +1910,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1005",
+   "osm_relation": 5399254,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Caldas da Rainha",
@@ -1652,9 +1924,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1006",
+   "osm_relation": 3992954,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Castanheira de Pera",
@@ -1664,9 +1938,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1007",
+   "osm_relation": 5399200,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Figueiró dos Vinhos",
@@ -1676,9 +1952,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1008",
+   "osm_relation": 5399201,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Leiria",
@@ -1688,9 +1966,11 @@
    "status": "candidates",
    "is_district_capital": true,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1009",
+   "osm_relation": 5399202,
+   "name_match": "exact",
    "note": "council, polytechnic: names only (centro d4469fb)",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Marinha Grande",
@@ -1700,9 +1980,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1010",
+   "osm_relation": 5399203,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Nazaré",
@@ -1712,9 +1994,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1011",
+   "osm_relation": 5399255,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Óbidos",
@@ -1724,9 +2008,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1012",
+   "osm_relation": 3991130,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Pedrógão Grande",
@@ -1736,9 +2022,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1013",
+   "osm_relation": 5399204,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Peniche",
@@ -1748,9 +2036,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1014",
+   "osm_relation": 3991125,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Pombal",
@@ -1760,9 +2050,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1015",
+   "osm_relation": 5399205,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Porto de Mós",
@@ -1772,9 +2064,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1016",
+   "osm_relation": 5399206,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Alenquer",
@@ -1784,9 +2078,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1101",
+   "osm_relation": 5400756,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Amadora",
@@ -1796,9 +2092,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1115",
+   "osm_relation": 5400888,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Arruda dos Vinhos",
@@ -1808,9 +2106,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1102",
+   "osm_relation": 5400842,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Azambuja",
@@ -1820,9 +2120,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1103",
+   "osm_relation": 5400757,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Cadaval",
@@ -1832,9 +2134,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1104",
+   "osm_relation": 2898704,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Cascais",
@@ -1844,9 +2148,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1105",
+   "osm_relation": 5400889,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Lisboa",
@@ -1856,9 +2162,11 @@
    "status": "candidates",
    "is_district_capital": true,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1106",
+   "osm_relation": 5400890,
+   "name_match": "exact",
    "note": "ccdr-lvt.pt, ulisboa.pt, unicornfactorylisboa.com (ruled by rights), cp.pt, cruzvermelha.pt, visitlisboa.com (lvt bb88850)",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Loures",
@@ -1868,9 +2176,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1107",
+   "osm_relation": 5400843,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Lourinhã",
@@ -1880,9 +2190,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1108",
+   "osm_relation": 2898723,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Mafra",
@@ -1892,9 +2204,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1109",
+   "osm_relation": 5400844,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Odivelas",
@@ -1904,9 +2218,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1116",
+   "osm_relation": 5400891,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Oeiras",
@@ -1916,9 +2232,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1110",
+   "osm_relation": 5400892,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Sintra",
@@ -1928,9 +2246,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1111",
+   "osm_relation": 5400893,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Sobral de Monte Agraço",
@@ -1940,9 +2260,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1112",
+   "osm_relation": 5400845,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Torres Vedras",
@@ -1952,9 +2274,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1113",
+   "osm_relation": 2897146,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Vila Franca de Xira",
@@ -1964,9 +2288,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1114",
+   "osm_relation": 5400846,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Alter do Chão",
@@ -1976,9 +2302,12 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1201",
+   "osm_relation": 5397419,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z",
+   "code_note": "code only from parishes WOF marks mz:is_current unknown"
   },
   {
    "municipality": "Arronches",
@@ -1988,9 +2317,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1202",
+   "osm_relation": 5397420,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Avis",
@@ -2000,9 +2331,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1203",
+   "osm_relation": 5397421,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Campo Maior",
@@ -2012,9 +2345,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1204",
+   "osm_relation": 5397422,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Castelo de Vide",
@@ -2024,9 +2359,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1205",
+   "osm_relation": 5397064,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Crato",
@@ -2036,9 +2373,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1206",
+   "osm_relation": 5397065,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Elvas",
@@ -2048,9 +2387,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1207",
+   "osm_relation": 5397423,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Fronteira",
@@ -2060,9 +2401,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1208",
+   "osm_relation": 5397424,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Gavião",
@@ -2072,9 +2415,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1209",
+   "osm_relation": 5397066,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Marvão",
@@ -2084,9 +2429,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1210",
+   "osm_relation": 5397067,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Monforte",
@@ -2096,9 +2443,12 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1211",
+   "osm_relation": 5397425,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z",
+   "code_note": "code only from parishes WOF marks mz:is_current unknown"
   },
   {
    "municipality": "Nisa",
@@ -2108,9 +2458,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1212",
+   "osm_relation": 5397068,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Ponte de Sor",
@@ -2120,9 +2472,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1213",
+   "osm_relation": 5397426,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Portalegre",
@@ -2132,9 +2486,11 @@
    "status": "candidates",
    "is_district_capital": true,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1214",
+   "osm_relation": 5397069,
+   "name_match": "exact",
    "note": "council, polytechnic, CIM, NERPOR: names only, unverified (alentejo 9094ea9)",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Sousel",
@@ -2144,9 +2500,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1215",
+   "osm_relation": 5397427,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Amarante",
@@ -2156,9 +2514,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1301",
+   "osm_relation": 5268485,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Baião",
@@ -2168,9 +2528,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1302",
+   "osm_relation": 3966517,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Felgueiras",
@@ -2180,9 +2542,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1303",
+   "osm_relation": 3973097,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Gondomar",
@@ -2192,9 +2556,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1304",
+   "osm_relation": 3383115,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Lousada",
@@ -2204,9 +2570,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1305",
+   "osm_relation": 5268486,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Maia",
@@ -2216,9 +2584,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1306",
+   "osm_relation": 3384812,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Marco de Canaveses",
@@ -2228,9 +2598,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1307",
+   "osm_relation": 3920309,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Matosinhos",
@@ -2240,9 +2612,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1308",
+   "osm_relation": 3372460,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Paços de Ferreira",
@@ -2252,9 +2626,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1309",
+   "osm_relation": 3658971,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Paredes",
@@ -2264,9 +2640,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1310",
+   "osm_relation": 5268095,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Penafiel",
@@ -2276,9 +2654,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1311",
+   "osm_relation": 3920250,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Porto",
@@ -2288,9 +2668,11 @@
    "status": "candidates",
    "is_district_capital": true,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1312",
+   "osm_relation": 3372453,
+   "name_match": "exact",
    "note": "porto.pt, portodigital.pt, inesctec.pt, uptec.up.pt, fraunhofer.pt (norte 61b9abe); reuse not found",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Póvoa de Varzim",
@@ -2300,9 +2682,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1313",
+   "osm_relation": 3892763,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Santo Tirso",
@@ -2312,9 +2696,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1314",
+   "osm_relation": 3973149,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Trofa",
@@ -2324,9 +2710,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1318",
+   "osm_relation": 5261566,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Valongo",
@@ -2336,9 +2724,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1315",
+   "osm_relation": 5268096,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Vila do Conde",
@@ -2348,9 +2738,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1316",
+   "osm_relation": 3892769,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Vila Nova de Gaia",
@@ -2360,9 +2752,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1317",
+   "osm_relation": 3382115,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Abrantes",
@@ -2372,9 +2766,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1401",
+   "osm_relation": 5400339,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Alcanena",
@@ -2384,9 +2780,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1402",
+   "osm_relation": 5400340,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Almeirim",
@@ -2396,9 +2794,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1403",
+   "osm_relation": 5400564,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Alpiarça",
@@ -2408,9 +2808,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1404",
+   "osm_relation": 5400565,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Benavente",
@@ -2420,9 +2822,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1405",
+   "osm_relation": 5400566,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Cartaxo",
@@ -2432,9 +2836,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1406",
+   "osm_relation": 5400567,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Chamusca",
@@ -2444,9 +2850,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1407",
+   "osm_relation": 5400569,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Constância",
@@ -2456,9 +2864,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1408",
+   "osm_relation": 5400341,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Coruche",
@@ -2468,9 +2878,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1409",
+   "osm_relation": 5400570,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Entroncamento",
@@ -2480,9 +2892,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1410",
+   "osm_relation": 5400342,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Ferreira do Zêzere",
@@ -2492,9 +2906,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1411",
+   "osm_relation": 5400343,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Golegã",
@@ -2504,9 +2920,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1412",
+   "osm_relation": 5400344,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Mação",
@@ -2516,9 +2934,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1413",
+   "osm_relation": 5399551,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Ourém",
@@ -2528,9 +2948,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1421",
+   "osm_relation": 5400345,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Rio Maior",
@@ -2540,9 +2962,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1414",
+   "osm_relation": 5400571,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Salvaterra de Magos",
@@ -2552,9 +2976,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1415",
+   "osm_relation": 5400572,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Santarém",
@@ -2564,9 +2990,11 @@
    "status": "no candidates",
    "is_district_capital": true,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1416",
+   "osm_relation": 5400573,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Sardoal",
@@ -2576,9 +3004,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1417",
+   "osm_relation": 5399552,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Tomar",
@@ -2588,9 +3018,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1418",
+   "osm_relation": 5400346,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Torres Novas",
@@ -2600,9 +3032,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1419",
+   "osm_relation": 5400347,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Vila Nova da Barquinha",
@@ -2612,9 +3046,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1420",
+   "osm_relation": 5400348,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Alcácer do Sal",
@@ -2624,9 +3060,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1501",
+   "osm_relation": 5401847,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Alcochete",
@@ -2636,9 +3074,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1502",
+   "osm_relation": 5401733,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Almada",
@@ -2648,9 +3088,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1503",
+   "osm_relation": 5401734,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Barreiro",
@@ -2660,9 +3102,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1504",
+   "osm_relation": 5401735,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Grândola",
@@ -2672,9 +3116,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1505",
+   "osm_relation": 5401848,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Moita",
@@ -2684,9 +3130,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1506",
+   "osm_relation": 5401736,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Montijo",
@@ -2696,9 +3144,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1507",
+   "osm_relation": 5401737,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Palmela",
@@ -2708,9 +3158,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1508",
+   "osm_relation": 5401738,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Santiago do Cacém",
@@ -2720,9 +3172,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1509",
+   "osm_relation": 5401849,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Seixal",
@@ -2732,9 +3186,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1510",
+   "osm_relation": 5401739,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Sesimbra",
@@ -2744,9 +3200,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1511",
+   "osm_relation": 5401850,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Setúbal",
@@ -2756,9 +3214,11 @@
    "status": "no candidates",
    "is_district_capital": true,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1512",
+   "osm_relation": 5401851,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Sines",
@@ -2768,9 +3228,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1513",
+   "osm_relation": 5401852,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Arcos de Valdevez",
@@ -2780,9 +3242,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1601",
+   "osm_relation": 4648435,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Caminha",
@@ -2792,9 +3256,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1602",
+   "osm_relation": 3911964,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Melgaço",
@@ -2804,9 +3270,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1603",
+   "osm_relation": 4648436,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Monção",
@@ -2816,9 +3284,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1604",
+   "osm_relation": 4640190,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Paredes de Coura",
@@ -2828,9 +3298,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1605",
+   "osm_relation": 5195993,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Ponte da Barca",
@@ -2840,9 +3312,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1606",
+   "osm_relation": 3904625,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Ponte de Lima",
@@ -2852,9 +3326,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1607",
+   "osm_relation": 3808753,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Valença",
@@ -2864,9 +3340,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1608",
+   "osm_relation": 4640264,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Viana do Castelo",
@@ -2876,9 +3354,11 @@
    "status": "candidates",
    "is_district_capital": true,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1609",
+   "osm_relation": 3808752,
+   "name_match": "exact",
    "note": "council, polytechnic: names only (norte f095455)",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Vila Nova de Cerveira",
@@ -2888,9 +3368,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1610",
+   "osm_relation": 5195994,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Alijó",
@@ -2900,9 +3382,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1701",
+   "osm_relation": 4204550,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Boticas",
@@ -2912,9 +3396,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1702",
+   "osm_relation": 4022984,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Chaves",
@@ -2924,9 +3410,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1703",
+   "osm_relation": 4022982,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Mesão Frio",
@@ -2936,9 +3424,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1704",
+   "osm_relation": 4203577,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Mondim de Basto",
@@ -2948,9 +3438,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1705",
+   "osm_relation": 4193257,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Montalegre",
@@ -2960,9 +3452,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1706",
+   "osm_relation": 2383830,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Murça",
@@ -2972,9 +3466,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1707",
+   "osm_relation": 4201836,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Peso da Régua",
@@ -2984,9 +3480,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1708",
+   "osm_relation": 4203811,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Ribeira de Pena",
@@ -2996,9 +3494,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1709",
+   "osm_relation": 4192930,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Sabrosa",
@@ -3008,9 +3508,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1710",
+   "osm_relation": 4203956,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Santa Marta de Penaguião",
@@ -3020,9 +3522,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1711",
+   "osm_relation": 4203514,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Valpaços",
@@ -3032,9 +3536,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1712",
+   "osm_relation": 4197882,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Vila Pouca de Aguiar",
@@ -3044,9 +3550,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1713",
+   "osm_relation": 4195186,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Vila Real",
@@ -3056,9 +3564,11 @@
    "status": "candidates",
    "is_district_capital": true,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1714",
+   "osm_relation": 4202166,
+   "name_match": "exact",
    "note": "council: name only; UTAD listed (norte f095455)",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Armamar",
@@ -3068,9 +3578,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1801",
+   "osm_relation": 5328699,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Carregal do Sal",
@@ -3080,9 +3592,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1802",
+   "osm_relation": 5331546,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Castro Daire",
@@ -3092,9 +3606,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1803",
+   "osm_relation": 5329283,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Cinfães",
@@ -3104,9 +3620,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1804",
+   "osm_relation": 3920286,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Lamego",
@@ -3116,9 +3634,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1805",
+   "osm_relation": 5328700,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Mangualde",
@@ -3128,9 +3648,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1806",
+   "osm_relation": 5331547,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Moimenta da Beira",
@@ -3140,9 +3662,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1807",
+   "osm_relation": 5329284,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Mortágua",
@@ -3152,9 +3676,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1808",
+   "osm_relation": 5331548,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Nelas",
@@ -3164,9 +3690,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1809",
+   "osm_relation": 5331549,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Oliveira de Frades",
@@ -3176,9 +3704,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1810",
+   "osm_relation": 5330330,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Penalva do Castelo",
@@ -3188,9 +3718,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1811",
+   "osm_relation": 5330117,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Penedono",
@@ -3200,9 +3732,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1812",
+   "osm_relation": 3981771,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Resende",
@@ -3212,9 +3746,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1813",
+   "osm_relation": 5328701,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Santa Comba Dão",
@@ -3224,9 +3760,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1814",
+   "osm_relation": 5331550,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "São João da Pesqueira",
@@ -3236,9 +3774,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1815",
+   "osm_relation": 5328702,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "São Pedro do Sul",
@@ -3248,9 +3788,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1816",
+   "osm_relation": 5330331,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Sátão",
@@ -3260,9 +3802,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1817",
+   "osm_relation": 5330119,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Sernancelhe",
@@ -3272,9 +3816,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1818",
+   "osm_relation": 5330118,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Tabuaço",
@@ -3284,9 +3830,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1819",
+   "osm_relation": 5328703,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Tarouca",
@@ -3296,9 +3844,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1820",
+   "osm_relation": 5329285,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Tondela",
@@ -3308,9 +3858,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1821",
+   "osm_relation": 5331551,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Vila Nova de Paiva",
@@ -3320,9 +3872,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1822",
+   "osm_relation": 5329286,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Viseu",
@@ -3332,9 +3886,11 @@
    "status": "candidates",
    "is_district_capital": true,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1823",
+   "osm_relation": 5330332,
+   "name_match": "exact",
    "note": "council: name only (centro d4469fb); polytechnic bars Claude",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Vouzela",
@@ -3344,9 +3900,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "1824",
+   "osm_relation": 5330333,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Angra do Heroísmo",
@@ -3356,9 +3914,11 @@
    "status": "candidates",
    "is_district_capital": false,
    "is_regional_seat": true,
-   "code_dicofre": null,
+   "code_dicofre": "4301",
+   "osm_relation": 7448382,
+   "name_match": "exact",
    "note": "council: name only (acores 68a7c4f)",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Calheta (São Jorge)",
@@ -3368,9 +3928,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "4501",
+   "osm_relation": 7430843,
+   "name_match": "disambiguated (Calheta + district)",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Corvo",
@@ -3380,9 +3942,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "4901",
+   "osm_relation": 7397626,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Horta",
@@ -3392,9 +3956,11 @@
    "status": "candidates",
    "is_district_capital": false,
    "is_regional_seat": true,
-   "code_dicofre": null,
+   "code_dicofre": "4701",
+   "osm_relation": 6938714,
+   "name_match": "exact",
    "note": "council: name only (acores 68a7c4f)",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Lagoa (Açores)",
@@ -3404,9 +3970,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "4201",
+   "osm_relation": 7540360,
+   "name_match": "disambiguated (Lagoa + district)",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Lajes das Flores",
@@ -3416,9 +3984,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "4801",
+   "osm_relation": 7397638,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Lajes do Pico",
@@ -3428,9 +3998,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "4601",
+   "osm_relation": 7389067,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Madalena",
@@ -3440,9 +4012,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "4602",
+   "osm_relation": 7382438,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Nordeste",
@@ -3452,9 +4026,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "4202",
+   "osm_relation": 7540359,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Ponta Delgada",
@@ -3464,9 +4040,11 @@
    "status": "read",
    "is_district_capital": false,
    "is_regional_seat": true,
-   "code_dicofre": null,
+   "code_dicofre": "4203",
+   "osm_relation": 7540361,
+   "name_match": "exact",
    "note": "road network dataset on dados.gov.pt, CC BY, read 2026-12-02 (acores 560527b)",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Povoação",
@@ -3476,9 +4054,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "4204",
+   "osm_relation": 7540358,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Praia da Vitória",
@@ -3488,9 +4068,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "4302",
+   "osm_relation": 7448362,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Ribeira Grande",
@@ -3500,9 +4082,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "4205",
+   "osm_relation": 7540357,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Santa Cruz da Graciosa",
@@ -3512,9 +4096,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "4401",
+   "osm_relation": 7433665,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Santa Cruz das Flores",
@@ -3524,9 +4110,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "4802",
+   "osm_relation": 7397639,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "São Roque do Pico",
@@ -3536,9 +4124,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "4603",
+   "osm_relation": 7391635,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Velas",
@@ -3548,9 +4138,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "4502",
+   "osm_relation": 7430844,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Vila do Porto",
@@ -3560,9 +4152,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "4101",
+   "osm_relation": 7540288,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Vila Franca do Campo",
@@ -3572,9 +4166,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "4206",
+   "osm_relation": 7540356,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Calheta (Madeira)",
@@ -3584,9 +4180,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "3101",
+   "osm_relation": 8421420,
+   "name_match": "disambiguated (Calheta + district)",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Câmara de Lobos",
@@ -3596,9 +4194,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "3102",
+   "osm_relation": 8421414,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Funchal",
@@ -3608,9 +4208,11 @@
    "status": "candidates",
    "is_district_capital": false,
    "is_regional_seat": true,
-   "code_dicofre": null,
+   "code_dicofre": "3103",
+   "osm_relation": 8421413,
+   "name_match": "exact",
    "note": "council, regional government, regional statistics, ACIF: names only (madeira c494519)",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Machico",
@@ -3620,9 +4222,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "3104",
+   "osm_relation": 8421411,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Ponta do Sol",
@@ -3632,9 +4236,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "3105",
+   "osm_relation": 8421416,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Porto Moniz",
@@ -3644,9 +4250,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "3106",
+   "osm_relation": 8421419,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Porto Santo",
@@ -3656,9 +4264,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "3201",
+   "osm_relation": 8435154,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Ribeira Brava",
@@ -3668,9 +4278,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "3107",
+   "osm_relation": 8421415,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Santa Cruz",
@@ -3680,9 +4292,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "3108",
+   "osm_relation": 8421412,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "Santana",
@@ -3692,9 +4306,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "3109",
+   "osm_relation": 8421417,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   },
   {
    "municipality": "São Vicente",
@@ -3704,9 +4320,11 @@
    "status": "no candidates",
    "is_district_capital": false,
    "is_regional_seat": false,
-   "code_dicofre": null,
+   "code_dicofre": "3110",
+   "osm_relation": 8421418,
+   "name_match": "exact",
    "note": "",
-   "last_change_utc": "2026-12-03T02:20Z"
+   "last_change_utc": "2026-12-03T02:53Z"
   }
  ],
  "fields": {
@@ -3717,9 +4335,11 @@
   "status": "no candidates | candidates | read | ruled | in use",
   "is_district_capital": "one of the 18 district capitals",
   "is_regional_seat": "Funchal, Ponta Delgada, Angra do Heroísmo, Horta",
-  "code_dicofre": "null until read from DGT's CAOP; not given from memory",
+  "code_dicofre": "4-digit municipality code, from Who's On First via OSM outline (see code_source)",
   "note": "what is held, with the scout's commit",
-  "last_change_utc": "when this row last changed"
+  "last_change_utc": "when this row last changed",
+  "osm_relation": "OpenStreetMap relation id of the municipality outline",
+  "name_match": "exact, or disambiguated by district"
  },
  "counts": {
   "no candidates": 262,
@@ -3730,5 +4350,12 @@
  "outside_check": {
   "against": "sources/dicofre-wof.json (Who's On First e25055b)",
   "result": "count per district and per autonomous region matches for all 20 (308 in all); names not checked, WOF gives none"
+ },
+ "code_source": {
+  "codes": "Who's On First whosonfirst-data-admin-pt e25055b (label points derived from DGT CAOP), read 2026-12-03. Data from Who's On First.",
+  "names_and_outlines": "Datasphere Locations, PanadvertOfficial/locations ad5364a, Portugal file, from OpenStreetMap, ODbL. © OpenStreetMap contributors.",
+  "joined_by": "cl-6.sources.dev (one code per outline, all parish points agreed, none outside); matched to these rows by cl-6.collection on name plus district",
+  "rulings": "cl-6.rights 1c90c5b (WOF), 466e761 (OSM)",
+  "result": "all 308 rows matched; 305 exact names, 3 disambiguated by district (Calheta x2, Lagoa Açores); 0 unmatched"
  }
 }
