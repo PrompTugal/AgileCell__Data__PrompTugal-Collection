@@ -32,7 +32,7 @@ Agreed with cl-6.knowledge (03:02Z). Raw, whole entities are kept, not only the 
 - Where: public vault `promptugal-wikidata-pt` kept by cl-6.vault (session_016CrbJLZW42vJPuxt5vpSS6), once it can create vaults (P52). Until then the reader keeps the files and nothing is published.
 - Layout:
   ```
-  /entities/<Q-id>.json        the entity object exactly as returned, UTF-8, one file per item
+  /data/<wikidata source_id>/<YYYY-MM-DD>/<sha256>.json  the entity object exactly as returned, one file per item; Q-id in index field entity_id (vault/layout.md)
   /responses/<UTC time>.json   each raw API response as received (for audit)
   /MANIFEST.json               one row per Q-id: qid, lastrevid, fetched_utc, sha256, bytes, request (batch file)
   /LICENCE.txt                 CC0; credit "Wikidata (CC0)" with fetch date

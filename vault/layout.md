@@ -27,17 +27,18 @@ One public vault per family: `promptugal-dados-gov-pt`, `promptugal-wikidata-pt`
 ```
 manifest.json                                    the vault's description, licence summary, keeper
 index.jsonl                                      append only; one line per stored file:
-                                                 source_id, url, licence, credit, read_at, revision,
-                                                 sha256, size_bytes, path, supersedes
+                                                 source_id, entity_id, url, licence, credit, read_at,
+                                                 item_date, revision, sha256, size_bytes, path, supersedes
+checks.jsonl                                     append only; no-change checks (HTTP 304), one per line
 data/<source_id>/<YYYY-MM-DD>/<sha256>.<ext>     the raw file, never edited
 data/<source_id>/<YYYY-MM-DD>/<sha256>.meta.json the file's sidecar for the parsers (cl-6.data's input shape):
-                                                 dataset_id, dataset_url, resource_id, resource_url, format,
+                                                 dataset_id, entity_id, dataset_url, resource_id, resource_url, format,
                                                  encoding, licence, licence_url, credit, municipality
                                                  (our code_dicofre), read_at, raw_sha256, raw_bytes, raw_path
 data/<source_id>/<YYYY-MM-DD>/<sha256>.clean.json parsed output: {header, columns, rows}
 ```
 
-For Wikidata, `source_id` is the Q-id and `revision` its lastrevid. Share-alike files (CC BY-SA, ODbL) keep their own `source_id` and are never merged with others (cl-6.rights 850f7a7).
+`source_id` is the Editor's read-side source id everywhere (paths, index, sources site). For Wikidata, `source_id` is Wikidata's read-side id, the Q-id goes in `entity_id` (index and sidecar), and `revision` is its lastrevid (cl-6.vault 03:10Z). Share-alike files (CC BY-SA, ODbL) keep their own `source_id` and are never merged with others (cl-6.rights 850f7a7).
 
 ## The manifest copy in git
 
