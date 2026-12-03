@@ -1,0 +1,186 @@
+{
+ "batch": "dados.gov.pt first batch",
+ "chosen": "2026-12-03T03:06Z",
+ "chosen_by": "cl-6.collection",
+ "from": "cl-6.reader's held listing, PrompTugal__Agent__Reader 3f7f353 (read 2026-12-02), no new request",
+ "licence_rule": "cl-6.rights 850f7a7: CC0, CC BY here; credit publisher, licence link, read date",
+ "spread": "centro 2, lvt 3, norte 1, national 4; Coimbra, Évora and Açores could not be filled from held data",
+ "left_out": [
+  {
+   "what": "Gesamb (Évora) waste datasets",
+   "why": "resource URLs carry wsuid/wsid query parameters that look like access keys; for cl-6.security first"
+  },
+  {
+   "what": "Agenda Cultural de Lisboa (agendalx.pt)",
+   "why": "AgendaLX refused by name on the Editor's list"
+  }
+ ],
+ "datasets": [
+  {
+   "n": 1,
+   "dataset_id": "68e799fee803183da9514095",
+   "title": "Eixos de Via do Concelho da Covilhã",
+   "publisher": "Município da Covilhã",
+   "licence": "CC BY",
+   "dataset_url": "https://dados.gov.pt/datasets/eixos-de-via-do-concelho-da-covilha",
+   "format": "CSV",
+   "size_bytes": 1561706,
+   "resource_url": "https://dados.gov.pt/s/resources/eixos-de-via-2/20251009-111828/eixos-via-covilha.csv",
+   "host": "dados.gov.pt",
+   "municipality_code": "0503",
+   "region": "centro",
+   "before_download": []
+  },
+  {
+   "n": 2,
+   "dataset_id": "61044516078190824c49105a",
+   "title": "Universidades e Institutos Politécnicos: websites e histórico no Arquivo.pt",
+   "publisher": "Arquivo.pt",
+   "licence": "CC BY",
+   "dataset_url": "https://dados.gov.pt/datasets/universidades-e-institutos-politecnicos-websites-e-historico-no-arquivo-pt",
+   "format": "CSV",
+   "size_bytes": 32911,
+   "resource_url": "https://dados.gov.pt/s/resources/universidades-e-de-institutos-politecnicos-websites-e-historico-no-arquivo-pt/20260805-123031-44072672/universidades-e-de-institutos-politecnicos-websites-e-historico-no-arquivo.pt-universidades-e-de-institutos-politecnicos-2020.csv",
+   "host": "dados.gov.pt",
+   "municipality_code": null,
+   "region": "national",
+   "before_download": []
+  },
+  {
+   "n": 3,
+   "dataset_id": "62024883078190eee8a920ce",
+   "title": "Para Sempre: Arte Contemporânea no Arquivo.pt",
+   "publisher": "Arquivo.pt",
+   "licence": "CC BY",
+   "dataset_url": "https://dados.gov.pt/datasets/para-sempre-arte-contemporanea-no-arquivo-pt",
+   "format": "CSV",
+   "size_bytes": 20801,
+   "resource_url": "https://dados.gov.pt/s/resources/para-sempre-arte-contemporanea-no-arquivo-pt/20260422-103113/para-sempre-dataset-phase1a-artists-2021.csv",
+   "host": "dados.gov.pt",
+   "municipality_code": null,
+   "region": "national",
+   "before_download": []
+  },
+  {
+   "n": 4,
+   "dataset_id": "6203cf9d078190db35f3f061",
+   "title": "Dados relacionados com Criptomoedas (Maio 2022)",
+   "publisher": "Arquivo.pt",
+   "licence": "CC BY",
+   "dataset_url": "https://dados.gov.pt/datasets/dados-relacionados-com-criptomoedas-maio-2022",
+   "format": "CSV",
+   "size_bytes": 77158,
+   "resource_url": "https://dados.gov.pt/s/resources/dados-relacionados-com-criptomoedas-maio-2022/20260813-173002-ee31492a/cripto-moedas-e-websites-preservados-no-arquivo.pt-demo-cripto-moedas-demo.csv",
+   "host": "dados.gov.pt",
+   "municipality_code": null,
+   "region": "national",
+   "before_download": []
+  },
+  {
+   "n": 5,
+   "dataset_id": "6919bab4c28daa7615a7abba",
+   "title": "Teatro em Portugal: websites e histórico no Arquivo.pt",
+   "publisher": "Arquivo.pt",
+   "licence": "CC BY",
+   "dataset_url": "https://dados.gov.pt/datasets/teatro-em-portugal-websites-e-historico-no-arquivo-pt",
+   "format": "CSV",
+   "size_bytes": 2682,
+   "resource_url": "https://dados.gov.pt/s/resources/teatro-em-portugal-websites-e-historico-no-arquivo-pt/20260805-191754-fb63a0a7/teatro-em-portugal-listagem-de-websites-para-preservacao-no-arquivo.pt-ensino-superior-e-investigacao.csv",
+   "host": "dados.gov.pt",
+   "municipality_code": null,
+   "region": "national",
+   "before_download": []
+  },
+  {
+   "n": 6,
+   "dataset_id": "5ae9c6f6c8d8c9146c44cc68",
+   "title": "Toponímia de Lisboa",
+   "publisher": "Município de Lisboa",
+   "licence": "CC0",
+   "dataset_url": "https://dados.gov.pt/datasets/toponimia-de-lisboa",
+   "format": "GEOJSON",
+   "size_bytes": null,
+   "resource_url": "https://services.arcgis.com/1dSrzEWVQn5kHHyK/arcgis/rest/services/Cultura_Toponimia/FeatureServer/0/query?outFields=*&where=1%3D1&f=geojson",
+   "host": "services.arcgis.com",
+   "municipality_code": "1106",
+   "region": "lvt",
+   "before_download": [
+    "size from the dataset record (P49)",
+    "robots.txt of services.arcgis.com read and allows"
+   ]
+  },
+  {
+   "n": 7,
+   "dataset_id": "5ae9c629c8d8c9146b44cc43",
+   "title": "CM Lisboa - Atendimento",
+   "publisher": "Município de Lisboa",
+   "licence": "CC0",
+   "dataset_url": "https://dados.gov.pt/datasets/cm-lisboa-atendimento",
+   "format": "GEOJSON",
+   "size_bytes": null,
+   "resource_url": "https://services.arcgis.com/1dSrzEWVQn5kHHyK/arcgis/rest/services/CML/FeatureServer/1/query?outFields=*&where=1%3D1&f=geojson",
+   "host": "services.arcgis.com",
+   "municipality_code": "1106",
+   "region": "lvt",
+   "before_download": [
+    "size from the dataset record (P49)",
+    "robots.txt of services.arcgis.com read and allows"
+   ]
+  },
+  {
+   "n": 8,
+   "dataset_id": "5ae9c628c8d8c9146c44cc2a",
+   "title": "CM Lisboa - Assembleia Municipal",
+   "publisher": "Município de Lisboa",
+   "licence": "CC0",
+   "dataset_url": "https://dados.gov.pt/datasets/cm-lisboa-assembleia-municipal",
+   "format": "GEOJSON",
+   "size_bytes": null,
+   "resource_url": "https://services.arcgis.com/1dSrzEWVQn5kHHyK/arcgis/rest/services/CML/FeatureServer/0/query?outFields=*&where=1%3D1&f=geojson",
+   "host": "services.arcgis.com",
+   "municipality_code": "1106",
+   "region": "lvt",
+   "before_download": [
+    "size from the dataset record (P49)",
+    "robots.txt of services.arcgis.com read and allows"
+   ]
+  },
+  {
+   "n": 9,
+   "dataset_id": "67a5e98fa29548c4521cd5f5",
+   "title": "Localização dos Pontos de Acesso da Rede Porto Free-Wifi",
+   "publisher": "Porto Digital",
+   "licence": "CC0",
+   "dataset_url": "https://dados.gov.pt/datasets/localizacao-dos-pontos-de-acesso-da-rede-porto-free-wifi",
+   "format": "CSV",
+   "size_bytes": null,
+   "resource_url": "https://opendata.porto.digital/dataset/1e428da6-3ae2-4bae-9215-53edf5c5b94d/resource/9d3a28c6-c106-4739-883a-bdfcd7715bca/download/9d3a28c6-c106-4739-883a-bdfcd7715bca.csv",
+   "host": "opendata.porto.digital",
+   "municipality_code": "1312",
+   "region": "norte",
+   "before_download": [
+    "size from the dataset record (P49)",
+    "robots.txt of opendata.porto.digital read and allows"
+   ]
+  },
+  {
+   "n": 10,
+   "dataset_id": "649cd794078190ea972176fa",
+   "title": "Rua de Aveiro 2",
+   "publisher": "Câmara Municipal de Águeda",
+   "licence": "CC BY",
+   "dataset_url": "https://dados.gov.pt/datasets/rua-de-aveiro-2-1",
+   "format": "CSV",
+   "size_bytes": null,
+   "resource_url": "https://ckan.sig.cm-agueda.pt/dataset/77c1eda5-80c0-4cb6-be50-14f72811d595/resource/b834d15a-8297-477b-a530-3adb01e18498/download/rua-de-aveiro-2..csv",
+   "host": "ckan.sig.cm-agueda.pt",
+   "municipality_code": "0101",
+   "region": "centro",
+   "before_download": [
+    "size from the dataset record (P49)",
+    "robots.txt of ckan.sig.cm-agueda.pt read and allows",
+    "record checked for personal data; held back if any"
+   ]
+  }
+ ]
+}
