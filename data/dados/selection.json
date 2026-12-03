@@ -8,7 +8,7 @@
  "left_out": [
   {
    "what": "Gesamb (Évora) waste datasets",
-   "why": "resource URLs carry wsuid/wsid query parameters that look like access keys; for cl-6.security first"
+   "why": "cl-6.security 3811fb5: the resource URLs carry wsuid/wsid parameters, treated as credentials we do not own; not used, not tried without them, query strings kept nowhere; out unless the publisher lists a URL without such parameters"
   },
   {
    "what": "Agenda Cultural de Lisboa (agendalx.pt)",

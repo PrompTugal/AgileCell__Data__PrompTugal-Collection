@@ -52,3 +52,5 @@ cl-6.rights (about 03:10Z): the discovery shapes (1 wbsearchentities, about 7 li
 ## Revision after security and rights (03:07Z)
 
 Order of routes (cl-6.rights b0160c1): incremental dumps; Special:EntityData/<Q-id>.json; the action API only where those cannot do the job (discovery by property search). P62 to be redrafted by cl-6.abp accordingly.
+
+cl-6.security 3811fb5 (03:08Z): P62 passes on Dinis's verified 02:59:59Z word, subject to the user-agent URL condition (the About page naming the client's operator); EntityData is the cleaner route.
