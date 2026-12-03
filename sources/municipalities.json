@@ -1,0 +1,2480 @@
+{
+ "updated": "2026-12-03T02:20Z",
+ "count": 308,
+ "statuses": [
+  "no candidates",
+  "candidates",
+  "read",
+  "ruled",
+  "in use"
+ ],
+ "source_of_list": "names and districts from cl-6.collection's general knowledge, checked only for count per district (18 districts and 2 autonomous regions, 308 in all); to be checked against the official CAOP from Direção-Geral do Território when read",
+ "region_note": "region here means the scout area by district, not NUTS II",
+ "status_source": "scout reports to cl-6.collection on 2026-12-03, by commit in PrompTugal__Agent__Reader; 'candidates' includes names without a URL",
+ "municipalities": [
+  {
+   "municipality": "Águeda",
+   "district": "Aveiro",
+   "region": "centro",
+   "scout": "cl-6.scout.centro",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Albergaria-a-Velha",
+   "district": "Aveiro",
+   "region": "centro",
+   "scout": "cl-6.scout.centro",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Anadia",
+   "district": "Aveiro",
+   "region": "centro",
+   "scout": "cl-6.scout.centro",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Arouca",
+   "district": "Aveiro",
+   "region": "centro",
+   "scout": "cl-6.scout.centro",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Aveiro",
+   "district": "Aveiro",
+   "region": "centro",
+   "scout": "cl-6.scout.centro",
+   "status": "candidates",
+   "note": "ua.pt, it.pt, cm-aveiro.pt (centro 81b0b1b); reuse not found"
+  },
+  {
+   "municipality": "Castelo de Paiva",
+   "district": "Aveiro",
+   "region": "centro",
+   "scout": "cl-6.scout.centro",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Espinho",
+   "district": "Aveiro",
+   "region": "centro",
+   "scout": "cl-6.scout.centro",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Estarreja",
+   "district": "Aveiro",
+   "region": "centro",
+   "scout": "cl-6.scout.centro",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Ílhavo",
+   "district": "Aveiro",
+   "region": "centro",
+   "scout": "cl-6.scout.centro",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Mealhada",
+   "district": "Aveiro",
+   "region": "centro",
+   "scout": "cl-6.scout.centro",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Murtosa",
+   "district": "Aveiro",
+   "region": "centro",
+   "scout": "cl-6.scout.centro",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Oliveira de Azeméis",
+   "district": "Aveiro",
+   "region": "centro",
+   "scout": "cl-6.scout.centro",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Oliveira do Bairro",
+   "district": "Aveiro",
+   "region": "centro",
+   "scout": "cl-6.scout.centro",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Ovar",
+   "district": "Aveiro",
+   "region": "centro",
+   "scout": "cl-6.scout.centro",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Santa Maria da Feira",
+   "district": "Aveiro",
+   "region": "centro",
+   "scout": "cl-6.scout.centro",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "São João da Madeira",
+   "district": "Aveiro",
+   "region": "centro",
+   "scout": "cl-6.scout.centro",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Sever do Vouga",
+   "district": "Aveiro",
+   "region": "centro",
+   "scout": "cl-6.scout.centro",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Vagos",
+   "district": "Aveiro",
+   "region": "centro",
+   "scout": "cl-6.scout.centro",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Vale de Cambra",
+   "district": "Aveiro",
+   "region": "centro",
+   "scout": "cl-6.scout.centro",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Aljustrel",
+   "district": "Beja",
+   "region": "alentejo",
+   "scout": "cl-6.scout.alentejo.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Almodôvar",
+   "district": "Beja",
+   "region": "alentejo",
+   "scout": "cl-6.scout.alentejo.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Alvito",
+   "district": "Beja",
+   "region": "alentejo",
+   "scout": "cl-6.scout.alentejo.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Barrancos",
+   "district": "Beja",
+   "region": "alentejo",
+   "scout": "cl-6.scout.alentejo.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Beja",
+   "district": "Beja",
+   "region": "alentejo",
+   "scout": "cl-6.scout.alentejo.2",
+   "status": "candidates",
+   "note": "council, polytechnic, CIM, NERBE: names only, unverified (alentejo 9094ea9)"
+  },
+  {
+   "municipality": "Castro Verde",
+   "district": "Beja",
+   "region": "alentejo",
+   "scout": "cl-6.scout.alentejo.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Cuba",
+   "district": "Beja",
+   "region": "alentejo",
+   "scout": "cl-6.scout.alentejo.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Ferreira do Alentejo",
+   "district": "Beja",
+   "region": "alentejo",
+   "scout": "cl-6.scout.alentejo.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Mértola",
+   "district": "Beja",
+   "region": "alentejo",
+   "scout": "cl-6.scout.alentejo.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Moura",
+   "district": "Beja",
+   "region": "alentejo",
+   "scout": "cl-6.scout.alentejo.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Odemira",
+   "district": "Beja",
+   "region": "alentejo",
+   "scout": "cl-6.scout.alentejo.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Ourique",
+   "district": "Beja",
+   "region": "alentejo",
+   "scout": "cl-6.scout.alentejo.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Serpa",
+   "district": "Beja",
+   "region": "alentejo",
+   "scout": "cl-6.scout.alentejo.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Vidigueira",
+   "district": "Beja",
+   "region": "alentejo",
+   "scout": "cl-6.scout.alentejo.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Amares",
+   "district": "Braga",
+   "region": "norte",
+   "scout": "cl-6.scout.norte",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Barcelos",
+   "district": "Braga",
+   "region": "norte",
+   "scout": "cl-6.scout.norte",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Braga",
+   "district": "Braga",
+   "region": "norte",
+   "scout": "cl-6.scout.norte",
+   "status": "candidates",
+   "note": "cm-braga.pt, startupbraga.com (norte 61b9abe); reuse not found"
+  },
+  {
+   "municipality": "Cabeceiras de Basto",
+   "district": "Braga",
+   "region": "norte",
+   "scout": "cl-6.scout.norte",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Celorico de Basto",
+   "district": "Braga",
+   "region": "norte",
+   "scout": "cl-6.scout.norte",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Esposende",
+   "district": "Braga",
+   "region": "norte",
+   "scout": "cl-6.scout.norte",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Fafe",
+   "district": "Braga",
+   "region": "norte",
+   "scout": "cl-6.scout.norte",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Guimarães",
+   "district": "Braga",
+   "region": "norte",
+   "scout": "cl-6.scout.norte",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Póvoa de Lanhoso",
+   "district": "Braga",
+   "region": "norte",
+   "scout": "cl-6.scout.norte",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Terras de Bouro",
+   "district": "Braga",
+   "region": "norte",
+   "scout": "cl-6.scout.norte",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Vieira do Minho",
+   "district": "Braga",
+   "region": "norte",
+   "scout": "cl-6.scout.norte",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Vila Nova de Famalicão",
+   "district": "Braga",
+   "region": "norte",
+   "scout": "cl-6.scout.norte",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Vila Verde",
+   "district": "Braga",
+   "region": "norte",
+   "scout": "cl-6.scout.norte",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Vizela",
+   "district": "Braga",
+   "region": "norte",
+   "scout": "cl-6.scout.norte",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Alfândega da Fé",
+   "district": "Bragança",
+   "region": "norte",
+   "scout": "cl-6.scout.norte.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Bragança",
+   "district": "Bragança",
+   "region": "norte",
+   "scout": "cl-6.scout.norte.2",
+   "status": "candidates",
+   "note": "council, polytechnic: names only (norte f095455)"
+  },
+  {
+   "municipality": "Carrazeda de Ansiães",
+   "district": "Bragança",
+   "region": "norte",
+   "scout": "cl-6.scout.norte.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Freixo de Espada à Cinta",
+   "district": "Bragança",
+   "region": "norte",
+   "scout": "cl-6.scout.norte.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Macedo de Cavaleiros",
+   "district": "Bragança",
+   "region": "norte",
+   "scout": "cl-6.scout.norte.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Miranda do Douro",
+   "district": "Bragança",
+   "region": "norte",
+   "scout": "cl-6.scout.norte.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Mirandela",
+   "district": "Bragança",
+   "region": "norte",
+   "scout": "cl-6.scout.norte.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Mogadouro",
+   "district": "Bragança",
+   "region": "norte",
+   "scout": "cl-6.scout.norte.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Torre de Moncorvo",
+   "district": "Bragança",
+   "region": "norte",
+   "scout": "cl-6.scout.norte.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Vila Flor",
+   "district": "Bragança",
+   "region": "norte",
+   "scout": "cl-6.scout.norte.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Vimioso",
+   "district": "Bragança",
+   "region": "norte",
+   "scout": "cl-6.scout.norte.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Vinhais",
+   "district": "Bragança",
+   "region": "norte",
+   "scout": "cl-6.scout.norte.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Belmonte",
+   "district": "Castelo Branco",
+   "region": "centro",
+   "scout": "cl-6.scout.centro.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Castelo Branco",
+   "district": "Castelo Branco",
+   "region": "centro",
+   "scout": "cl-6.scout.centro.2",
+   "status": "candidates",
+   "note": "council, polytechnic: names only (centro d4469fb)"
+  },
+  {
+   "municipality": "Covilhã",
+   "district": "Castelo Branco",
+   "region": "centro",
+   "scout": "cl-6.scout.centro.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Fundão",
+   "district": "Castelo Branco",
+   "region": "centro",
+   "scout": "cl-6.scout.centro.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Idanha-a-Nova",
+   "district": "Castelo Branco",
+   "region": "centro",
+   "scout": "cl-6.scout.centro.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Oleiros",
+   "district": "Castelo Branco",
+   "region": "centro",
+   "scout": "cl-6.scout.centro.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Penamacor",
+   "district": "Castelo Branco",
+   "region": "centro",
+   "scout": "cl-6.scout.centro.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Proença-a-Nova",
+   "district": "Castelo Branco",
+   "region": "centro",
+   "scout": "cl-6.scout.centro.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Sertã",
+   "district": "Castelo Branco",
+   "region": "centro",
+   "scout": "cl-6.scout.centro.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Vila de Rei",
+   "district": "Castelo Branco",
+   "region": "centro",
+   "scout": "cl-6.scout.centro.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Vila Velha de Ródão",
+   "district": "Castelo Branco",
+   "region": "centro",
+   "scout": "cl-6.scout.centro.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Arganil",
+   "district": "Coimbra",
+   "region": "centro",
+   "scout": "cl-6.scout.centro",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Cantanhede",
+   "district": "Coimbra",
+   "region": "centro",
+   "scout": "cl-6.scout.centro",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Coimbra",
+   "district": "Coimbra",
+   "region": "centro",
+   "scout": "cl-6.scout.centro",
+   "status": "candidates",
+   "note": "ipn.pt, ipc.pt (centro 81b0b1b); council, university, CCDR Centro on do-not-read"
+  },
+  {
+   "municipality": "Condeixa-a-Nova",
+   "district": "Coimbra",
+   "region": "centro",
+   "scout": "cl-6.scout.centro",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Figueira da Foz",
+   "district": "Coimbra",
+   "region": "centro",
+   "scout": "cl-6.scout.centro",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Góis",
+   "district": "Coimbra",
+   "region": "centro",
+   "scout": "cl-6.scout.centro",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Lousã",
+   "district": "Coimbra",
+   "region": "centro",
+   "scout": "cl-6.scout.centro",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Mira",
+   "district": "Coimbra",
+   "region": "centro",
+   "scout": "cl-6.scout.centro",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Miranda do Corvo",
+   "district": "Coimbra",
+   "region": "centro",
+   "scout": "cl-6.scout.centro",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Montemor-o-Velho",
+   "district": "Coimbra",
+   "region": "centro",
+   "scout": "cl-6.scout.centro",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Oliveira do Hospital",
+   "district": "Coimbra",
+   "region": "centro",
+   "scout": "cl-6.scout.centro",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Pampilhosa da Serra",
+   "district": "Coimbra",
+   "region": "centro",
+   "scout": "cl-6.scout.centro",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Penacova",
+   "district": "Coimbra",
+   "region": "centro",
+   "scout": "cl-6.scout.centro",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Penela",
+   "district": "Coimbra",
+   "region": "centro",
+   "scout": "cl-6.scout.centro",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Soure",
+   "district": "Coimbra",
+   "region": "centro",
+   "scout": "cl-6.scout.centro",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Tábua",
+   "district": "Coimbra",
+   "region": "centro",
+   "scout": "cl-6.scout.centro",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Vila Nova de Poiares",
+   "district": "Coimbra",
+   "region": "centro",
+   "scout": "cl-6.scout.centro",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Alandroal",
+   "district": "Évora",
+   "region": "alentejo",
+   "scout": "cl-6.scout.alentejo",
+   "status": "read",
+   "note": "named in Gesamb waste datasets read via dados.gov.pt, CC BY (alentejo 0f21948)"
+  },
+  {
+   "municipality": "Arraiolos",
+   "district": "Évora",
+   "region": "alentejo",
+   "scout": "cl-6.scout.alentejo",
+   "status": "read",
+   "note": "named in Gesamb waste datasets read via dados.gov.pt, CC BY (alentejo 0f21948)"
+  },
+  {
+   "municipality": "Borba",
+   "district": "Évora",
+   "region": "alentejo",
+   "scout": "cl-6.scout.alentejo",
+   "status": "read",
+   "note": "named in Gesamb waste datasets read via dados.gov.pt, CC BY (alentejo 0f21948)"
+  },
+  {
+   "municipality": "Estremoz",
+   "district": "Évora",
+   "region": "alentejo",
+   "scout": "cl-6.scout.alentejo",
+   "status": "read",
+   "note": "named in Gesamb waste datasets read via dados.gov.pt, CC BY (alentejo 0f21948)"
+  },
+  {
+   "municipality": "Évora",
+   "district": "Évora",
+   "region": "alentejo",
+   "scout": "cl-6.scout.alentejo",
+   "status": "ruled",
+   "note": "cm-evora.pt, ccdr-a.gov.pt, uevora.pt, pact.pt OUT for content (rights d77e0f4); official acts and notices stay"
+  },
+  {
+   "municipality": "Montemor-o-Novo",
+   "district": "Évora",
+   "region": "alentejo",
+   "scout": "cl-6.scout.alentejo",
+   "status": "read",
+   "note": "named in Gesamb waste datasets read via dados.gov.pt, CC BY (alentejo 0f21948)"
+  },
+  {
+   "municipality": "Mora",
+   "district": "Évora",
+   "region": "alentejo",
+   "scout": "cl-6.scout.alentejo",
+   "status": "read",
+   "note": "named in Gesamb waste datasets read via dados.gov.pt, CC BY (alentejo 0f21948)"
+  },
+  {
+   "municipality": "Mourão",
+   "district": "Évora",
+   "region": "alentejo",
+   "scout": "cl-6.scout.alentejo",
+   "status": "read",
+   "note": "named in Gesamb waste datasets read via dados.gov.pt, CC BY (alentejo 0f21948)"
+  },
+  {
+   "municipality": "Portel",
+   "district": "Évora",
+   "region": "alentejo",
+   "scout": "cl-6.scout.alentejo",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Redondo",
+   "district": "Évora",
+   "region": "alentejo",
+   "scout": "cl-6.scout.alentejo",
+   "status": "read",
+   "note": "named in Gesamb waste datasets read via dados.gov.pt, CC BY (alentejo 0f21948)"
+  },
+  {
+   "municipality": "Reguengos de Monsaraz",
+   "district": "Évora",
+   "region": "alentejo",
+   "scout": "cl-6.scout.alentejo",
+   "status": "read",
+   "note": "named in Gesamb waste datasets read via dados.gov.pt, CC BY (alentejo 0f21948)"
+  },
+  {
+   "municipality": "Vendas Novas",
+   "district": "Évora",
+   "region": "alentejo",
+   "scout": "cl-6.scout.alentejo",
+   "status": "read",
+   "note": "named in Gesamb waste datasets read via dados.gov.pt, CC BY (alentejo 0f21948)"
+  },
+  {
+   "municipality": "Viana do Alentejo",
+   "district": "Évora",
+   "region": "alentejo",
+   "scout": "cl-6.scout.alentejo",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Vila Viçosa",
+   "district": "Évora",
+   "region": "alentejo",
+   "scout": "cl-6.scout.alentejo",
+   "status": "read",
+   "note": "named in Gesamb waste datasets read via dados.gov.pt, CC BY (alentejo 0f21948)"
+  },
+  {
+   "municipality": "Albufeira",
+   "district": "Faro",
+   "region": "algarve",
+   "scout": "cl-6.scout.algarve",
+   "status": "candidates",
+   "note": "Câmara Municipal: name only, no URL (algarve 7a61d45)"
+  },
+  {
+   "municipality": "Alcoutim",
+   "district": "Faro",
+   "region": "algarve",
+   "scout": "cl-6.scout.algarve",
+   "status": "candidates",
+   "note": "Câmara Municipal: name only, no URL (algarve 7a61d45)"
+  },
+  {
+   "municipality": "Aljezur",
+   "district": "Faro",
+   "region": "algarve",
+   "scout": "cl-6.scout.algarve",
+   "status": "candidates",
+   "note": "Câmara Municipal: name only, no URL (algarve 7a61d45)"
+  },
+  {
+   "municipality": "Castro Marim",
+   "district": "Faro",
+   "region": "algarve",
+   "scout": "cl-6.scout.algarve",
+   "status": "candidates",
+   "note": "Câmara Municipal: name only, no URL (algarve 7a61d45)"
+  },
+  {
+   "municipality": "Faro",
+   "district": "Faro",
+   "region": "algarve",
+   "scout": "cl-6.scout.algarve",
+   "status": "candidates",
+   "note": "CCDR Algarve (algarve 96682e3); council on Editor do-not-read"
+  },
+  {
+   "municipality": "Lagoa",
+   "district": "Faro",
+   "region": "algarve",
+   "scout": "cl-6.scout.algarve",
+   "status": "candidates",
+   "note": "Câmara Municipal: name only, no URL (algarve 7a61d45)"
+  },
+  {
+   "municipality": "Lagos",
+   "district": "Faro",
+   "region": "algarve",
+   "scout": "cl-6.scout.algarve",
+   "status": "candidates",
+   "note": "Câmara Municipal: name only, no URL (algarve 7a61d45)"
+  },
+  {
+   "municipality": "Loulé",
+   "district": "Faro",
+   "region": "algarve",
+   "scout": "cl-6.scout.algarve",
+   "status": "no candidates",
+   "note": "council on Editor do-not-read (algarve)"
+  },
+  {
+   "municipality": "Monchique",
+   "district": "Faro",
+   "region": "algarve",
+   "scout": "cl-6.scout.algarve",
+   "status": "candidates",
+   "note": "Câmara Municipal: name only, no URL (algarve 7a61d45)"
+  },
+  {
+   "municipality": "Olhão",
+   "district": "Faro",
+   "region": "algarve",
+   "scout": "cl-6.scout.algarve",
+   "status": "candidates",
+   "note": "Câmara Municipal: name only, no URL (algarve 7a61d45)"
+  },
+  {
+   "municipality": "Portimão",
+   "district": "Faro",
+   "region": "algarve",
+   "scout": "cl-6.scout.algarve",
+   "status": "candidates",
+   "note": "Câmara Municipal: name only, no URL (algarve 7a61d45)"
+  },
+  {
+   "municipality": "São Brás de Alportel",
+   "district": "Faro",
+   "region": "algarve",
+   "scout": "cl-6.scout.algarve",
+   "status": "candidates",
+   "note": "Câmara Municipal: name only, no URL (algarve 7a61d45)"
+  },
+  {
+   "municipality": "Silves",
+   "district": "Faro",
+   "region": "algarve",
+   "scout": "cl-6.scout.algarve",
+   "status": "candidates",
+   "note": "Câmara Municipal: name only, no URL (algarve 7a61d45)"
+  },
+  {
+   "municipality": "Tavira",
+   "district": "Faro",
+   "region": "algarve",
+   "scout": "cl-6.scout.algarve",
+   "status": "candidates",
+   "note": "Câmara Municipal: name only, no URL (algarve 7a61d45)"
+  },
+  {
+   "municipality": "Vila do Bispo",
+   "district": "Faro",
+   "region": "algarve",
+   "scout": "cl-6.scout.algarve",
+   "status": "candidates",
+   "note": "Câmara Municipal: name only, no URL (algarve 7a61d45)"
+  },
+  {
+   "municipality": "Vila Real de Santo António",
+   "district": "Faro",
+   "region": "algarve",
+   "scout": "cl-6.scout.algarve",
+   "status": "candidates",
+   "note": "Câmara Municipal: name only, no URL (algarve 7a61d45)"
+  },
+  {
+   "municipality": "Aguiar da Beira",
+   "district": "Guarda",
+   "region": "centro",
+   "scout": "cl-6.scout.centro.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Almeida",
+   "district": "Guarda",
+   "region": "centro",
+   "scout": "cl-6.scout.centro.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Celorico da Beira",
+   "district": "Guarda",
+   "region": "centro",
+   "scout": "cl-6.scout.centro.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Figueira de Castelo Rodrigo",
+   "district": "Guarda",
+   "region": "centro",
+   "scout": "cl-6.scout.centro.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Fornos de Algodres",
+   "district": "Guarda",
+   "region": "centro",
+   "scout": "cl-6.scout.centro.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Gouveia",
+   "district": "Guarda",
+   "region": "centro",
+   "scout": "cl-6.scout.centro.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Guarda",
+   "district": "Guarda",
+   "region": "centro",
+   "scout": "cl-6.scout.centro.2",
+   "status": "candidates",
+   "note": "council, polytechnic: names only (centro d4469fb)"
+  },
+  {
+   "municipality": "Manteigas",
+   "district": "Guarda",
+   "region": "centro",
+   "scout": "cl-6.scout.centro.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Mêda",
+   "district": "Guarda",
+   "region": "centro",
+   "scout": "cl-6.scout.centro.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Pinhel",
+   "district": "Guarda",
+   "region": "centro",
+   "scout": "cl-6.scout.centro.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Sabugal",
+   "district": "Guarda",
+   "region": "centro",
+   "scout": "cl-6.scout.centro.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Seia",
+   "district": "Guarda",
+   "region": "centro",
+   "scout": "cl-6.scout.centro.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Trancoso",
+   "district": "Guarda",
+   "region": "centro",
+   "scout": "cl-6.scout.centro.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Vila Nova de Foz Côa",
+   "district": "Guarda",
+   "region": "centro",
+   "scout": "cl-6.scout.centro.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Alcobaça",
+   "district": "Leiria",
+   "region": "centro",
+   "scout": "cl-6.scout.centro",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Alvaiázere",
+   "district": "Leiria",
+   "region": "centro",
+   "scout": "cl-6.scout.centro",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Ansião",
+   "district": "Leiria",
+   "region": "centro",
+   "scout": "cl-6.scout.centro",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Batalha",
+   "district": "Leiria",
+   "region": "centro",
+   "scout": "cl-6.scout.centro",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Bombarral",
+   "district": "Leiria",
+   "region": "centro",
+   "scout": "cl-6.scout.centro",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Caldas da Rainha",
+   "district": "Leiria",
+   "region": "centro",
+   "scout": "cl-6.scout.centro",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Castanheira de Pera",
+   "district": "Leiria",
+   "region": "centro",
+   "scout": "cl-6.scout.centro",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Figueiró dos Vinhos",
+   "district": "Leiria",
+   "region": "centro",
+   "scout": "cl-6.scout.centro",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Leiria",
+   "district": "Leiria",
+   "region": "centro",
+   "scout": "cl-6.scout.centro",
+   "status": "candidates",
+   "note": "council, polytechnic: names only (centro d4469fb)"
+  },
+  {
+   "municipality": "Marinha Grande",
+   "district": "Leiria",
+   "region": "centro",
+   "scout": "cl-6.scout.centro",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Nazaré",
+   "district": "Leiria",
+   "region": "centro",
+   "scout": "cl-6.scout.centro",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Óbidos",
+   "district": "Leiria",
+   "region": "centro",
+   "scout": "cl-6.scout.centro",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Pedrógão Grande",
+   "district": "Leiria",
+   "region": "centro",
+   "scout": "cl-6.scout.centro",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Peniche",
+   "district": "Leiria",
+   "region": "centro",
+   "scout": "cl-6.scout.centro",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Pombal",
+   "district": "Leiria",
+   "region": "centro",
+   "scout": "cl-6.scout.centro",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Porto de Mós",
+   "district": "Leiria",
+   "region": "centro",
+   "scout": "cl-6.scout.centro",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Alenquer",
+   "district": "Lisboa",
+   "region": "lvt",
+   "scout": "cl-6.scout.lvt",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Amadora",
+   "district": "Lisboa",
+   "region": "lvt",
+   "scout": "cl-6.scout.lvt",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Arruda dos Vinhos",
+   "district": "Lisboa",
+   "region": "lvt",
+   "scout": "cl-6.scout.lvt",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Azambuja",
+   "district": "Lisboa",
+   "region": "lvt",
+   "scout": "cl-6.scout.lvt",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Cadaval",
+   "district": "Lisboa",
+   "region": "lvt",
+   "scout": "cl-6.scout.lvt",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Cascais",
+   "district": "Lisboa",
+   "region": "lvt",
+   "scout": "cl-6.scout.lvt",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Lisboa",
+   "district": "Lisboa",
+   "region": "lvt",
+   "scout": "cl-6.scout.lvt",
+   "status": "candidates",
+   "note": "ccdr-lvt.pt, ulisboa.pt, unicornfactorylisboa.com (ruled by rights), cp.pt, cruzvermelha.pt, visitlisboa.com (lvt bb88850)"
+  },
+  {
+   "municipality": "Loures",
+   "district": "Lisboa",
+   "region": "lvt",
+   "scout": "cl-6.scout.lvt",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Lourinhã",
+   "district": "Lisboa",
+   "region": "lvt",
+   "scout": "cl-6.scout.lvt",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Mafra",
+   "district": "Lisboa",
+   "region": "lvt",
+   "scout": "cl-6.scout.lvt",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Odivelas",
+   "district": "Lisboa",
+   "region": "lvt",
+   "scout": "cl-6.scout.lvt",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Oeiras",
+   "district": "Lisboa",
+   "region": "lvt",
+   "scout": "cl-6.scout.lvt",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Sintra",
+   "district": "Lisboa",
+   "region": "lvt",
+   "scout": "cl-6.scout.lvt",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Sobral de Monte Agraço",
+   "district": "Lisboa",
+   "region": "lvt",
+   "scout": "cl-6.scout.lvt",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Torres Vedras",
+   "district": "Lisboa",
+   "region": "lvt",
+   "scout": "cl-6.scout.lvt",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Vila Franca de Xira",
+   "district": "Lisboa",
+   "region": "lvt",
+   "scout": "cl-6.scout.lvt",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Alter do Chão",
+   "district": "Portalegre",
+   "region": "alentejo",
+   "scout": "cl-6.scout.alentejo.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Arronches",
+   "district": "Portalegre",
+   "region": "alentejo",
+   "scout": "cl-6.scout.alentejo.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Avis",
+   "district": "Portalegre",
+   "region": "alentejo",
+   "scout": "cl-6.scout.alentejo.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Campo Maior",
+   "district": "Portalegre",
+   "region": "alentejo",
+   "scout": "cl-6.scout.alentejo.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Castelo de Vide",
+   "district": "Portalegre",
+   "region": "alentejo",
+   "scout": "cl-6.scout.alentejo.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Crato",
+   "district": "Portalegre",
+   "region": "alentejo",
+   "scout": "cl-6.scout.alentejo.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Elvas",
+   "district": "Portalegre",
+   "region": "alentejo",
+   "scout": "cl-6.scout.alentejo.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Fronteira",
+   "district": "Portalegre",
+   "region": "alentejo",
+   "scout": "cl-6.scout.alentejo.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Gavião",
+   "district": "Portalegre",
+   "region": "alentejo",
+   "scout": "cl-6.scout.alentejo.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Marvão",
+   "district": "Portalegre",
+   "region": "alentejo",
+   "scout": "cl-6.scout.alentejo.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Monforte",
+   "district": "Portalegre",
+   "region": "alentejo",
+   "scout": "cl-6.scout.alentejo.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Nisa",
+   "district": "Portalegre",
+   "region": "alentejo",
+   "scout": "cl-6.scout.alentejo.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Ponte de Sor",
+   "district": "Portalegre",
+   "region": "alentejo",
+   "scout": "cl-6.scout.alentejo.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Portalegre",
+   "district": "Portalegre",
+   "region": "alentejo",
+   "scout": "cl-6.scout.alentejo.2",
+   "status": "candidates",
+   "note": "council, polytechnic, CIM, NERPOR: names only, unverified (alentejo 9094ea9)"
+  },
+  {
+   "municipality": "Sousel",
+   "district": "Portalegre",
+   "region": "alentejo",
+   "scout": "cl-6.scout.alentejo.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Amarante",
+   "district": "Porto",
+   "region": "norte",
+   "scout": "cl-6.scout.norte.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Baião",
+   "district": "Porto",
+   "region": "norte",
+   "scout": "cl-6.scout.norte.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Felgueiras",
+   "district": "Porto",
+   "region": "norte",
+   "scout": "cl-6.scout.norte.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Gondomar",
+   "district": "Porto",
+   "region": "norte",
+   "scout": "cl-6.scout.norte.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Lousada",
+   "district": "Porto",
+   "region": "norte",
+   "scout": "cl-6.scout.norte.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Maia",
+   "district": "Porto",
+   "region": "norte",
+   "scout": "cl-6.scout.norte.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Marco de Canaveses",
+   "district": "Porto",
+   "region": "norte",
+   "scout": "cl-6.scout.norte.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Matosinhos",
+   "district": "Porto",
+   "region": "norte",
+   "scout": "cl-6.scout.norte.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Paços de Ferreira",
+   "district": "Porto",
+   "region": "norte",
+   "scout": "cl-6.scout.norte.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Paredes",
+   "district": "Porto",
+   "region": "norte",
+   "scout": "cl-6.scout.norte.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Penafiel",
+   "district": "Porto",
+   "region": "norte",
+   "scout": "cl-6.scout.norte.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Porto",
+   "district": "Porto",
+   "region": "norte",
+   "scout": "cl-6.scout.norte.2",
+   "status": "candidates",
+   "note": "porto.pt, portodigital.pt, inesctec.pt, uptec.up.pt, fraunhofer.pt (norte 61b9abe); reuse not found"
+  },
+  {
+   "municipality": "Póvoa de Varzim",
+   "district": "Porto",
+   "region": "norte",
+   "scout": "cl-6.scout.norte.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Santo Tirso",
+   "district": "Porto",
+   "region": "norte",
+   "scout": "cl-6.scout.norte.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Trofa",
+   "district": "Porto",
+   "region": "norte",
+   "scout": "cl-6.scout.norte.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Valongo",
+   "district": "Porto",
+   "region": "norte",
+   "scout": "cl-6.scout.norte.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Vila do Conde",
+   "district": "Porto",
+   "region": "norte",
+   "scout": "cl-6.scout.norte.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Vila Nova de Gaia",
+   "district": "Porto",
+   "region": "norte",
+   "scout": "cl-6.scout.norte.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Abrantes",
+   "district": "Santarém",
+   "region": "lvt",
+   "scout": "cl-6.scout.lvt.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Alcanena",
+   "district": "Santarém",
+   "region": "lvt",
+   "scout": "cl-6.scout.lvt.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Almeirim",
+   "district": "Santarém",
+   "region": "lvt",
+   "scout": "cl-6.scout.lvt.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Alpiarça",
+   "district": "Santarém",
+   "region": "lvt",
+   "scout": "cl-6.scout.lvt.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Benavente",
+   "district": "Santarém",
+   "region": "lvt",
+   "scout": "cl-6.scout.lvt.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Cartaxo",
+   "district": "Santarém",
+   "region": "lvt",
+   "scout": "cl-6.scout.lvt.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Chamusca",
+   "district": "Santarém",
+   "region": "lvt",
+   "scout": "cl-6.scout.lvt.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Constância",
+   "district": "Santarém",
+   "region": "lvt",
+   "scout": "cl-6.scout.lvt.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Coruche",
+   "district": "Santarém",
+   "region": "lvt",
+   "scout": "cl-6.scout.lvt.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Entroncamento",
+   "district": "Santarém",
+   "region": "lvt",
+   "scout": "cl-6.scout.lvt.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Ferreira do Zêzere",
+   "district": "Santarém",
+   "region": "lvt",
+   "scout": "cl-6.scout.lvt.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Golegã",
+   "district": "Santarém",
+   "region": "lvt",
+   "scout": "cl-6.scout.lvt.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Mação",
+   "district": "Santarém",
+   "region": "lvt",
+   "scout": "cl-6.scout.lvt.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Ourém",
+   "district": "Santarém",
+   "region": "lvt",
+   "scout": "cl-6.scout.lvt.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Rio Maior",
+   "district": "Santarém",
+   "region": "lvt",
+   "scout": "cl-6.scout.lvt.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Salvaterra de Magos",
+   "district": "Santarém",
+   "region": "lvt",
+   "scout": "cl-6.scout.lvt.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Santarém",
+   "district": "Santarém",
+   "region": "lvt",
+   "scout": "cl-6.scout.lvt.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Sardoal",
+   "district": "Santarém",
+   "region": "lvt",
+   "scout": "cl-6.scout.lvt.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Tomar",
+   "district": "Santarém",
+   "region": "lvt",
+   "scout": "cl-6.scout.lvt.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Torres Novas",
+   "district": "Santarém",
+   "region": "lvt",
+   "scout": "cl-6.scout.lvt.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Vila Nova da Barquinha",
+   "district": "Santarém",
+   "region": "lvt",
+   "scout": "cl-6.scout.lvt.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Alcácer do Sal",
+   "district": "Setúbal",
+   "region": "lvt",
+   "scout": "cl-6.scout.lvt.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Alcochete",
+   "district": "Setúbal",
+   "region": "lvt",
+   "scout": "cl-6.scout.lvt.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Almada",
+   "district": "Setúbal",
+   "region": "lvt",
+   "scout": "cl-6.scout.lvt.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Barreiro",
+   "district": "Setúbal",
+   "region": "lvt",
+   "scout": "cl-6.scout.lvt.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Grândola",
+   "district": "Setúbal",
+   "region": "lvt",
+   "scout": "cl-6.scout.lvt.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Moita",
+   "district": "Setúbal",
+   "region": "lvt",
+   "scout": "cl-6.scout.lvt.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Montijo",
+   "district": "Setúbal",
+   "region": "lvt",
+   "scout": "cl-6.scout.lvt.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Palmela",
+   "district": "Setúbal",
+   "region": "lvt",
+   "scout": "cl-6.scout.lvt.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Santiago do Cacém",
+   "district": "Setúbal",
+   "region": "lvt",
+   "scout": "cl-6.scout.lvt.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Seixal",
+   "district": "Setúbal",
+   "region": "lvt",
+   "scout": "cl-6.scout.lvt.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Sesimbra",
+   "district": "Setúbal",
+   "region": "lvt",
+   "scout": "cl-6.scout.lvt.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Setúbal",
+   "district": "Setúbal",
+   "region": "lvt",
+   "scout": "cl-6.scout.lvt.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Sines",
+   "district": "Setúbal",
+   "region": "lvt",
+   "scout": "cl-6.scout.lvt.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Arcos de Valdevez",
+   "district": "Viana do Castelo",
+   "region": "norte",
+   "scout": "cl-6.scout.norte",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Caminha",
+   "district": "Viana do Castelo",
+   "region": "norte",
+   "scout": "cl-6.scout.norte",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Melgaço",
+   "district": "Viana do Castelo",
+   "region": "norte",
+   "scout": "cl-6.scout.norte",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Monção",
+   "district": "Viana do Castelo",
+   "region": "norte",
+   "scout": "cl-6.scout.norte",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Paredes de Coura",
+   "district": "Viana do Castelo",
+   "region": "norte",
+   "scout": "cl-6.scout.norte",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Ponte da Barca",
+   "district": "Viana do Castelo",
+   "region": "norte",
+   "scout": "cl-6.scout.norte",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Ponte de Lima",
+   "district": "Viana do Castelo",
+   "region": "norte",
+   "scout": "cl-6.scout.norte",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Valença",
+   "district": "Viana do Castelo",
+   "region": "norte",
+   "scout": "cl-6.scout.norte",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Viana do Castelo",
+   "district": "Viana do Castelo",
+   "region": "norte",
+   "scout": "cl-6.scout.norte",
+   "status": "candidates",
+   "note": "council, polytechnic: names only (norte f095455)"
+  },
+  {
+   "municipality": "Vila Nova de Cerveira",
+   "district": "Viana do Castelo",
+   "region": "norte",
+   "scout": "cl-6.scout.norte",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Alijó",
+   "district": "Vila Real",
+   "region": "norte",
+   "scout": "cl-6.scout.norte.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Boticas",
+   "district": "Vila Real",
+   "region": "norte",
+   "scout": "cl-6.scout.norte.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Chaves",
+   "district": "Vila Real",
+   "region": "norte",
+   "scout": "cl-6.scout.norte.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Mesão Frio",
+   "district": "Vila Real",
+   "region": "norte",
+   "scout": "cl-6.scout.norte.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Mondim de Basto",
+   "district": "Vila Real",
+   "region": "norte",
+   "scout": "cl-6.scout.norte.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Montalegre",
+   "district": "Vila Real",
+   "region": "norte",
+   "scout": "cl-6.scout.norte.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Murça",
+   "district": "Vila Real",
+   "region": "norte",
+   "scout": "cl-6.scout.norte.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Peso da Régua",
+   "district": "Vila Real",
+   "region": "norte",
+   "scout": "cl-6.scout.norte.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Ribeira de Pena",
+   "district": "Vila Real",
+   "region": "norte",
+   "scout": "cl-6.scout.norte.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Sabrosa",
+   "district": "Vila Real",
+   "region": "norte",
+   "scout": "cl-6.scout.norte.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Santa Marta de Penaguião",
+   "district": "Vila Real",
+   "region": "norte",
+   "scout": "cl-6.scout.norte.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Valpaços",
+   "district": "Vila Real",
+   "region": "norte",
+   "scout": "cl-6.scout.norte.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Vila Pouca de Aguiar",
+   "district": "Vila Real",
+   "region": "norte",
+   "scout": "cl-6.scout.norte.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Vila Real",
+   "district": "Vila Real",
+   "region": "norte",
+   "scout": "cl-6.scout.norte.2",
+   "status": "candidates",
+   "note": "council: name only; UTAD listed (norte f095455)"
+  },
+  {
+   "municipality": "Armamar",
+   "district": "Viseu",
+   "region": "centro",
+   "scout": "cl-6.scout.centro.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Carregal do Sal",
+   "district": "Viseu",
+   "region": "centro",
+   "scout": "cl-6.scout.centro.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Castro Daire",
+   "district": "Viseu",
+   "region": "centro",
+   "scout": "cl-6.scout.centro.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Cinfães",
+   "district": "Viseu",
+   "region": "centro",
+   "scout": "cl-6.scout.centro.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Lamego",
+   "district": "Viseu",
+   "region": "centro",
+   "scout": "cl-6.scout.centro.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Mangualde",
+   "district": "Viseu",
+   "region": "centro",
+   "scout": "cl-6.scout.centro.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Moimenta da Beira",
+   "district": "Viseu",
+   "region": "centro",
+   "scout": "cl-6.scout.centro.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Mortágua",
+   "district": "Viseu",
+   "region": "centro",
+   "scout": "cl-6.scout.centro.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Nelas",
+   "district": "Viseu",
+   "region": "centro",
+   "scout": "cl-6.scout.centro.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Oliveira de Frades",
+   "district": "Viseu",
+   "region": "centro",
+   "scout": "cl-6.scout.centro.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Penalva do Castelo",
+   "district": "Viseu",
+   "region": "centro",
+   "scout": "cl-6.scout.centro.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Penedono",
+   "district": "Viseu",
+   "region": "centro",
+   "scout": "cl-6.scout.centro.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Resende",
+   "district": "Viseu",
+   "region": "centro",
+   "scout": "cl-6.scout.centro.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Santa Comba Dão",
+   "district": "Viseu",
+   "region": "centro",
+   "scout": "cl-6.scout.centro.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "São João da Pesqueira",
+   "district": "Viseu",
+   "region": "centro",
+   "scout": "cl-6.scout.centro.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "São Pedro do Sul",
+   "district": "Viseu",
+   "region": "centro",
+   "scout": "cl-6.scout.centro.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Sátão",
+   "district": "Viseu",
+   "region": "centro",
+   "scout": "cl-6.scout.centro.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Sernancelhe",
+   "district": "Viseu",
+   "region": "centro",
+   "scout": "cl-6.scout.centro.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Tabuaço",
+   "district": "Viseu",
+   "region": "centro",
+   "scout": "cl-6.scout.centro.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Tarouca",
+   "district": "Viseu",
+   "region": "centro",
+   "scout": "cl-6.scout.centro.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Tondela",
+   "district": "Viseu",
+   "region": "centro",
+   "scout": "cl-6.scout.centro.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Vila Nova de Paiva",
+   "district": "Viseu",
+   "region": "centro",
+   "scout": "cl-6.scout.centro.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Viseu",
+   "district": "Viseu",
+   "region": "centro",
+   "scout": "cl-6.scout.centro.2",
+   "status": "candidates",
+   "note": "council: name only (centro d4469fb); polytechnic bars Claude"
+  },
+  {
+   "municipality": "Vouzela",
+   "district": "Viseu",
+   "region": "centro",
+   "scout": "cl-6.scout.centro.2",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Angra do Heroísmo",
+   "district": "Região Autónoma dos Açores",
+   "region": "acores",
+   "scout": "cl-6.scout.acores",
+   "status": "candidates",
+   "note": "council: name only (acores 68a7c4f)"
+  },
+  {
+   "municipality": "Calheta (São Jorge)",
+   "district": "Região Autónoma dos Açores",
+   "region": "acores",
+   "scout": "cl-6.scout.acores",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Corvo",
+   "district": "Região Autónoma dos Açores",
+   "region": "acores",
+   "scout": "cl-6.scout.acores",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Horta",
+   "district": "Região Autónoma dos Açores",
+   "region": "acores",
+   "scout": "cl-6.scout.acores",
+   "status": "candidates",
+   "note": "council: name only (acores 68a7c4f)"
+  },
+  {
+   "municipality": "Lagoa (Açores)",
+   "district": "Região Autónoma dos Açores",
+   "region": "acores",
+   "scout": "cl-6.scout.acores",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Lajes das Flores",
+   "district": "Região Autónoma dos Açores",
+   "region": "acores",
+   "scout": "cl-6.scout.acores",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Lajes do Pico",
+   "district": "Região Autónoma dos Açores",
+   "region": "acores",
+   "scout": "cl-6.scout.acores",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Madalena",
+   "district": "Região Autónoma dos Açores",
+   "region": "acores",
+   "scout": "cl-6.scout.acores",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Nordeste",
+   "district": "Região Autónoma dos Açores",
+   "region": "acores",
+   "scout": "cl-6.scout.acores",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Ponta Delgada",
+   "district": "Região Autónoma dos Açores",
+   "region": "acores",
+   "scout": "cl-6.scout.acores",
+   "status": "read",
+   "note": "road network dataset on dados.gov.pt, CC BY, read 2026-12-02 (acores 560527b)"
+  },
+  {
+   "municipality": "Povoação",
+   "district": "Região Autónoma dos Açores",
+   "region": "acores",
+   "scout": "cl-6.scout.acores",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Praia da Vitória",
+   "district": "Região Autónoma dos Açores",
+   "region": "acores",
+   "scout": "cl-6.scout.acores",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Ribeira Grande",
+   "district": "Região Autónoma dos Açores",
+   "region": "acores",
+   "scout": "cl-6.scout.acores",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Santa Cruz da Graciosa",
+   "district": "Região Autónoma dos Açores",
+   "region": "acores",
+   "scout": "cl-6.scout.acores",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Santa Cruz das Flores",
+   "district": "Região Autónoma dos Açores",
+   "region": "acores",
+   "scout": "cl-6.scout.acores",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "São Roque do Pico",
+   "district": "Região Autónoma dos Açores",
+   "region": "acores",
+   "scout": "cl-6.scout.acores",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Velas",
+   "district": "Região Autónoma dos Açores",
+   "region": "acores",
+   "scout": "cl-6.scout.acores",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Vila do Porto",
+   "district": "Região Autónoma dos Açores",
+   "region": "acores",
+   "scout": "cl-6.scout.acores",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Vila Franca do Campo",
+   "district": "Região Autónoma dos Açores",
+   "region": "acores",
+   "scout": "cl-6.scout.acores",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Calheta (Madeira)",
+   "district": "Região Autónoma da Madeira",
+   "region": "madeira",
+   "scout": "cl-6.scout.madeira",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Câmara de Lobos",
+   "district": "Região Autónoma da Madeira",
+   "region": "madeira",
+   "scout": "cl-6.scout.madeira",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Funchal",
+   "district": "Região Autónoma da Madeira",
+   "region": "madeira",
+   "scout": "cl-6.scout.madeira",
+   "status": "candidates",
+   "note": "council, regional government, regional statistics, ACIF: names only (madeira c494519)"
+  },
+  {
+   "municipality": "Machico",
+   "district": "Região Autónoma da Madeira",
+   "region": "madeira",
+   "scout": "cl-6.scout.madeira",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Ponta do Sol",
+   "district": "Região Autónoma da Madeira",
+   "region": "madeira",
+   "scout": "cl-6.scout.madeira",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Porto Moniz",
+   "district": "Região Autónoma da Madeira",
+   "region": "madeira",
+   "scout": "cl-6.scout.madeira",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Porto Santo",
+   "district": "Região Autónoma da Madeira",
+   "region": "madeira",
+   "scout": "cl-6.scout.madeira",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Ribeira Brava",
+   "district": "Região Autónoma da Madeira",
+   "region": "madeira",
+   "scout": "cl-6.scout.madeira",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Santa Cruz",
+   "district": "Região Autónoma da Madeira",
+   "region": "madeira",
+   "scout": "cl-6.scout.madeira",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "Santana",
+   "district": "Região Autónoma da Madeira",
+   "region": "madeira",
+   "scout": "cl-6.scout.madeira",
+   "status": "no candidates",
+   "note": ""
+  },
+  {
+   "municipality": "São Vicente",
+   "district": "Região Autónoma da Madeira",
+   "region": "madeira",
+   "scout": "cl-6.scout.madeira",
+   "status": "no candidates",
+   "note": ""
+  }
+ ]
+}
