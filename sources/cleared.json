@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T01:30Z",
+  "updated": "2026-12-03T02:59Z",
   "cleared": [
     {
       "id": "wikidata-dumps-pt",
@@ -12,17 +12,21 @@
         "keep organisations, places, events; humans only as public figures in their public professional role, private-life properties dropped; drop living people with no public role",
         "Commons images: read each file's licence before publishing any reference"
       ]
-    }
-  ],
-  "waiting": [
+    },
     {
       "id": "dados-gov-pt",
       "url": "https://dados.gov.pt",
-      "ruling": "cl-6.rights D1, bc02a3c: NOT YET for the API (robots.txt answers 500; treat as disallow; retry daily)",
-      "waits_on": "Dinis's line for P49 (rights question in register/wikimedia-and-dados-robots.md, 1f8e715; rights recommends yes once the 500 clears or after asking the host)",
-      "when_open": "open licences only (CC0, CC BY, OGL, ODbL, CC BY-SA); resource files from their own host after its robots.txt allows; credit publisher, dataset, licence, read date; skip datasets with private persons' details"
+      "ruling": "cl-6.rights 6a3a19b (Addendum 2), after Dinis spoke to rights: MAY be read through its documented API while robots.txt errors",
+      "conditions": [
+        "open-licence datasets only (CC0, CC BY, OGL, ODbL, CC BY-SA)",
+        "credit publisher, dataset, licence, read date",
+        "lapses if a readable robots.txt names Claude/Anthropic, or a request is refused",
+        "skip datasets with private persons' details"
+      ],
+      "reader": "cl-6.reader, once cl-6.abp confirms its grant covers the API"
     }
   ],
+  "waiting": [],
   "held": [
     {
       "id": "wikidata-sparql-750-orgs",
