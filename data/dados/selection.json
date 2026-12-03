@@ -29,7 +29,8 @@
    "host": "dados.gov.pt",
    "municipality_code": "0503",
    "region": "centro",
-   "before_download": []
+   "before_download": [],
+   "status": "drafted in P64 (abp v1.7.141, not applied)"
   },
   {
    "n": 2,
@@ -44,7 +45,8 @@
    "host": "dados.gov.pt",
    "municipality_code": null,
    "region": "national",
-   "before_download": []
+   "before_download": [],
+   "status": "drafted in P64"
   },
   {
    "n": 3,
@@ -59,7 +61,8 @@
    "host": "dados.gov.pt",
    "municipality_code": null,
    "region": "national",
-   "before_download": []
+   "before_download": [],
+   "status": "drafted in P64"
   },
   {
    "n": 4,
@@ -74,7 +77,8 @@
    "host": "dados.gov.pt",
    "municipality_code": null,
    "region": "national",
-   "before_download": []
+   "before_download": [],
+   "status": "drafted in P64"
   },
   {
    "n": 5,
@@ -89,7 +93,8 @@
    "host": "dados.gov.pt",
    "municipality_code": null,
    "region": "national",
-   "before_download": []
+   "before_download": [],
+   "status": "drafted in P64"
   },
   {
    "n": 6,
@@ -107,7 +112,8 @@
    "before_download": [
     "size from the dataset record (P49)",
     "robots.txt of services.arcgis.com read and allows"
-   ]
+   ],
+   "status": "held: services.arcgis.com/robots.txt answers 403 (a refusal); asked cl-6.rights how to treat the host, or a Lisboa-hosted copy"
   },
   {
    "n": 7,
@@ -125,7 +131,8 @@
    "before_download": [
     "size from the dataset record (P49)",
     "robots.txt of services.arcgis.com read and allows"
-   ]
+   ],
+   "status": "held: as 6"
   },
   {
    "n": 8,
@@ -143,7 +150,8 @@
    "before_download": [
     "size from the dataset record (P49)",
     "robots.txt of services.arcgis.com read and allows"
-   ]
+   ],
+   "status": "held: as 6"
   },
   {
    "n": 9,
@@ -161,7 +169,8 @@
    "before_download": [
     "size from the dataset record (P49)",
     "robots.txt of opendata.porto.digital read and allows"
-   ]
+   ],
+   "status": "held: opendata.porto.digital/robots.txt answers 301, target not shown; needs the current resource URL from the dataset record"
   },
   {
    "n": 10,
@@ -180,7 +189,9 @@
     "size from the dataset record (P49)",
     "robots.txt of ckan.sig.cm-agueda.pt read and allows",
     "record checked for personal data; held back if any"
-   ]
+   ],
+   "status": "held: ckan.sig.cm-agueda.pt/robots.txt answers 301 to dadosabertos.cm-agueda.pt; the reader holds a copy dataset there (5c5b8321454ae3052dcdc50c); needs that resource URL"
   }
- ]
+ ],
+ "updated": "2026-12-03T03:08Z"
 }
