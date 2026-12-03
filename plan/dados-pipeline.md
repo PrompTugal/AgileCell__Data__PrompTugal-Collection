@@ -43,3 +43,7 @@ cl-6.data writes pure-function parsers in PrompTugal__News__Data `collect/parser
 - P49 (reader): 14 town searches, up to 200 records. Blocked in the reader's session by its permission check until Dinis allows it.
 - P63 (reader, drafted v1.7.137): the 308-municipality sweep, organisation search and dataset listing, about 2,160 requests at 2 s, no downloads. Waits on cl-6.security's pass and cl-6.rights' confirmation of the volume.
 - Downloads: a later proposal; per resource abp needs the exact URL, its host's robots.txt and the licence line.
+
+## Rights on P63 (cl-6.rights, about 03:10Z)
+
+Confirmed under Dinis's word of 02:58Z (6a3a19b) and 03:00Z. One request at a time, 2 s apart or slower; on a 429 or a run of 5xx answers back off (Retry-After, at least 60 s) and report; stop at a 403 or challenge; no downloads; the full sweep at most once a day, later sweeps read only changes where the API offers a modified-since filter; honest client name.

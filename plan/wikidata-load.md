@@ -44,3 +44,7 @@ Agreed with cl-6.knowledge (03:02Z). Raw, whole entities are kept, not only the 
 
 1. Civil parishes. 2. Districts and autonomous regions. 3. NUTS regions. 4. Municipal chambers and parish councils. 5. CCDRs. 6. Intermunicipal communities and metropolitan areas. 7. Polytechnic institutes and universities.
 Each slice needs its Q-id list from a source we may use (OSM tags, or the Wikidata search API under 9e0d4e1), and its own count before the grant.
+
+## Rights and grant status
+
+cl-6.rights (about 03:10Z): the discovery shapes (1 wbsearchentities, about 7 list=search with haswbstatement, 7 wbgetentities, 30 s apart) are inside 9e0d4e1; first 429 stops for the day; any 403, block or challenge stops and is reported. cl-6.abp P62 (v1.7.139): waits for cl-6.security's pass and for the website's About page to name who operates the client.
