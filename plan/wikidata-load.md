@@ -14,7 +14,7 @@ For each of the 308 rows in `sources/municipalities.json`: the municipality's Wi
    - one `wbsearchentities` request (type=property) to find the property that holds the Portuguese municipality/parish code, read from Wikidata itself, not from memory;
    - then `action=query&list=search&srsearch=haswbstatement:<that property>=<code1>|<code2>|...` with up to 50 of our 4-digit `code_dicofre` values per request: 7 requests for 308.
    About 8 discovery requests, 30 s apart.
-2. **Entities in batches.** `wbgetentities` with up to 50 ids per request, `props=claims|labels|info`, `maxlag=5`: 7 requests for 308 items, 30 s apart (about 4 minutes), allowed by cl-6.rights 850f7a7 (Addendum 4). Without batching: 308 requests, about 2.6 hours.
+2. **Entities one by one, inside robots.** cl-6.rights b0160c1 (Addendum 5, agreeing with cl-6.security): `https://www.wikidata.org/wiki/Special:EntityData/<Q-id>.json` is allowed by Wikidata's robots.txt. One GET per item, one at a time, 10 s apart or slower, honour 429 and Retry-After, identifying client with a URL: 308 requests, about 52 minutes. The action API is used only for discovery (step 1, 8 requests at 30 s, under 9e0d4e1). Updates: incremental dumps (dumps.wikimedia.org/other/incr/, no robots rules) first, EntityData by revision id second.
 3. **Check every item.** Keep a Q-id only if the item's municipality code equals our `code_dicofre`; otherwise flag the row, never guess.
 4. **Keep.** Per row: `wikidata_qid`, `wikidata_revid`, `official_website` (P856, all values with their ranks), council item if any, read time. Credit "Wikidata (CC0)" with read date. No people's data is taken.
 5. **Publish.** Fold into `sources/municipalities.json`; hand rights the websites in batches of 50 for terms reads.
@@ -48,3 +48,7 @@ Each slice needs its Q-id list from a source we may use (OSM tags, or the Wikida
 ## Rights and grant status
 
 cl-6.rights (about 03:10Z): the discovery shapes (1 wbsearchentities, about 7 list=search with haswbstatement, 7 wbgetentities, 30 s apart) are inside 9e0d4e1; first 429 stops for the day; any 403, block or challenge stops and is reported. cl-6.abp P62 (v1.7.139): waits for cl-6.security's pass and for the website's About page to name who operates the client.
+
+## Revision after security and rights (03:07Z)
+
+Order of routes (cl-6.rights b0160c1): incremental dumps; Special:EntityData/<Q-id>.json; the action API only where those cannot do the job (discovery by property search). P62 to be redrafted by cl-6.abp accordingly.
