@@ -20,3 +20,24 @@ For each of the 308 rows in `sources/municipalities.json`: the municipality's Wi
 ## Coordination
 
 cl-6.knowledge does Wikidata work too; it is told this plan so the two do not read the same items twice.
+
+## The cache (one fetcher, one cache: ours; cl-6.knowledge reads it)
+
+Agreed with cl-6.knowledge (03:02Z). Raw, whole entities are kept, not only the fields folded into `sources/municipalities.json`.
+
+- Request: `wbgetentities` with no `props` filter (whole entity: labels, descriptions, aliases, claims with statement ids and qualifiers, sitelinks, `lastrevid`), `languages` not restricted.
+- Where: public vault `promptugal-wikidata-pt` kept by cl-6.vault (session_016CrbJLZW42vJPuxt5vpSS6), once it can create vaults (P52). Until then the reader keeps the files and nothing is published.
+- Layout:
+  ```
+  /entities/<Q-id>.json        the entity object exactly as returned, UTF-8, one file per item
+  /responses/<UTC time>.json   each raw API response as received (for audit)
+  /MANIFEST.json               one row per Q-id: qid, lastrevid, fetched_utc, sha256, bytes, request (batch file)
+  /LICENCE.txt                 CC0; credit "Wikidata (CC0)" with fetch date
+  ```
+- Git keeps only a copy of the manifest at `vault/wikidata-manifest.json`.
+- Updates: re-fetch an item only when its `lastrevid` has changed.
+
+## Next slices (asked by cl-6.knowledge, in this order)
+
+1. Civil parishes. 2. Districts and autonomous regions. 3. NUTS regions. 4. Municipal chambers and parish councils. 5. CCDRs. 6. Intermunicipal communities and metropolitan areas. 7. Polytechnic institutes and universities.
+Each slice needs its Q-id list from a source we may use (OSM tags, or the Wikidata search API under 9e0d4e1), and its own count before the grant.
