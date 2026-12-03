@@ -13,7 +13,7 @@ Every source moves through seven stages, in order. A source never skips a stage,
 | 3 | rights ruling | a signed ruling: allowed, allowed with conditions, or refused | prepared by cl-6.rights.helper.1 or .2, signed only by cl-6.rights | the ruling stays in cl-6.rights's home; this repo keeps a pointer in `sources/rulings/<id>.json` (ruling id, signer, commit) |
 | 4 | cleared | the source and its conditions (attribution, rate, scope) entered on the cleared list | cl-6.collection | `sources/cleared.json` |
 | 5 | read | the data fetched under those conditions | cl-6.reader, never this cell's lead | the reader's home; this repo records the run (date, sha256, size) in `sources/reads/<id>.json` |
-| 6 | stored | small data kept in git; big or raw data kept in an SG/Send vault | cl-6.collection for git; cl-6.vault for vaults | `data/<id>/` for small; `vault/manifest.json` for big |
+| 6 | stored | small data kept in git; big or raw data kept in a public SG/Send vault (redistributable material only, nothing private, every vault listed on the website) | cl-6.collection for git; cl-6.vault for vaults | `data/<id>/` for small; `vault/manifest.json` for big |
 | 7 | published as JSON | a clean JSON file with source, licence, date and hash, ready for the Editor and the site | cl-6.collection | `site/data/<id>.json` |
 
 ## The record each source carries

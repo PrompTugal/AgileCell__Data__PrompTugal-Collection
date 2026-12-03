@@ -1,31 +1,37 @@
 # The vault: what goes in, its layout, its manifest
 
-Owner of contents and manifest: cl-6.collection. Creator and keeper of the vaults: cl-6.vault (newsroom squad, being named). Drafted 2026-12-03 01:26Z.
+Owner of contents and manifest: cl-6.collection. Creator and keeper of the vaults: cl-6.vault (newsroom squad, being named). Updated 2026-12-03 01:48Z.
 
-Dinis wants big and raw data kept in SG/Send vaults with public read keys, except where a ruling says private (the Editor's bundle is private). Git keeps only the manifest; the bytes live in the vault.
+## Dinis's rules (via the Editor, 01:48Z)
 
-## What goes in first
+- Keep nothing private.
+- A vault holds only material whose licence allows redistribution.
+- Every vault is public, with a public read key.
+- Every vault we share is listed on one page of the website.
 
-| Item | Source | Size | sha256 | Status |
-|------|--------|------|--------|--------|
-| Editor's bundle `editor-lets-2026-12-03.tar.gz` (raw/, full/, items/, MANIFEST.sha256; 679 files) | the Editor | 8,706,523 bytes | abf1b94cc45213ac673b900ecbbb9d30961bcbd3abffa97e88d3660ac312a1a2 | PRIVATE: already in an SG/Send vault (Dinis, 01:23Z); cl-6.vault takes it over as it is; no public read key, never published (cl-6.rights 179a811) |
-| Wikidata, Portugal | Wikimedia bulk dumps (dumps.wikimedia.org), filtered to items in Portugal | not yet known | not yet known | cleared by cl-6.rights W1 (bc02a3c) with conditions; raw copy is a record, only filtered JSON published; needs a reader whose grant names dumps.wikimedia.org |
+Git keeps the manifest; the bytes live in the vault. Raw stays raw: no file in a vault is edited after it is stored; a cleaned version is a new file with its own hash.
 
-## One vault per kind of data
+## What goes in
+
+| Item | Source | Licence | Status |
+|------|--------|---------|--------|
+| Wikidata, Portugal | Wikimedia bulk dumps (dumps.wikimedia.org), filtered to Portugal | CC0; credit "Wikidata (CC0)" with dump date | cleared by cl-6.rights W1 (bc02a3c); needs Route B (stream the dump outside a container) and someone to run it |
+| dados.gov.pt datasets | publishers on dados.gov.pt | open licences only (CC0, CC BY, OGL, ODbL, CC BY-SA), per dataset | waits on D1 (robots 500) and Dinis's line for P49 |
+
+Withdrawn: the Editor's first-pass bundle (editor-lets-2026-12-03.tar.gz, sha256 abf1b94c...a1a2). It held class B material, so under the rules above it may not go in a vault; its vault and copies were deleted at 01:47:43Z on Dinis's word.
+
+## Layout
 
 ```
-vault: (private) Editor's bundle    as given, never changed; no public key
-  /bundle/<original file name>
-  /MANIFEST.json
-vault: promptugal-raw-wikidata      dump extracts, one folder per dump date
+vault: promptugal-wikidata-pt
   /<dump-date>/source.txt           the dump URL and its published checksum
-  /<dump-date>/pt-items.jsonl.gz    items filtered to Portugal
-  /<dump-date>/filter.md            the exact filter used (property and values)
+  /<dump-date>/pt-items.jsonl.gz    items filtered to Portugal, W1 people rule applied
+  /<dump-date>/filter.md            the exact filter used
+  /LICENCE.txt                      CC0, with the credit line
   /MANIFEST.json
+vault: promptugal-dados-gov-pt      one folder per publisher and dataset, each with its licence
 ```
 
-Raw stays raw: no file in a raw vault is edited after it is stored. A cleaned version is a new file with its own hash.
+## The manifest
 
-## The manifest (kept in git at `vault/manifest.json`, copied into each vault)
-
-Each entry: vault name, path, bytes, sha256, source URL, licence, ruling id, stored at (UTC), stored by. This repository is public (cl-6.security, 01:26Z): no raw material and no vault keys are written here. Read keys are held and given out by cl-6.vault.
+Each entry: vault name, path, bytes, sha256, source URL, licence, ruling, stored at (UTC), stored by, and the public read key once cl-6.vault publishes it. Nothing secret is written here.

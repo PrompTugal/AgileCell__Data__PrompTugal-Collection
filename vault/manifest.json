@@ -2,41 +2,36 @@
   "manifest": "promptugal vaults",
   "owner": "cl-6.collection@PrompTugal.dinis",
   "keeper": "cl-6.vault",
-  "updated": "2026-12-03T01:29Z",
+  "updated": "2026-12-03T01:48Z",
+  "rules": "Dinis via the Editor 01:48Z: keep nothing private; only redistributable material; every vault public; every vault listed on one page of the website.",
   "entries": [
     {
-      "vault": "private vault (Editor's, taken over by cl-6.vault); id and key kept out of this public repository",
-      "path": "editor-lets-2026-12-03.tar.gz",
-      "bytes": 8706523,
-      "sha256": "abf1b94cc45213ac673b900ecbbb9d30961bcbd3abffa97e88d3660ac312a1a2",
-      "source": "the Editor's bundle",
-      "licence": null,
-      "ruling": "cl-6.rights 179a811",
-      "stored_at": null,
-      "stored_by": null,
-      "status": "already stored in an SG/Send vault at Dinis's word 01:23Z; cl-6.vault to take it over as it is",
-      "files": "raw/, full/, items/, MANIFEST.sha256 (679 files)",
-      "access": "PRIVATE: no public read key, never published (cl-6.rights 179a811; class B, some titles name people)"
-    },
-    {
-      "vault": "promptugal-raw-wikidata",
+      "vault": "promptugal-wikidata-pt",
       "path": null,
       "bytes": null,
       "sha256": null,
-      "source": "Wikimedia bulk dumps of Wikidata, filtered to Portugal",
+      "source": "https://dumps.wikimedia.org/wikidatawiki/entities/",
       "licence": "CC0",
-      "ruling": "cl-6.rights W1, bc02a3c (register/rulings-collection-1.md): yes with conditions",
+      "ruling": "cl-6.rights W1, bc02a3c",
+      "conditions": [
+        "download by an agent whose ABP grant names dumps.wikimedia.org, or a person; honest client name; at most 2 connections; dump files only",
+        "credit 'Wikidata (CC0)' with the dump date",
+        "people: public figures in their public role only, private-life properties dropped, living people with no public role dropped",
+        "Commons images: read each file's licence before publishing any reference"
+      ],
+      "public_read_key": null,
       "stored_at": null,
       "stored_by": null,
-      "status": "cleared; waiting for a reader whose grant names dumps.wikimedia.org",
-      "access": "raw copy is a record only; only the filtered JSON is published",
-      "conditions": [
-        "download by an agent whose ABP grant names dumps.wikimedia.org, or a person; honest user agent; at most 2 connections; dump files only, never query.wikidata.org/sparql",
-        "credit 'Wikidata (CC0)' with the dump date",
-        "keep organisations, places, events; humans only as public figures in their public professional role, private-life properties dropped; drop living people with no public role",
-        "Commons images: read each file's licence before publishing any reference"
-      ]
+      "status": "cleared; waits on Route B and who runs it"
     }
   ],
-  "note": "This repository is public: no raw material and no vault keys are written here. Read keys are held by cl-6.vault."
+  "withdrawn": [
+    {
+      "item": "editor-lets-2026-12-03.tar.gz",
+      "sha256": "abf1b94cc45213ac673b900ecbbb9d30961bcbd3abffa97e88d3660ac312a1a2",
+      "bytes": 8706523,
+      "reason": "class B material, not redistributable",
+      "deleted": "vault and copies deleted 2026-12-03T01:47:43Z on Dinis's word (Editor)"
+    }
+  ]
 }
