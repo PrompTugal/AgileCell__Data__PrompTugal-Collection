@@ -1,0 +1,1987 @@
+{
+ "title": "Municipality codes (first 4 digits of DICOFRE) from Who's On First",
+ "credit": "Data from Who's On First",
+ "licence": "LICENSE.md in whosonfirst-data/whosonfirst-data-admin-pt",
+ "source": {
+  "repo": "whosonfirst-data/whosonfirst-data-admin-pt",
+  "commit": "e25055b6ebf9cc1ee9b17e2c5c01b4d96f4167b9",
+  "read": "2026-12-03",
+  "read_by": "cl-6.sources.dev",
+  "ruling": "cl-6.rights 1c90c5b, Addendum 4"
+ },
+ "method": "localadmin (parish) records with pt-dgt:id, not deprecated or superseded, mz:is_current not 0 (3,090 parishes); pt-dgt:id left-padded to 6 digits, first 4 = municipality code. Codes 1201 and 1211 come only from parishes with mz:is_current = -1 (unknown).",
+ "names": "WOF gives no municipality name for any code, so codes are NOT joined to names here; code_dicofre stays null in municipalities.json until a source gives code and name together.",
+ "district_digit_names": "the names given to district digits 01-18 below are cl-6.collection's, checked only by count",
+ "count_check": {
+  "Aveiro": {
+   "wof_district_digits": "01",
+   "wof": 19,
+   "ours": 19,
+   "match": true
+  },
+  "Beja": {
+   "wof_district_digits": "02",
+   "wof": 14,
+   "ours": 14,
+   "match": true
+  },
+  "Braga": {
+   "wof_district_digits": "03",
+   "wof": 14,
+   "ours": 14,
+   "match": true
+  },
+  "Bragança": {
+   "wof_district_digits": "04",
+   "wof": 12,
+   "ours": 12,
+   "match": true
+  },
+  "Castelo Branco": {
+   "wof_district_digits": "05",
+   "wof": 11,
+   "ours": 11,
+   "match": true
+  },
+  "Coimbra": {
+   "wof_district_digits": "06",
+   "wof": 17,
+   "ours": 17,
+   "match": true
+  },
+  "Évora": {
+   "wof_district_digits": "07",
+   "wof": 14,
+   "ours": 14,
+   "match": true
+  },
+  "Faro": {
+   "wof_district_digits": "08",
+   "wof": 16,
+   "ours": 16,
+   "match": true
+  },
+  "Guarda": {
+   "wof_district_digits": "09",
+   "wof": 14,
+   "ours": 14,
+   "match": true
+  },
+  "Leiria": {
+   "wof_district_digits": "10",
+   "wof": 16,
+   "ours": 16,
+   "match": true
+  },
+  "Lisboa": {
+   "wof_district_digits": "11",
+   "wof": 16,
+   "ours": 16,
+   "match": true
+  },
+  "Portalegre": {
+   "wof_district_digits": "12",
+   "wof": 15,
+   "ours": 15,
+   "match": true
+  },
+  "Porto": {
+   "wof_district_digits": "13",
+   "wof": 18,
+   "ours": 18,
+   "match": true
+  },
+  "Santarém": {
+   "wof_district_digits": "14",
+   "wof": 21,
+   "ours": 21,
+   "match": true
+  },
+  "Setúbal": {
+   "wof_district_digits": "15",
+   "wof": 13,
+   "ours": 13,
+   "match": true
+  },
+  "Viana do Castelo": {
+   "wof_district_digits": "16",
+   "wof": 10,
+   "ours": 10,
+   "match": true
+  },
+  "Vila Real": {
+   "wof_district_digits": "17",
+   "wof": 14,
+   "ours": 14,
+   "match": true
+  },
+  "Viseu": {
+   "wof_district_digits": "18",
+   "wof": 24,
+   "ours": 24,
+   "match": true
+  },
+  "Região Autónoma da Madeira": {
+   "wof_district_digits": "31-32",
+   "wof": 11,
+   "ours": 11,
+   "match": true
+  },
+  "Região Autónoma dos Açores": {
+   "wof_district_digits": "41-49",
+   "wof": 19,
+   "ours": 19,
+   "match": true
+  }
+ },
+ "codes": [
+  {
+   "code": "0101",
+   "parishes": 11,
+   "evidence_parish_wof_id": "1125389975",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0102",
+   "parishes": 6,
+   "evidence_parish_wof_id": "1125409885",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0103",
+   "parishes": 10,
+   "evidence_parish_wof_id": "1511679149",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0104",
+   "parishes": 16,
+   "evidence_parish_wof_id": "1125409889",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0105",
+   "parishes": 10,
+   "evidence_parish_wof_id": "1125409893",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0106",
+   "parishes": 6,
+   "evidence_parish_wof_id": "1511679147",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0107",
+   "parishes": 4,
+   "evidence_parish_wof_id": "1125409897",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0108",
+   "parishes": 5,
+   "evidence_parish_wof_id": "1511682541",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0109",
+   "parishes": 21,
+   "evidence_parish_wof_id": "1511681591",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0110",
+   "parishes": 4,
+   "evidence_parish_wof_id": "1511682053",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0111",
+   "parishes": 6,
+   "evidence_parish_wof_id": "1511681267",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0112",
+   "parishes": 4,
+   "evidence_parish_wof_id": "1511682565",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0113",
+   "parishes": 12,
+   "evidence_parish_wof_id": "1511680587",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0114",
+   "parishes": 4,
+   "evidence_parish_wof_id": "1511679175",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0115",
+   "parishes": 5,
+   "evidence_parish_wof_id": "1511680589",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0116",
+   "parishes": 1,
+   "evidence_parish_wof_id": "1511682733",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0117",
+   "parishes": 7,
+   "evidence_parish_wof_id": "1511682437",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0118",
+   "parishes": 8,
+   "evidence_parish_wof_id": "1125398085",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0119",
+   "parishes": 7,
+   "evidence_parish_wof_id": "1511680579",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0201",
+   "parishes": 4,
+   "evidence_parish_wof_id": "1125398091",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0202",
+   "parishes": 6,
+   "evidence_parish_wof_id": "1511678985",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0203",
+   "parishes": 2,
+   "evidence_parish_wof_id": "1511679479",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0204",
+   "parishes": 1,
+   "evidence_parish_wof_id": "1511679455",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0205",
+   "parishes": 12,
+   "evidence_parish_wof_id": "1511679379",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0206",
+   "parishes": 4,
+   "evidence_parish_wof_id": "1511679025",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0207",
+   "parishes": 4,
+   "evidence_parish_wof_id": "1511679443",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0208",
+   "parishes": 4,
+   "evidence_parish_wof_id": "1125367971",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0209",
+   "parishes": 7,
+   "evidence_parish_wof_id": "1125394577",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0210",
+   "parishes": 5,
+   "evidence_parish_wof_id": "1511679423",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0211",
+   "parishes": 13,
+   "evidence_parish_wof_id": "1125395969",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0212",
+   "parishes": 4,
+   "evidence_parish_wof_id": "1511679003",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0213",
+   "parishes": 5,
+   "evidence_parish_wof_id": "1511679399",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0214",
+   "parishes": 4,
+   "evidence_parish_wof_id": "1511679445",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0301",
+   "parishes": 16,
+   "evidence_parish_wof_id": "1125394581",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0302",
+   "parishes": 61,
+   "evidence_parish_wof_id": "1125394585",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0303",
+   "parishes": 37,
+   "evidence_parish_wof_id": "1125328173",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0304",
+   "parishes": 12,
+   "evidence_parish_wof_id": "1511683661",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0305",
+   "parishes": 15,
+   "evidence_parish_wof_id": "1125395733",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0306",
+   "parishes": 9,
+   "evidence_parish_wof_id": "1511682329",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0307",
+   "parishes": 25,
+   "evidence_parish_wof_id": "1511683567",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0308",
+   "parishes": 48,
+   "evidence_parish_wof_id": "1511683577",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0309",
+   "parishes": 22,
+   "evidence_parish_wof_id": "1511682245",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0310",
+   "parishes": 14,
+   "evidence_parish_wof_id": "1511679223",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0311",
+   "parishes": 16,
+   "evidence_parish_wof_id": "1511681753",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0312",
+   "parishes": 34,
+   "evidence_parish_wof_id": "1511683535",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0313",
+   "parishes": 33,
+   "evidence_parish_wof_id": "1511679205",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0314",
+   "parishes": 5,
+   "evidence_parish_wof_id": "1511683509",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0401",
+   "parishes": 12,
+   "evidence_parish_wof_id": "1511683499",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0402",
+   "parishes": 39,
+   "evidence_parish_wof_id": "1511679211",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0403",
+   "parishes": 14,
+   "evidence_parish_wof_id": "1511682385",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0404",
+   "parishes": 4,
+   "evidence_parish_wof_id": "1511680373",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0405",
+   "parishes": 30,
+   "evidence_parish_wof_id": "1511681711",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0406",
+   "parishes": 13,
+   "evidence_parish_wof_id": "1511681747",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0407",
+   "parishes": 30,
+   "evidence_parish_wof_id": "1511679221",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0408",
+   "parishes": 21,
+   "evidence_parish_wof_id": "1511682393",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0409",
+   "parishes": 13,
+   "evidence_parish_wof_id": "1511680317",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0410",
+   "parishes": 13,
+   "evidence_parish_wof_id": "1511682389",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0411",
+   "parishes": 10,
+   "evidence_parish_wof_id": "1511681737",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0412",
+   "parishes": 26,
+   "evidence_parish_wof_id": "1511679215",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0501",
+   "parishes": 4,
+   "evidence_parish_wof_id": "1511681277",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0502",
+   "parishes": 19,
+   "evidence_parish_wof_id": "1125381687",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0503",
+   "parishes": 21,
+   "evidence_parish_wof_id": "1125381709",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0504",
+   "parishes": 23,
+   "evidence_parish_wof_id": "1511680895",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0505",
+   "parishes": 13,
+   "evidence_parish_wof_id": "1511680697",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0506",
+   "parishes": 10,
+   "evidence_parish_wof_id": "1125395759",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0507",
+   "parishes": 9,
+   "evidence_parish_wof_id": "1511680949",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0508",
+   "parishes": 4,
+   "evidence_parish_wof_id": "1511680521",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0509",
+   "parishes": 10,
+   "evidence_parish_wof_id": "1125395765",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0510",
+   "parishes": 3,
+   "evidence_parish_wof_id": "1511680541",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0511",
+   "parishes": 4,
+   "evidence_parish_wof_id": "1511680531",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0601",
+   "parishes": 14,
+   "evidence_parish_wof_id": "1511681075",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0602",
+   "parishes": 14,
+   "evidence_parish_wof_id": "1125283993",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0603",
+   "parishes": 18,
+   "evidence_parish_wof_id": "1511681021",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0604",
+   "parishes": 7,
+   "evidence_parish_wof_id": "1511680909",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0605",
+   "parishes": 14,
+   "evidence_parish_wof_id": "1511680897",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0606",
+   "parishes": 4,
+   "evidence_parish_wof_id": "1511680931",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0607",
+   "parishes": 4,
+   "evidence_parish_wof_id": "1511680997",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0608",
+   "parishes": 4,
+   "evidence_parish_wof_id": "1511679157",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0609",
+   "parishes": 4,
+   "evidence_parish_wof_id": "1511680901",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0610",
+   "parishes": 11,
+   "evidence_parish_wof_id": "1511681007",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0611",
+   "parishes": 16,
+   "evidence_parish_wof_id": "1511681231",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0612",
+   "parishes": 8,
+   "evidence_parish_wof_id": "1511680865",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0613",
+   "parishes": 8,
+   "evidence_parish_wof_id": "1125409901",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0614",
+   "parishes": 4,
+   "evidence_parish_wof_id": "1511680835",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0615",
+   "parishes": 10,
+   "evidence_parish_wof_id": "1511680853",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0616",
+   "parishes": 11,
+   "evidence_parish_wof_id": "1511681235",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0617",
+   "parishes": 4,
+   "evidence_parish_wof_id": "1511681147",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0701",
+   "parishes": 4,
+   "evidence_parish_wof_id": "1511679085",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0702",
+   "parishes": 5,
+   "evidence_parish_wof_id": "1125409903",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0703",
+   "parishes": 4,
+   "evidence_parish_wof_id": "1511679741",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0704",
+   "parishes": 9,
+   "evidence_parish_wof_id": "1511679725",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0705",
+   "parishes": 12,
+   "evidence_parish_wof_id": "1511679079",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0706",
+   "parishes": 7,
+   "evidence_parish_wof_id": "1511679557",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0707",
+   "parishes": 4,
+   "evidence_parish_wof_id": "1125423481",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0708",
+   "parishes": 3,
+   "evidence_parish_wof_id": "1511679485",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0709",
+   "parishes": 6,
+   "evidence_parish_wof_id": "1511679463",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0710",
+   "parishes": 2,
+   "evidence_parish_wof_id": "1125270133",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0711",
+   "parishes": 4,
+   "evidence_parish_wof_id": "1511679503",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0712",
+   "parishes": 2,
+   "evidence_parish_wof_id": "1125363565",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0713",
+   "parishes": 3,
+   "evidence_parish_wof_id": "1511679497",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0714",
+   "parishes": 4,
+   "evidence_parish_wof_id": "1511679083",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0801",
+   "parishes": 4,
+   "evidence_parish_wof_id": "1511678859",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0802",
+   "parishes": 4,
+   "evidence_parish_wof_id": "1511678981",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0803",
+   "parishes": 4,
+   "evidence_parish_wof_id": "1511678903",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0804",
+   "parishes": 4,
+   "evidence_parish_wof_id": "1511678927",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0805",
+   "parishes": 4,
+   "evidence_parish_wof_id": "1511678857",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0806",
+   "parishes": 4,
+   "evidence_parish_wof_id": "1511678869",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0807",
+   "parishes": 4,
+   "evidence_parish_wof_id": "1511678863",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0808",
+   "parishes": 9,
+   "evidence_parish_wof_id": "1511678879",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0809",
+   "parishes": 3,
+   "evidence_parish_wof_id": "1511678967",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0810",
+   "parishes": 4,
+   "evidence_parish_wof_id": "1125363575",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0811",
+   "parishes": 3,
+   "evidence_parish_wof_id": "1125313161",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0812",
+   "parishes": 1,
+   "evidence_parish_wof_id": "1511678939",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0813",
+   "parishes": 6,
+   "evidence_parish_wof_id": "1125270143",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0814",
+   "parishes": 6,
+   "evidence_parish_wof_id": "1511678881",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0815",
+   "parishes": 4,
+   "evidence_parish_wof_id": "1511678851",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0816",
+   "parishes": 3,
+   "evidence_parish_wof_id": "1511678919",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0901",
+   "parishes": 10,
+   "evidence_parish_wof_id": "1511680583",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0902",
+   "parishes": 16,
+   "evidence_parish_wof_id": "1511681983",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0903",
+   "parishes": 16,
+   "evidence_parish_wof_id": "1511682001",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0904",
+   "parishes": 10,
+   "evidence_parish_wof_id": "1125381673",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0905",
+   "parishes": 12,
+   "evidence_parish_wof_id": "1125381667",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0906",
+   "parishes": 16,
+   "evidence_parish_wof_id": "1511679151",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0907",
+   "parishes": 43,
+   "evidence_parish_wof_id": "1511679161",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0908",
+   "parishes": 4,
+   "evidence_parish_wof_id": "1511681403",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0909",
+   "parishes": 11,
+   "evidence_parish_wof_id": "1125270157",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0910",
+   "parishes": 18,
+   "evidence_parish_wof_id": "1511680607",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0911",
+   "parishes": 30,
+   "evidence_parish_wof_id": "1125270163",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0912",
+   "parishes": 21,
+   "evidence_parish_wof_id": "1125270173",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0913",
+   "parishes": 21,
+   "evidence_parish_wof_id": "1511680571",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "0914",
+   "parishes": 14,
+   "evidence_parish_wof_id": "1511680367",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1001",
+   "parishes": 13,
+   "evidence_parish_wof_id": "1125270185",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1002",
+   "parishes": 5,
+   "evidence_parish_wof_id": "1511680699",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1003",
+   "parishes": 6,
+   "evidence_parish_wof_id": "1511680771",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1004",
+   "parishes": 4,
+   "evidence_parish_wof_id": "1511680499",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1005",
+   "parishes": 4,
+   "evidence_parish_wof_id": "1511679093",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1006",
+   "parishes": 12,
+   "evidence_parish_wof_id": "1511679095",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1007",
+   "parishes": 1,
+   "evidence_parish_wof_id": "1511680927",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1008",
+   "parishes": 4,
+   "evidence_parish_wof_id": "1125270193",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1009",
+   "parishes": 18,
+   "evidence_parish_wof_id": "1511680533",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1010",
+   "parishes": 3,
+   "evidence_parish_wof_id": "1511680539",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1011",
+   "parishes": 3,
+   "evidence_parish_wof_id": "1125270203",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1012",
+   "parishes": 7,
+   "evidence_parish_wof_id": "1125270601",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1013",
+   "parishes": 3,
+   "evidence_parish_wof_id": "1511680795",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1014",
+   "parishes": 4,
+   "evidence_parish_wof_id": "1511679121",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1015",
+   "parishes": 13,
+   "evidence_parish_wof_id": "1511680735",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1016",
+   "parishes": 10,
+   "evidence_parish_wof_id": "1125270609",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1101",
+   "parishes": 11,
+   "evidence_parish_wof_id": "1511679913",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1102",
+   "parishes": 4,
+   "evidence_parish_wof_id": "1511679867",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1103",
+   "parishes": 7,
+   "evidence_parish_wof_id": "1511679939",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1104",
+   "parishes": 7,
+   "evidence_parish_wof_id": "1511680033",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1105",
+   "parishes": 4,
+   "evidence_parish_wof_id": "1511679071",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1106",
+   "parishes": 24,
+   "evidence_parish_wof_id": "1125409907",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1107",
+   "parishes": 10,
+   "evidence_parish_wof_id": "1125392667",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1108",
+   "parishes": 8,
+   "evidence_parish_wof_id": "1125382355",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1109",
+   "parishes": 11,
+   "evidence_parish_wof_id": "1125328177",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1110",
+   "parishes": 5,
+   "evidence_parish_wof_id": "1511679647",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1111",
+   "parishes": 11,
+   "evidence_parish_wof_id": "1125387643",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1112",
+   "parishes": 3,
+   "evidence_parish_wof_id": "1511679873",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1113",
+   "parishes": 13,
+   "evidence_parish_wof_id": "1125387647",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1114",
+   "parishes": 6,
+   "evidence_parish_wof_id": "1511679797",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1115",
+   "parishes": 5,
+   "evidence_parish_wof_id": "1511679081",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1116",
+   "parishes": 4,
+   "evidence_parish_wof_id": "1511679737",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1201",
+   "parishes": 4,
+   "evidence_parish_wof_id": "1125344173",
+   "mz_is_current_unknown": true
+  },
+  {
+   "code": "1202",
+   "parishes": 3,
+   "evidence_parish_wof_id": "1511680001",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1203",
+   "parishes": 6,
+   "evidence_parish_wof_id": "1125270237",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1204",
+   "parishes": 3,
+   "evidence_parish_wof_id": "1511679917",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1205",
+   "parishes": 4,
+   "evidence_parish_wof_id": "1511680247",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1206",
+   "parishes": 4,
+   "evidence_parish_wof_id": "1511679097",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1207",
+   "parishes": 7,
+   "evidence_parish_wof_id": "1511679795",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1208",
+   "parishes": 3,
+   "evidence_parish_wof_id": "1125375791",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1209",
+   "parishes": 4,
+   "evidence_parish_wof_id": "1511680159",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1210",
+   "parishes": 4,
+   "evidence_parish_wof_id": "1511680141",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1211",
+   "parishes": 4,
+   "evidence_parish_wof_id": "1125344195",
+   "mz_is_current_unknown": true
+  },
+  {
+   "code": "1212",
+   "parishes": 7,
+   "evidence_parish_wof_id": "1511680175",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1213",
+   "parishes": 5,
+   "evidence_parish_wof_id": "1125344165",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1214",
+   "parishes": 7,
+   "evidence_parish_wof_id": "1511679101",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1215",
+   "parishes": 4,
+   "evidence_parish_wof_id": "1125270249",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1301",
+   "parishes": 26,
+   "evidence_parish_wof_id": "1511682395",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1302",
+   "parishes": 14,
+   "evidence_parish_wof_id": "1511680313",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1303",
+   "parishes": 20,
+   "evidence_parish_wof_id": "1511683483",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1304",
+   "parishes": 7,
+   "evidence_parish_wof_id": "1511680393",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1305",
+   "parishes": 15,
+   "evidence_parish_wof_id": "1511682377",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1306",
+   "parishes": 10,
+   "evidence_parish_wof_id": "1511682379",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1307",
+   "parishes": 16,
+   "evidence_parish_wof_id": "1511680345",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1308",
+   "parishes": 4,
+   "evidence_parish_wof_id": "1125363569",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1309",
+   "parishes": 12,
+   "evidence_parish_wof_id": "1511682397",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1310",
+   "parishes": 18,
+   "evidence_parish_wof_id": "1125421667",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1311",
+   "parishes": 28,
+   "evidence_parish_wof_id": "1511680327",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1312",
+   "parishes": 7,
+   "evidence_parish_wof_id": "1125358961",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1313",
+   "parishes": 7,
+   "evidence_parish_wof_id": "1511683941",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1314",
+   "parishes": 14,
+   "evidence_parish_wof_id": "1511683387",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1315",
+   "parishes": 4,
+   "evidence_parish_wof_id": "1511683229",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1316",
+   "parishes": 21,
+   "evidence_parish_wof_id": "1125409917",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1317",
+   "parishes": 15,
+   "evidence_parish_wof_id": "1511682829",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1318",
+   "parishes": 5,
+   "evidence_parish_wof_id": "1511682403",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1401",
+   "parishes": 13,
+   "evidence_parish_wof_id": "1511680143",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1402",
+   "parishes": 7,
+   "evidence_parish_wof_id": "1511680219",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1403",
+   "parishes": 4,
+   "evidence_parish_wof_id": "1511680003",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1404",
+   "parishes": 1,
+   "evidence_parish_wof_id": "1511680093",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1405",
+   "parishes": 4,
+   "evidence_parish_wof_id": "1511679823",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1406",
+   "parishes": 6,
+   "evidence_parish_wof_id": "1125358967",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1407",
+   "parishes": 5,
+   "evidence_parish_wof_id": "1511679135",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1408",
+   "parishes": 3,
+   "evidence_parish_wof_id": "1511680207",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1409",
+   "parishes": 6,
+   "evidence_parish_wof_id": "1125358095",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1410",
+   "parishes": 2,
+   "evidence_parish_wof_id": "1511680241",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1411",
+   "parishes": 7,
+   "evidence_parish_wof_id": "1511680529",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1412",
+   "parishes": 3,
+   "evidence_parish_wof_id": "1511679107",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1413",
+   "parishes": 6,
+   "evidence_parish_wof_id": "1511680271",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1414",
+   "parishes": 10,
+   "evidence_parish_wof_id": "1511679115",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1415",
+   "parishes": 4,
+   "evidence_parish_wof_id": "1511679935",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1416",
+   "parishes": 18,
+   "evidence_parish_wof_id": "1511679091",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1417",
+   "parishes": 4,
+   "evidence_parish_wof_id": "1511680285",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1418",
+   "parishes": 11,
+   "evidence_parish_wof_id": "1511680303",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1419",
+   "parishes": 10,
+   "evidence_parish_wof_id": "1511680197",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1420",
+   "parishes": 4,
+   "evidence_parish_wof_id": "1511680215",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1421",
+   "parishes": 13,
+   "evidence_parish_wof_id": "1511680483",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1501",
+   "parishes": 4,
+   "evidence_parish_wof_id": "1511679489",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1502",
+   "parishes": 3,
+   "evidence_parish_wof_id": "1511679671",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1503",
+   "parishes": 5,
+   "evidence_parish_wof_id": "1511679603",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1504",
+   "parishes": 4,
+   "evidence_parish_wof_id": "1511679579",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1505",
+   "parishes": 4,
+   "evidence_parish_wof_id": "1125409921",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1506",
+   "parishes": 4,
+   "evidence_parish_wof_id": "1511679611",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1507",
+   "parishes": 5,
+   "evidence_parish_wof_id": "1511679635",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1508",
+   "parishes": 4,
+   "evidence_parish_wof_id": "1511679567",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1509",
+   "parishes": 8,
+   "evidence_parish_wof_id": "1125270271",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1510",
+   "parishes": 4,
+   "evidence_parish_wof_id": "1511679561",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1511",
+   "parishes": 3,
+   "evidence_parish_wof_id": "1511679507",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1512",
+   "parishes": 5,
+   "evidence_parish_wof_id": "1511679515",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1513",
+   "parishes": 2,
+   "evidence_parish_wof_id": "1511679061",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1601",
+   "parishes": 36,
+   "evidence_parish_wof_id": "1511679263",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1602",
+   "parishes": 14,
+   "evidence_parish_wof_id": "1511679273",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1603",
+   "parishes": 13,
+   "evidence_parish_wof_id": "1511681867",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1604",
+   "parishes": 24,
+   "evidence_parish_wof_id": "1511681817",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1605",
+   "parishes": 16,
+   "evidence_parish_wof_id": "1511679271",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1606",
+   "parishes": 17,
+   "evidence_parish_wof_id": "1511684763",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1607",
+   "parishes": 39,
+   "evidence_parish_wof_id": "1511679201",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1608",
+   "parishes": 11,
+   "evidence_parish_wof_id": "1511679349",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1609",
+   "parishes": 27,
+   "evidence_parish_wof_id": "1125405959",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1610",
+   "parishes": 11,
+   "evidence_parish_wof_id": "1125282035",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1701",
+   "parishes": 14,
+   "evidence_parish_wof_id": "1125409925",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1702",
+   "parishes": 10,
+   "evidence_parish_wof_id": "1511679251",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1703",
+   "parishes": 39,
+   "evidence_parish_wof_id": "1125409929",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1704",
+   "parishes": 5,
+   "evidence_parish_wof_id": "1511680369",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1705",
+   "parishes": 6,
+   "evidence_parish_wof_id": "1511683855",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1706",
+   "parishes": 25,
+   "evidence_parish_wof_id": "1125409927",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1707",
+   "parishes": 7,
+   "evidence_parish_wof_id": "1125409931",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1708",
+   "parishes": 8,
+   "evidence_parish_wof_id": "1511680339",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1709",
+   "parishes": 5,
+   "evidence_parish_wof_id": "1511682229",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1710",
+   "parishes": 12,
+   "evidence_parish_wof_id": "1511682401",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1711",
+   "parishes": 7,
+   "evidence_parish_wof_id": "1511683205",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1712",
+   "parishes": 25,
+   "evidence_parish_wof_id": "1511679203",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1713",
+   "parishes": 14,
+   "evidence_parish_wof_id": "1511683579",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1714",
+   "parishes": 20,
+   "evidence_parish_wof_id": "1125382363",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1801",
+   "parishes": 14,
+   "evidence_parish_wof_id": "1511680315",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1802",
+   "parishes": 5,
+   "evidence_parish_wof_id": "1125383217",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1803",
+   "parishes": 16,
+   "evidence_parish_wof_id": "1125270255",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1804",
+   "parishes": 14,
+   "evidence_parish_wof_id": "1511682821",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1805",
+   "parishes": 18,
+   "evidence_parish_wof_id": "1125270263",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1806",
+   "parishes": 12,
+   "evidence_parish_wof_id": "1511682025",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1807",
+   "parishes": 16,
+   "evidence_parish_wof_id": "1511681595",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1808",
+   "parishes": 7,
+   "evidence_parish_wof_id": "1511679167",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1809",
+   "parishes": 7,
+   "evidence_parish_wof_id": "1511679191",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1810",
+   "parishes": 8,
+   "evidence_parish_wof_id": "1125270281",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1811",
+   "parishes": 11,
+   "evidence_parish_wof_id": "1511682169",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1812",
+   "parishes": 7,
+   "evidence_parish_wof_id": "1511679143",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1813",
+   "parishes": 11,
+   "evidence_parish_wof_id": "1125384981",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1814",
+   "parishes": 6,
+   "evidence_parish_wof_id": "1511681341",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1815",
+   "parishes": 11,
+   "evidence_parish_wof_id": "1511680353",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1816",
+   "parishes": 14,
+   "evidence_parish_wof_id": "1511680575",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1817",
+   "parishes": 9,
+   "evidence_parish_wof_id": "1511680573",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1818",
+   "parishes": 13,
+   "evidence_parish_wof_id": "1511680609",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1819",
+   "parishes": 13,
+   "evidence_parish_wof_id": "1511680343",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1820",
+   "parishes": 7,
+   "evidence_parish_wof_id": "1511679145",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1821",
+   "parishes": 19,
+   "evidence_parish_wof_id": "1511679165",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1822",
+   "parishes": 5,
+   "evidence_parish_wof_id": "1511680625",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1823",
+   "parishes": 25,
+   "evidence_parish_wof_id": "1511682051",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "1824",
+   "parishes": 9,
+   "evidence_parish_wof_id": "1511682303",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "3101",
+   "parishes": 8,
+   "evidence_parish_wof_id": "1511685483",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "3102",
+   "parishes": 5,
+   "evidence_parish_wof_id": "1511685587",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "3103",
+   "parishes": 10,
+   "evidence_parish_wof_id": "1511685517",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "3104",
+   "parishes": 5,
+   "evidence_parish_wof_id": "1511685525",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "3105",
+   "parishes": 3,
+   "evidence_parish_wof_id": "1511685493",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "3106",
+   "parishes": 4,
+   "evidence_parish_wof_id": "1511685515",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "3107",
+   "parishes": 4,
+   "evidence_parish_wof_id": "1511685499",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "3108",
+   "parishes": 5,
+   "evidence_parish_wof_id": "1511685527",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "3109",
+   "parishes": 6,
+   "evidence_parish_wof_id": "1511685523",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "3110",
+   "parishes": 3,
+   "evidence_parish_wof_id": "1511685521",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "3201",
+   "parishes": 1,
+   "evidence_parish_wof_id": "1511685541",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "4101",
+   "parishes": 5,
+   "evidence_parish_wof_id": "1511685301",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "4201",
+   "parishes": 5,
+   "evidence_parish_wof_id": "1511685313",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "4202",
+   "parishes": 9,
+   "evidence_parish_wof_id": "1511685413",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "4203",
+   "parishes": 24,
+   "evidence_parish_wof_id": "1511685317",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "4204",
+   "parishes": 6,
+   "evidence_parish_wof_id": "1511685323",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "4205",
+   "parishes": 14,
+   "evidence_parish_wof_id": "1511685363",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "4206",
+   "parishes": 6,
+   "evidence_parish_wof_id": "1511685311",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "4301",
+   "parishes": 19,
+   "evidence_parish_wof_id": "1511685209",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "4302",
+   "parishes": 11,
+   "evidence_parish_wof_id": "1511685245",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "4401",
+   "parishes": 4,
+   "evidence_parish_wof_id": "1511685293",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "4501",
+   "parishes": 5,
+   "evidence_parish_wof_id": "1511685187",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "4502",
+   "parishes": 6,
+   "evidence_parish_wof_id": "1511685227",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "4601",
+   "parishes": 6,
+   "evidence_parish_wof_id": "1511685131",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "4602",
+   "parishes": 6,
+   "evidence_parish_wof_id": "1511685145",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "4603",
+   "parishes": 5,
+   "evidence_parish_wof_id": "1511685141",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "4701",
+   "parishes": 13,
+   "evidence_parish_wof_id": "1511685163",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "4801",
+   "parishes": 7,
+   "evidence_parish_wof_id": "1511685455",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "4802",
+   "parishes": 4,
+   "evidence_parish_wof_id": "1511685469",
+   "mz_is_current_unknown": false
+  },
+  {
+   "code": "4901",
+   "parishes": 1,
+   "evidence_parish_wof_id": "1511685481",
+   "mz_is_current_unknown": false
+  }
+ ]
+}

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T02:22Z",
+ "updated": "2026-12-03T02:48Z",
  "count": 308,
  "statuses": [
   "no candidates",
@@ -3726,5 +3726,9 @@
   "candidates": 32,
   "read": 13,
   "ruled": 1
+ },
+ "outside_check": {
+  "against": "sources/dicofre-wof.json (Who's On First e25055b)",
+  "result": "count per district and per autonomous region matches for all 20 (308 in all); names not checked, WOF gives none"
  }
 }
