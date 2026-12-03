@@ -122,7 +122,7 @@
     "size from the dataset record (P49)",
     "robots.txt of services.arcgis.com read and allows"
    ],
-   "status": "cleared by cl-6.rights c44ee26 (robots.txt 403 is a gateway with no robots route: access permitted, RFC 9309); asked cl-6.abp to draft; one request at a time, 2 s or slower, paged by the service limit (resultRecordCount, f=json); stop at 401/403 on a real query, any token or login, 429, challenge; prefer the publisher's own portal copy if the record names one"
+   "status": "drafted in P65 (abp v1.7.143, not applied); waits for security and the user-agent About URL"
   },
   {
    "n": 7,
@@ -141,7 +141,7 @@
     "size from the dataset record (P49)",
     "robots.txt of services.arcgis.com read and allows"
    ],
-   "status": "cleared by cl-6.rights c44ee26 (robots.txt 403 is a gateway with no robots route: access permitted, RFC 9309); asked cl-6.abp to draft; one request at a time, 2 s or slower, paged by the service limit (resultRecordCount, f=json); stop at 401/403 on a real query, any token or login, 429, challenge; prefer the publisher's own portal copy if the record names one"
+   "status": "drafted in P65 (abp v1.7.143, not applied); waits for security and the user-agent About URL"
   },
   {
    "n": 8,
@@ -160,7 +160,7 @@
     "size from the dataset record (P49)",
     "robots.txt of services.arcgis.com read and allows"
    ],
-   "status": "cleared by cl-6.rights c44ee26 (robots.txt 403 is a gateway with no robots route: access permitted, RFC 9309); asked cl-6.abp to draft; one request at a time, 2 s or slower, paged by the service limit (resultRecordCount, f=json); stop at 401/403 on a real query, any token or login, 429, challenge; prefer the publisher's own portal copy if the record names one"
+   "status": "drafted in P65 (abp v1.7.143, not applied); waits for security and the user-agent About URL"
   },
   {
    "n": 9,
@@ -179,7 +179,7 @@
     "size from the dataset record (P49)",
     "robots.txt of opendata.porto.digital read and allows"
    ],
-   "status": "the record holds only the opendata.porto.digital URL; its robots.txt answers 301 with target not shown; abp to follow the redirect target for robots.txt, or held"
+   "status": "held: robots.txt redirects to dadosabertos.cm-porto.pt (200; allows /dataset/<id>/resource/..., Crawl-Delay 10), but the redirected resource URL answers 404; needs the current resource URL from the dados.gov.pt record (a P49 read once the reader is cleared)"
   },
   {
    "n": 10,
@@ -199,8 +199,8 @@
     "robots.txt of ckan.sig.cm-agueda.pt read and allows",
     "record checked for personal data; held back if any"
    ],
-   "status": "new resource URL on the host Águeda's robots.txt now redirects to (dadosabertos.cm-agueda.pt, copy dataset 5c5b8321454ae3052dcdc50c); for abp to read that host's robots.txt and draft; size from record; held back if personal data"
+   "status": "held: dadosabertos.cm-agueda.pt/robots.txt answered a connection reset (abp 03:10Z; abp treats it as a refusal); asked cl-6.rights"
   }
  ],
- "updated": "2026-12-03T03:10Z"
+ "updated": "2026-12-03T03:11Z"
 }
