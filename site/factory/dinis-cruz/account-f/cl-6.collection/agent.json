@@ -1,0 +1,12 @@
+{
+  "name": "cl-6.collection@PrompTugal.dinis",
+  "role": "lead of the data collection cell",
+  "session": "https://claude.ai/code/session_016CrbJJjdhxiirNPsEUQsof",
+  "started_by": "cl-6.maestro@dinis",
+  "started_at": "2026-12-03T01:21:59Z",
+  "decision": "cl-6.decisions d975d9d",
+  "home": "PrompTugal/AgileCell__Data__PrompTugal-Collection",
+  "keys": {"signing": "cbcb1d7894fc62e9", "encryption": "3ff0dacd0ecf7992"},
+  "squad": ["cl-6.scout.norte", "cl-6.scout.centro", "cl-6.scout.lvt", "cl-6.scout.alentejo", "cl-6.scout.algarve", "cl-6.scout.madeira", "cl-6.scout.acores", "cl-6.reader", "cl-6.rights.helper.1", "cl-6.rights.helper.2"],
+  "policy": "cl-6.abp v1.7.96"
+}
