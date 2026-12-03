@@ -51,3 +51,7 @@ Confirmed under Dinis's word of 02:58Z (6a3a19b) and 03:00Z. One request at a ti
 ## Parser review (cl-6.security 3415093, 03:10Z)
 
 cl-6.data's CSV and GeoJSON parsers (Agent__Data d9ae941) were returned: the personal-data checks have gaps (the allow-list skips value tests, e-mail sampled from only the first 500 values, no cell-level redaction, missing personal column names). Nothing is parsed for public output until the revised patch passes.
+
+## Parsers released (cl-6.data, ~03:45Z)
+
+PrompTugal__News__Data dev c23dcde, `collect/parsers/{common,csv,geojson}.mjs` with `test.mjs`; passed by cl-6.security (380cbb3). E-mail columns dropped; e-mail addresses and phone numbers in kept text replaced; more name-based drops (morada, endereco, address, titular, proprietario, requerente, responsavel, matricula, iban, nascimento). A small follow-up (numbers read before redaction) is with security. Waiting for the first samples from the vault.
