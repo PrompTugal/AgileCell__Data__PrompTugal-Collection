@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T01:49Z",
+  "updated": "2026-12-03T01:50Z",
   "source": "Dinis about 01:50Z via cl-6.maestro: every district capital (18) and both autonomous regions",
   "kinds": [
     "council",
@@ -34,30 +34,39 @@
           "note": "already listed"
         }
       },
-      "commit": "Reader dev f095455"
+      "commit": "Reader dev f095455",
+      "total_new": 5
     },
     "centro": {
       "scout": "cl-6.scout.centro",
       "towns": {
         "Aveiro": {
-          "new_candidates": null
+          "new_candidates": 0,
+          "note": "already listed"
         },
         "Coimbra": {
-          "new_candidates": null
+          "new_candidates": 0,
+          "note": "council, university, CCDR on do-not-read"
         },
         "Viseu": {
-          "new_candidates": null
+          "new_candidates": 1,
+          "note": "council"
         },
         "Guarda": {
-          "new_candidates": null
+          "new_candidates": 3,
+          "note": "council, polytechnic, dados.gov.pt"
         },
         "Castelo Branco": {
-          "new_candidates": null
+          "new_candidates": 3,
+          "note": "council, polytechnic, dados.gov.pt"
         },
         "Leiria": {
-          "new_candidates": null
+          "new_candidates": 2,
+          "note": "council, polytechnic"
         }
-      }
+      },
+      "commit": "Reader dev d4469fb",
+      "total_new": 9
     },
     "lvt": {
       "scout": "cl-6.scout.lvt",
@@ -75,51 +84,87 @@
           "note": "no URL held; needs Wikidata or dados.gov.pt reads, or URLs named from files"
         }
       },
-      "commit": "Reader dev 20afb19"
+      "commit": "Reader dev 20afb19",
+      "total_new": 0
     },
     "alentejo": {
       "scout": "cl-6.scout.alentejo",
       "towns": {
         "Évora": {
-          "new_candidates": null
+          "new_candidates": 2,
+          "note": "CIM Alentejo Central, NERE; names from general knowledge, unverified"
         },
         "Portalegre": {
-          "new_candidates": null
+          "new_candidates": 4,
+          "note": "council, polytechnic, CIM Alto Alentejo, NERPOR; unverified"
         },
         "Beja": {
-          "new_candidates": null
+          "new_candidates": 4,
+          "note": "council, polytechnic, CIM Baixo Alentejo, NERBE; unverified"
         }
-      }
+      },
+      "commit": "Reader dev 9094ea9",
+      "total_new": 10
     },
     "algarve": {
       "scout": "cl-6.scout.algarve",
       "towns": {
         "Faro": {
-          "new_candidates": null
+          "new_candidates": 0,
+          "note": "council on do-not-read; CCDR Algarve and NERA already listed"
         }
-      }
+      },
+      "commit": "Reader dev 7a61d45",
+      "other_towns": {
+        "new_candidates": 14,
+        "note": "the Câmara Municipal of 14 other Algarve municipalities (Loulé council on do-not-read)"
+      },
+      "total_new": 14
     },
     "madeira": {
       "scout": "cl-6.scout.madeira",
       "towns": {
         "Funchal": {
-          "new_candidates": null
+          "new_candidates": 4,
+          "note": "council, regional government, regional statistics, ACIF"
         }
-      }
+      },
+      "commit": "Reader dev c494519",
+      "total_new": 4
     },
     "acores": {
       "scout": "cl-6.scout.acores",
       "towns": {
         "Ponta Delgada": {
-          "new_candidates": null
+          "new_candidates": 0,
+          "note": "council already listed"
         },
         "Angra do Heroísmo": {
-          "new_candidates": null
+          "new_candidates": 1,
+          "note": "council"
         },
         "Horta": {
-          "new_candidates": null
+          "new_candidates": 1,
+          "note": "council"
         }
-      }
+      },
+      "commit": "Reader dev 68a7c4f",
+      "region": {
+        "new_candidates": 3,
+        "note": "Governo dos Açores, regional statistics, Universidade dos Açores"
+      },
+      "total_new": 5
     }
-  }
+  },
+  "totals": {
+    "norte": 5,
+    "centro": 9,
+    "lvt": 0,
+    "alentejo": 10,
+    "algarve": 14,
+    "madeira": 4,
+    "acores": 5
+  },
+  "total_new": 47,
+  "status": "all new candidates are names only: no home URL held, none taken from memory; reuse = not found for all; each scout's commit is with cl-6.security for its read"
 }
