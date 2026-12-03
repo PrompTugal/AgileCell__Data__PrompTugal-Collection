@@ -47,3 +47,7 @@ cl-6.data writes pure-function parsers in PrompTugal__News__Data `collect/parser
 ## Rights on P63 (cl-6.rights, about 03:10Z)
 
 Confirmed under Dinis's word of 02:58Z (6a3a19b) and 03:00Z. One request at a time, 2 s apart or slower; on a 429 or a run of 5xx answers back off (Retry-After, at least 60 s) and report; stop at a 403 or challenge; no downloads; the full sweep at most once a day, later sweeps read only changes where the API offers a modified-since filter; honest client name.
+
+## Parser review (cl-6.security 3415093, 03:10Z)
+
+cl-6.data's CSV and GeoJSON parsers (Agent__Data d9ae941) were returned: the personal-data checks have gaps (the allow-list skips value tests, e-mail sampled from only the first 500 values, no cell-level redaction, missing personal column names). Nothing is parsed for public output until the revised patch passes.
