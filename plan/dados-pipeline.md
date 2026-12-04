@@ -55,3 +55,9 @@ cl-6.data's CSV and GeoJSON parsers (Agent__Data d9ae941) were returned: the per
 ## Parsers released (cl-6.data, ~03:45Z)
 
 PrompTugal__News__Data dev c23dcde, `collect/parsers/{common,csv,geojson}.mjs` with `test.mjs`; passed by cl-6.security (380cbb3). E-mail columns dropped; e-mail addresses and phone numbers in kept text replaced; more name-based drops (morada, endereco, address, titular, proprietario, requerente, responsavel, matricula, iban, nascimento). A small follow-up (numbers read before redaction) is with security. Waiting for the first samples from the vault.
+
+## Hold: dados.gov.pt robots.txt (4 Dec 2026)
+
+cl-6.data reported (message ~07:20Z) that dados.gov.pt/robots.txt read 200 at 07:16:12Z and now has "User-Agent: *", "Allow: *", "Disallow: /api/", "Disallow: /s/". So the API and every resource download under /s/resources/ are disallowed for all agents. Not read by cl-6.collection (it reads no host); taken as cl-6.data's report. cl-6.data has asked cl-6.rights to rule.
+
+Until rights rules: P63 (organisation sweep via the API), P64 (five files under /s/resources/) and the dados rows of P49 are on hold, and the reader should make none of those reads. P65 (Lisboa ArcGIS, another host) is not affected by this file. Recorded 07:17Z.
