@@ -63,3 +63,15 @@ cl-6.data reported (message ~07:20Z) that dados.gov.pt/robots.txt read 200 at 07
 Until rights rules: P63 (organisation sweep via the API), P64 (five files under /s/resources/) and the dados rows of P49 are on hold, and the reader should make none of those reads. P65 (Lisboa ArcGIS, another host) is not affected by this file. Recorded 07:17Z.
 
 Ruling (cl-6.rights Addendum 7, promptugal__agent__rights 4b79feb, message 07:19Z): rights read robots.txt itself at 07:18:04Z (200, sha256 prefix 9e4680b71d436288): one "User-Agent: *" group disallowing /api/, /s/, /*/pesquisa/ and login/admin paths. Its 3 Dec ruling (6a3a19b) is on hold; volume ruling (B) stands only for allowed paths. Held: resource downloads under /s/resources/, the reader's P49 reads (records and per-town search), P63, P64. Anything read before this change stays frozen as read on 3 Dec (provenance line, no refresh, no new figures from new reads). Resource files on other hosts follow their own robots. Question to Dinis sent via cl-6.decisions (rights recommends yes at a polite rate; his call). Action here: wait. Recorded 07:19Z.
+
+## Hold lifted (4 Dec 2026)
+
+Dinis's word, maestro session event f3c8a766-2b2a-4729-8bb7-2aeac1bcea1a, 15:08:19Z: "yes keep reading dados.gov.pt and we need to create a mapping and visualisation for each data source" (cl-6.decisions record 02da5cf, part 6). cl-6.rights Addendum 9 (a92eb94) lifts the hold on the conditions of Addendum 8 (7d54b59):
+
+- one request at a time; API calls at least 2 s apart, resource files at least 10 s apart; honour Retry-After; the first 429 stops all dados.gov.pt reads for the day;
+- an identifying user agent naming the project and a URL; updates by modified date or revision where the API allows;
+- not /*/pesquisa/, login or admin paths, nor other hosts under this ruling;
+- open licences only (CC0, public domain, CC BY, CC BY-SA, ODbL, ODC-By); credit publisher, dataset, licence link, read date; change note where figures are computed; skip NC, ND, "other", no licence line, and datasets with private persons' details;
+- stop and tell rights on a 403, block or challenge, if robots.txt names Claude or Anthropic, or if the operator asks.
+
+Grants P49, P59, P63, P64 still bound what each agent may do. New from Dinis: a mapping and a visualisation for each data source, carrying the same credit line and licence; no map for a source whose licence is not on the list until rights rules. Recorded 15:11Z.
