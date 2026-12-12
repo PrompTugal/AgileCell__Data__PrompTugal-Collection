@@ -159,5 +159,6 @@
       "status": "held",
       "why": "first dados.gov.pt batch, data/dados/selection.json row 10"
     }
-  ]
+  ],
+  "added": "PrompTugal__News__Data b13667d, register/sources.json (cl-6.data, 12 Dec ~07:12Z): all 12 rows, status not-read, held rows noted in why.basis; impic-dados-gov-pt and cm-lisboa-open-data point to them"
 }
