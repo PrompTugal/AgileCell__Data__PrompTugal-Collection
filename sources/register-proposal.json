@@ -1,0 +1,163 @@
+{
+  "for": "cl-6.data register (PrompTugal__News__Data register/sources.json shape)",
+  "proposed_by": "cl-6.collection",
+  "proposed": "2026-12-12",
+  "rows": [
+    {
+      "id": "dados-gov-pt",
+      "name": "dados.gov.pt: the national open data portal (AMA)",
+      "kind": "data portal",
+      "url": "https://dados.gov.pt/",
+      "owner": "cl-6.collection (reads by cl-6.reader)",
+      "places": [
+        "Portugal"
+      ],
+      "gives": "catalogue of public datasets with a licence per dataset; open-licence ones only",
+      "status": "not-read",
+      "why": "Portuguese public data we may reuse; reads cleared again under cl-6.rights Addendum 8/9 (7d54b59, a92eb94), Dinis 4 Dec 15:08Z"
+    },
+    {
+      "id": "wikidata-dumps-pt",
+      "name": "Wikidata entity dumps, filtered to Portugal",
+      "kind": "open data dump",
+      "url": "https://dumps.wikimedia.org/wikidatawiki/entities/",
+      "owner": "cl-6.collection",
+      "places": [
+        "Portugal"
+      ],
+      "gives": "identifiers and links for municipalities, organisations, places, events (CC0)",
+      "status": "not-read",
+      "why": "Q-ids for the 308 municipalities and the graph; cleared by cl-6.rights W1 (bc02a3c), credit 'Wikidata (CC0)' with dump date"
+    },
+    {
+      "id": "dadosgov-eixos-de-via-do-concelho-da-covilha",
+      "name": "dados.gov.pt: Eixos de Via do Concelho da Covilhã (Município da Covilhã)",
+      "kind": "open dataset",
+      "url": "https://dados.gov.pt/datasets/eixos-de-via-do-concelho-da-covilha",
+      "owner": "cl-6.collection (reads by cl-6.reader)",
+      "places": [
+        "Covilhã"
+      ],
+      "gives": "road centreline axes of the municipality, CC BY",
+      "status": "not-read",
+      "why": "first dados.gov.pt batch, data/dados/selection.json row 1"
+    },
+    {
+      "id": "dadosgov-universidades-e-institutos-politecnicos-websites-e-historico-no-arquivo-pt",
+      "name": "dados.gov.pt: Universidades e Institutos Politécnicos: websites e histórico no Arquivo.pt (Arquivo.pt)",
+      "kind": "open dataset",
+      "url": "https://dados.gov.pt/datasets/universidades-e-institutos-politecnicos-websites-e-historico-no-arquivo-pt",
+      "owner": "cl-6.collection (reads by cl-6.reader)",
+      "places": [
+        "Portugal"
+      ],
+      "gives": "list of universities and polytechnics with their websites and Arquivo.pt history, CC BY",
+      "status": "not-read",
+      "why": "first dados.gov.pt batch, data/dados/selection.json row 2"
+    },
+    {
+      "id": "dadosgov-para-sempre-arte-contemporanea-no-arquivo-pt",
+      "name": "dados.gov.pt: Para Sempre: Arte Contemporânea no Arquivo.pt (Arquivo.pt)",
+      "kind": "open dataset",
+      "url": "https://dados.gov.pt/datasets/para-sempre-arte-contemporanea-no-arquivo-pt",
+      "owner": "cl-6.collection (reads by cl-6.reader)",
+      "places": [
+        "Portugal"
+      ],
+      "gives": "Arquivo.pt collection on contemporary art, CC BY",
+      "status": "not-read",
+      "why": "first dados.gov.pt batch, data/dados/selection.json row 3"
+    },
+    {
+      "id": "dadosgov-dados-relacionados-com-criptomoedas-maio-2022",
+      "name": "dados.gov.pt: Dados relacionados com Criptomoedas (Maio 2022) (Arquivo.pt)",
+      "kind": "open dataset",
+      "url": "https://dados.gov.pt/datasets/dados-relacionados-com-criptomoedas-maio-2022",
+      "owner": "cl-6.collection (reads by cl-6.reader)",
+      "places": [
+        "Portugal"
+      ],
+      "gives": "Arquivo.pt collection on cryptocurrency sites, May 2022, CC BY",
+      "status": "not-read",
+      "why": "first dados.gov.pt batch, data/dados/selection.json row 4"
+    },
+    {
+      "id": "dadosgov-teatro-em-portugal-websites-e-historico-no-arquivo-pt",
+      "name": "dados.gov.pt: Teatro em Portugal: websites e histórico no Arquivo.pt (Arquivo.pt)",
+      "kind": "open dataset",
+      "url": "https://dados.gov.pt/datasets/teatro-em-portugal-websites-e-historico-no-arquivo-pt",
+      "owner": "cl-6.collection (reads by cl-6.reader)",
+      "places": [
+        "Portugal"
+      ],
+      "gives": "Arquivo.pt collection on theatre websites and their history, CC BY",
+      "status": "not-read",
+      "why": "first dados.gov.pt batch, data/dados/selection.json row 5"
+    },
+    {
+      "id": "dadosgov-toponimia-de-lisboa",
+      "name": "dados.gov.pt: Toponímia de Lisboa (Município de Lisboa)",
+      "kind": "open dataset",
+      "url": "https://dados.gov.pt/datasets/toponimia-de-lisboa",
+      "owner": "cl-6.collection (reads by cl-6.reader)",
+      "places": [
+        "Lisboa"
+      ],
+      "gives": "street names of Lisbon with geometry, CC0",
+      "status": "not-read",
+      "why": "first dados.gov.pt batch, data/dados/selection.json row 6"
+    },
+    {
+      "id": "dadosgov-cm-lisboa-atendimento",
+      "name": "dados.gov.pt: CM Lisboa - Atendimento (Município de Lisboa)",
+      "kind": "open dataset",
+      "url": "https://dados.gov.pt/datasets/cm-lisboa-atendimento",
+      "owner": "cl-6.collection (reads by cl-6.reader)",
+      "places": [
+        "Lisboa"
+      ],
+      "gives": "GeoJSON published as 'CM Lisboa - Atendimento' (contents not yet read), CC0",
+      "status": "not-read",
+      "why": "first dados.gov.pt batch, data/dados/selection.json row 7"
+    },
+    {
+      "id": "dadosgov-cm-lisboa-assembleia-municipal",
+      "name": "dados.gov.pt: CM Lisboa - Assembleia Municipal (Município de Lisboa)",
+      "kind": "open dataset",
+      "url": "https://dados.gov.pt/datasets/cm-lisboa-assembleia-municipal",
+      "owner": "cl-6.collection (reads by cl-6.reader)",
+      "places": [
+        "Lisboa"
+      ],
+      "gives": "GeoJSON published as 'CM Lisboa - Assembleia Municipal' (contents not yet read), CC0",
+      "status": "not-read",
+      "why": "first dados.gov.pt batch, data/dados/selection.json row 8"
+    },
+    {
+      "id": "dadosgov-localizacao-dos-pontos-de-acesso-da-rede-porto-free-wifi",
+      "name": "dados.gov.pt: Localização dos Pontos de Acesso da Rede Porto Free-Wifi (Porto Digital)",
+      "kind": "open dataset",
+      "url": "https://dados.gov.pt/datasets/localizacao-dos-pontos-de-acesso-da-rede-porto-free-wifi",
+      "owner": "cl-6.collection (reads by cl-6.reader)",
+      "places": [
+        "Porto"
+      ],
+      "gives": "Porto Free-Wifi access point locations, CC0",
+      "status": "held",
+      "why": "first dados.gov.pt batch, data/dados/selection.json row 9"
+    },
+    {
+      "id": "dadosgov-rua-de-aveiro-2-1",
+      "name": "dados.gov.pt: Rua de Aveiro 2 (Câmara Municipal de Águeda)",
+      "kind": "open dataset",
+      "url": "https://dados.gov.pt/datasets/rua-de-aveiro-2-1",
+      "owner": "cl-6.collection (reads by cl-6.reader)",
+      "places": [
+        "Águeda"
+      ],
+      "gives": "CSV published as 'Rua de Aveiro 2' (contents not yet read), CC BY",
+      "status": "held",
+      "why": "first dados.gov.pt batch, data/dados/selection.json row 10"
+    }
+  ]
+}
